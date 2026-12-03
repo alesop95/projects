@@ -70,7 +70,6 @@ PROJECT_CATEGORIES = {
     "gesture-glove-harmonizer": "audio_music",
     "harmonic-tension-vst3": "audio_music",
     "harmony-book": "audio_music",
-    "home-recording-training-mixing-setup": "audio_music",
     "rodrainaudio-reverse-eng": "audio_music",
     # Agenti AI e strumenti local-first: orchestrazione LLM/agenti, architetture offline-first.
     "legal-consultant": "ai_agents",
@@ -80,6 +79,7 @@ PROJECT_CATEGORIES = {
     "spanish-learning": "ai_agents",
     # Sicurezza e infrastruttura self-hosted.
     "home-lab-cybersec-networking": "security_infra",
+    "sync-dev": "security_infra",
     "pw-manager": "security_infra",
     "telegram-drive-secure": "security_infra",
     # Finanza personale e automazione trading.
@@ -88,6 +88,7 @@ PROJECT_CATEGORIES = {
     "trader-bot": "finance_trading",
     # Hardware, embedded e personalizzazione dispositivi.
     "analog-to-digital-vhs-converter": "hardware_embedded",
+    "e-scooter-diagnosys": "hardware_embedded",
     "gps-time-synchronization-arduino-stm32": "hardware_embedded",
     "sony-xperia-1-iii-customization": "hardware_embedded",
     # Giochi, hobby e strumenti da collezione.
@@ -429,7 +430,15 @@ def main():
     generated_files = set()
     metas = load_meta()
 
+    # Due cartelle locali possono avere come remoto lo stesso repository, per esempio una copia di
+    # lavoro accanto all'originale: senza questo controllo il progetto compare due volte nell'indice.
+    seen_repos = set()
     for folder_name, owner, repo in projects:
+        key = (owner.lower(), repo.lower())
+        if key in seen_repos:
+            print(f"  SKIP  {folder_name} -> {owner}/{repo} (stesso repository di una cartella già vista)")
+            continue
+        seen_repos.add(key)
         slug = slugify(repo)
         entry = metas.get(slug)
         if entry is None:
