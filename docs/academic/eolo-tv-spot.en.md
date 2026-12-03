@@ -6,4 +6,4 @@
 
 ## What was done
 
-Sound design and audio post-production for an official commercial (EOLO), commissioned work carried out during the Master's degree, outside the university curriculum. [Video of the commercial](https://drive.proton.me/urls/TYRNWAFCW0#FA9w8CgUMvtG).
+Academic project for the music production course at Politecnico di Milano, from September to December 2019: sound design and audio post-production of a TV commercial (EOLO). [Video of the commercial](https://drive.proton.me/urls/TYRNWAFCW0#FA9w8CgUMvtG).

@@ -8,6 +8,8 @@ Corso presso [contemporanea2-0.it](https://www.contemporanea2-0.it/landing-dizio
 
 ## Spettacolo teatrale
 
+**Periodo**: 06/2026
+
 Due spettacoli, entrambi gialli comici: "La morte viene a cena" e "Callaghan". [Video dello spettacolo](https://www.youtube.com/watch?v=RFfEyYXSV2s).
 
 ## "Hold Me Tight" EFT workshop
