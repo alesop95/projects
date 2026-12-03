@@ -21,3 +21,9 @@ These pages are not generated automatically: `scripts/check_company_changes.py` 
 | [Containerized deployment of an open-source project management platform](it-project-management-platform.md) | 10/2025, installed and not in use | IT Manager, systems administrator |
 | [Corporate mailbox monitoring toolkit](mailbox-monitoring-toolkit.md) | 05/2026 - ongoing | IT Manager, systems administrator |
 | [Mailbox and chat export and archiving toolkit](mailbox-export-archiving-toolkit.md) | 06/2026, completed | IT Manager, systems administrator |
+| [Translation quality verification with local and API-based LLMs](translation-qa-verifier.md) | 10/2026 - ongoing | IT Manager, full-stack developer |
+| [Central collector for system administrator access logs](admin-access-log-collector.md) | 09/2026 - ongoing | IT Manager, designer and developer |
+| [Benchmark of local language models on a GPU, with a whitepaper](local-llm-benchmark.md) | 10/2026 - 11/2026 | IT Manager, R&D |
+| [Commercial data analysis from two management systems and email, with leads in the CRM](commercial-data-analysis-leads.md) | 11/2026 - ongoing | IT Manager, lead developer, with a colleague |
+| [Cryptographic integrity attestation of received documents and translations](document-integrity-attestation.md) | 10/2026 - ongoing | IT Manager, designer and developer |
+| [Documented acquisition of conversations with chain of custody](conversation-evidence-acquisition.md) | 11/2026 - ongoing | IT Manager, developer |

@@ -21,3 +21,9 @@ Estas páginas no se generan automáticamente: `scripts/check_company_changes.py
 | [Despliegue en contenedores de una plataforma de gestión de proyectos de código abierto](it-project-management-platform.md) | 10/2025, instalada y sin uso | IT Manager, administrador de sistemas |
 | [Toolkit de monitorización de buzones de correo corporativos](mailbox-monitoring-toolkit.md) | 05/2026 - en curso | IT Manager, administrador de sistemas |
 | [Toolkit de exportación y archivado de buzones de correo y chats](mailbox-export-archiving-toolkit.md) | 06/2026, concluido | IT Manager, administrador de sistemas |
+| [Verificación de calidad de traducciones con LLM locales y vía API](translation-qa-verifier.md) | 10/2026 - en curso | IT Manager, desarrollador full-stack |
+| [Colector central de los accesos de los administradores de sistemas](admin-access-log-collector.md) | 09/2026 - en curso | IT Manager, diseñador y desarrollador |
+| [Benchmark de modelos de lenguaje locales en GPU, con whitepaper](local-llm-benchmark.md) | 10/2026 - 11/2026 | IT Manager, I+D |
+| [Análisis de datos comerciales de dos sistemas de gestión y del correo, con leads en el CRM](commercial-data-analysis-leads.md) | 11/2026 - en curso | IT Manager, desarrollador principal, con un compañero |
+| [Atestación criptográfica de integridad de los documentos recibidos y de las traducciones](document-integrity-attestation.md) | 10/2026 - en curso | IT Manager, diseñador y desarrollador |
+| [Adquisición documentada de conversaciones con cadena de custodia](conversation-evidence-acquisition.md) | 11/2026 - en curso | IT Manager, desarrollador |

@@ -21,3 +21,9 @@ Queste pagine non sono generate automaticamente: `scripts/check_company_changes.
 | [Deploy containerizzato di una piattaforma open source di project management](it-project-management-platform.md) | 10/2025, installata e non in uso | IT Manager, sistemista |
 | [Toolkit di monitoraggio caselle di posta aziendali](mailbox-monitoring-toolkit.md) | 05/2026 - in corso | IT Manager, sistemista |
 | [Toolkit di esportazione e archiviazione di caselle di posta e chat](mailbox-export-archiving-toolkit.md) | 06/2026, concluso | IT Manager, sistemista |
+| [Verifica di qualità delle traduzioni con LLM locali e via API](translation-qa-verifier.md) | 10/2026 - in corso | IT Manager, sviluppatore full-stack |
+| [Collettore centrale degli accessi degli amministratori di sistema](admin-access-log-collector.md) | 09/2026 - in corso | IT Manager, progettista e sviluppatore |
+| [Benchmark di modelli linguistici locali su GPU, con whitepaper](local-llm-benchmark.md) | 10/2026 - 11/2026 | IT Manager, R&D |
+| [Analisi dei dati commerciali da due gestionali e dalla posta, con lead nel CRM](commercial-data-analysis-leads.md) | 11/2026 - in corso | IT Manager, sviluppatore principale, con un collega |
+| [Attestazione crittografica d'integrità dei documenti ricevuti e delle traduzioni](document-integrity-attestation.md) | 10/2026 - in corso | IT Manager, progettista e sviluppatore |
+| [Acquisizione documentata di conversazioni con catena di custodia](conversation-evidence-acquisition.md) | 11/2026 - in corso | IT Manager, sviluppatore |
