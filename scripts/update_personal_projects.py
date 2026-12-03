@@ -101,7 +101,6 @@ PROJECT_CATEGORIES = {
     "app-cross-training": "personal_apps",
     "blog": "personal_apps",
     "civitanext": "personal_apps",
-    "discoteca-api": "personal_apps",
     "holiday-template": "personal_apps",
     "my-wedding-day": "personal_apps",
     "telegram-bot": "personal_apps",

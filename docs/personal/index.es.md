@@ -69,4 +69,3 @@ Proyectos personales, agrupados por área. Cada página indica tecnologías, per
 | [blog](blog.md) |  | Next.js 16, React 19, Tailwind 4, MDX | 05/2026 - en curso |
 | [my-wedding-day](my-wedding-day.md) |  | React 18, TypeScript, Firebase (Firestore, Authentication, Cloud Functions, Hosting) | 04/2026 - en curso |
 | [telegram-bot](telegram-bot.md) |  | Python, API Bot di Telegram | 09/2025 - 06/2026, en pausa |
-| [discoteca-api](discoteca-api.md) |  | TypeScript, Express 5, Prisma, SQLite, Zod, Nodemailer, React | 05/2025 - 06/2025, finalizado |
