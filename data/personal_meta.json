@@ -18,7 +18,6 @@
   "legal-consultant": {"inizio": "2026-06", "fine": "2026-08", "stato": "fermo", "tecnologie": "Python, server MCP, SQLite FTS5 (BM25), Claude Desktop, API Open Data di Normattiva"},
   "local-audio-transcriptor": {"inizio": "2026-06", "fine": "2026-07", "stato": "fermo", "tecnologie": "Python, WhisperX (faster-whisper), yt-dlp, ffmpeg, pyannote, Ollama"},
   "my-wedding-day": {"inizio": "2026-04", "stato": "in_corso", "privato": true, "tecnologie": "React 18, TypeScript, Firebase (Firestore, Authentication, Cloud Functions, Hosting)"},
-  "paypal-transaction-data": {"inizio": "2026-06", "stato": "fermo", "tecnologie": "Python, API REST di PayPal, Google Sheets, Excel"},
   "pok-collecting-update-collection": {"inizio": "2026-05", "fine": "2026-06", "stato": "fermo", "tecnologie": "Python, xlwings, openpyxl, SQLite, API REST di CardTrader"},
   "pok-competitive-teambuilder": {"inizio": "2026-06", "stato": "fermo", "tecnologie": "Node.js 20, TypeScript, Fastify, Vite"},
   "pw-manager": {"inizio": "2026-06", "stato": "fermo", "tecnologie": "Vaultwarden, Caddy, Docker Compose, deSEC (DNS dinamico)"},
