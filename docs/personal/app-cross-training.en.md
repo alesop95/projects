@@ -1,6 +1,6 @@
 # app-cross-training
 
-- **Repository**: [alesop95/app-cross-training](https://github.com/alesop95/app-cross-training)
+- **Repository**: private, not browsable
 - **Technologies**: Flutter, Dart
 - **Period**: 06/2026, paused
 
