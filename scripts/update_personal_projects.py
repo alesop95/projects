@@ -84,7 +84,6 @@ PROJECT_CATEGORIES = {
     "telegram-drive-secure": "security_infra",
     # Finanza personale e automazione trading.
     "fiscal-toolkit": "finance_trading",
-    "paypal-transaction-data": "finance_trading",
     "real-estate": "finance_trading",
     "trader-bot": "finance_trading",
     # Hardware, embedded e personalizzazione dispositivi.

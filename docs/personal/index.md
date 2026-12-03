@@ -38,7 +38,6 @@ I progetti personali, raggruppati per area. Per ciascuno la pagina riporta tecno
 |---|---|---|---|
 | [real-estate](real-estate.md) |  | Python, TypeScript, React, Excel | 08/2026 - in corso |
 | [fiscal-toolkit](fiscal-toolkit.md) |  | Node.js, TypeScript, SQLite (node:sqlite), Vitest | 07/2026 - in corso |
-| [paypal-transaction-data](paypal-transaction-data.md) |  | Python, API REST di PayPal, Google Sheets, Excel | 06/2026, fermo |
 | [trader-bot](trader-bot.md) |  | Python, vectorbt, Docker, IB Gateway, PostgreSQL, Prometheus, Grafana | 06/2026, fermo |
 
 ## Hardware, embedded e personalizzazione dispositivi

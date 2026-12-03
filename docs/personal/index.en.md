@@ -38,7 +38,6 @@ Personal projects, grouped by area. Each page lists technologies, period and sta
 |---|---|---|---|
 | [real-estate](real-estate.md) |  | Python, TypeScript, React, Excel | 08/2026 - ongoing |
 | [fiscal-toolkit](fiscal-toolkit.md) |  | Node.js, TypeScript, SQLite (node:sqlite), Vitest | 07/2026 - ongoing |
-| [paypal-transaction-data](paypal-transaction-data.md) |  | Python, API REST di PayPal, Google Sheets, Excel | 06/2026, paused |
 | [trader-bot](trader-bot.md) |  | Python, vectorbt, Docker, IB Gateway, PostgreSQL, Prometheus, Grafana | 06/2026, paused |
 
 ## Hardware, embedded & device customization
