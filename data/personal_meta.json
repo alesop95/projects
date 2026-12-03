@@ -5,7 +5,6 @@
   "blog": {"inizio": "2026-05", "stato": "in_corso", "tecnologie": "Next.js 16, React 19, Tailwind 4, MDX"},
   "civitanext": {"inizio": "2026-07", "stato": "in_corso", "privato": true, "tecnologie": "Next.js 16, React 19, TypeScript, Prisma 7, PostgreSQL, Auth.js"},
   "crosswords": {"inizio": "2026-07", "fine": "2026-07", "stato": "concluso", "tecnologie": "TypeScript, Vite, Web Worker"},
-  "discoteca-api": {"inizio": "2025-05", "fine": "2025-06", "stato": "concluso", "tecnologie": "TypeScript, Express 5, Prisma, SQLite, Zod, Nodemailer, React"},
   "diy-2way-monitors-home": {"inizio": "2026-06", "stato": "in_corso", "tecnologie": "REW, Blender, GNU Octave (MATAA), VituixCAD, FreeCAD, Akabak 3 sotto Wine, Ubuntu Studio"},
   "feature-based-characterization-loudspeakers": {"inizio": "2020-01", "fine": "2020-02", "stato": "concluso", "tecnologie": "MATLAB (GUIDE, Statistics and Machine Learning Toolbox), Reaper con OSC, Python (SciPy)"},
   "fiscal-toolkit": {"inizio": "2026-07", "stato": "in_corso", "tecnologie": "Node.js, TypeScript, SQLite (node:sqlite), Vitest"},
