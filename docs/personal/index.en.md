@@ -8,7 +8,6 @@ Personal projects, grouped by area. Each page lists technologies, period and sta
 |---|---|---|---|
 | [diy-2way-monitors-home](diy-2way-monitors-home.md) |  | REW, Blender, GNU Octave (MATAA), VituixCAD, FreeCAD, Akabak 3 sotto Wine, Ubuntu Studio | 06/2026 - ongoing |
 | [harmony-book](harmony-book.md) | The technical under the hood of my book writing | LuaLaTeX (memoir), LilyPond, biblatex e biber, TinyTeX, Python | 06/2026 - ongoing |
-| [home-recording-training-mixing-setup](home-recording-training-mixing-setup.md) |  | Ubuntu Studio, kernel generico con preempt=full e threadirqs, PipeWire, Wine | 06/2026 - ongoing |
 | [rodrainaudio-reverse-eng](rodrainaudio-reverse-eng.md) | A non-complete reverse-engineering of a customized DAC, 4fun | LaTeX, analisi hardware di un DAC ES9023 | 12/2025 - 06/2026, paused |
 | [feature-based_characterization_loudspeakers](feature-based-characterization-loudspeakers.md) | Master Degree project | MATLAB (GUIDE, Statistics and Machine Learning Toolbox), Reaper con OSC, Python (SciPy) | 01/2020 - 02/2020, completed |
 | [harmonic-tension-vst3](harmonic-tension-vst3.md) |  | C++, JUCE, VST3 | 03/2019 - 08/2019, completed |
@@ -30,6 +29,7 @@ Personal projects, grouped by area. Each page lists technologies, period and sta
 |---|---|---|---|
 | [telegram-drive-secure](telegram-drive-secure.md) | A customization from the https://github.com/caamer20/Telegram-Drive repo without forking it. | Tauri, Rust, React (fork) | 07/2026, paused |
 | [pw-manager](pw-manager.md) | A complete 24/7 workflow for personal password management, secrets, authenticator with vaultwarden and enteAuth | Vaultwarden, Caddy, Docker Compose, deSEC (DNS dinamico) | 06/2026 - ongoing |
+| [sync-dev](sync-dev.md) | Just a simple repo for syncing development personal projects among different SSDs | PowerShell, robocopy, Utilità di pianificazione di Windows | 06/2026 - ongoing |
 | [home-lab-cybersec-networking](home-lab-cybersec-networking.md) |  | OPNsense, VLAN 802.1Q, TrueNAS (previsto) | 01/2026 - ongoing |
 
 ## Personal finance & trading automation
@@ -44,8 +44,9 @@ Personal projects, grouped by area. Each page lists technologies, period and sta
 
 | Project | Description | Technologies | Period |
 |---|---|---|---|
-| [sony-xperia-1-III-customization](sony-xperia-1-iii-customization.md) |  | LineageOS 22.2, Android, Python | 2025, paused |
 | [analog-to-digital-VHS-converter](analog-to-digital-vhs-converter.md) | A personal project to collect memories coming from tapes | OBS Studio, StarTech SVID2USB232, Topaz Video AI (previsto) | 06/2026, paused |
+| [e-scooter-diagnosys](e-scooter-diagnosys.md) |  | Python, RapidOCR, grafici SVG, HTML verso PDF con chrome-headless-shell | 07/2025 - ongoing |
+| [sony-xperia-1-III-customization](sony-xperia-1-iii-customization.md) |  | LineageOS 22.2, Android, Python | 2025, paused |
 | [gps-time-synchronization-arduino-stm32](gps-time-synchronization-arduino-stm32.md) | Bachelor degree project | Arduino (C++), STM32 HAL, Contiki OS, Python 2.7 (pySerial) | 2017, completed |
 
 ## Games, hobbies & collecting tools
