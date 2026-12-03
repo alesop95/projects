@@ -19,7 +19,7 @@ I progetti personali, raggruppati per area. Per ciascuno la pagina riporta tecno
 | Progetto | Descrizione | Tecnologie | Periodo |
 |---|---|---|---|
 | [spanish-learning](spanish-learning.md) |  | Claude Code, Anki, base di conoscenza locale | 07/2026, fermo |
-| [legal-consultant](legal-consultant.md) | Local-first project to navigate through Italian legislation with a simple MCP server | Python, server MCP, SQLite FTS5 (BM25), Claude Desktop, API Open Data di Normattiva | 06/2026 - 08/2026, fermo |
+| [legal-consultant](legal-consultant.md) | Local-first project to navigate through Italian legislation with a simple MCP server | Python, server MCP, SQLite FTS5 (BM25), Claude Desktop, API Open Data di Normattiva | 06/2026 - in corso |
 | [local-audio-transcriptor](local-audio-transcriptor.md) |  | Python, WhisperX (faster-whisper), yt-dlp, ffmpeg, pyannote, Ollama | 06/2026 - 07/2026, fermo |
 | [template-claude-developing](template-claude-developing.md) | A customized Claude code setup for starting a project from scratch (or.... boosting it!) | Claude Code, Markdown, Python, PowerShell | 06/2026 - in corso |
 | [lettore-doc](lettore-doc.md) |  | Python, PowerShell, graphify, MkDocs | 05/2026 - in corso |
@@ -29,7 +29,7 @@ I progetti personali, raggruppati per area. Per ciascuno la pagina riporta tecno
 | Progetto | Descrizione | Tecnologie | Periodo |
 |---|---|---|---|
 | [telegram-drive-secure](telegram-drive-secure.md) | A customization from the https://github.com/caamer20/Telegram-Drive repo without forking it. | Tauri, Rust, React (fork) | 07/2026, fermo |
-| [pw-manager](pw-manager.md) | A complete 24/7 workflow for personal password management, secrets, authenticator with vaultwarden and enteAuth | Vaultwarden, Caddy, Docker Compose, deSEC (DNS dinamico) | 06/2026, fermo |
+| [pw-manager](pw-manager.md) | A complete 24/7 workflow for personal password management, secrets, authenticator with vaultwarden and enteAuth | Vaultwarden, Caddy, Docker Compose, deSEC (DNS dinamico) | 06/2026 - in corso |
 | [home-lab-cybersec-networking](home-lab-cybersec-networking.md) |  | OPNsense, VLAN 802.1Q, TrueNAS (previsto) | 01/2026 - in corso |
 
 ## Finanza personale e automazione trading
@@ -44,7 +44,7 @@ I progetti personali, raggruppati per area. Per ciascuno la pagina riporta tecno
 
 | Progetto | Descrizione | Tecnologie | Periodo |
 |---|---|---|---|
-| [sony-xperia-1-III-customization](sony-xperia-1-iii-customization.md) |  | LineageOS 22.2, Android, Python | 07/2026, fermo |
+| [sony-xperia-1-III-customization](sony-xperia-1-iii-customization.md) |  | LineageOS 22.2, Android, Python | 2025, fermo |
 | [analog-to-digital-VHS-converter](analog-to-digital-vhs-converter.md) | A personal project to collect memories coming from tapes | OBS Studio, StarTech SVID2USB232, Topaz Video AI (previsto) | 06/2026, fermo |
 | [gps-time-synchronization-arduino-stm32](gps-time-synchronization-arduino-stm32.md) | Bachelor degree project | Arduino (C++), STM32 HAL, Contiki OS, Python 2.7 (pySerial) | 2017, concluso |
 

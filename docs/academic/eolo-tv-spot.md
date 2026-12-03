@@ -6,4 +6,4 @@
 
 ## Cosa è stato fatto
 
-Sound design e post-produzione audio di uno spot pubblicitario ufficiale (EOLO), lavoro su commissione svolto durante la magistrale, al di fuori del percorso universitario. [Video dello spot](https://drive.proton.me/urls/TYRNWAFCW0#FA9w8CgUMvtG).
+Progetto accademico del corso di music production del Politecnico di Milano, da settembre a dicembre 2019: sound design e post-produzione audio di uno spot televisivo (EOLO). [Video dello spot](https://drive.proton.me/urls/TYRNWAFCW0#FA9w8CgUMvtG).

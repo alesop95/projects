@@ -2,7 +2,7 @@
 
 **Period**: 2017
 
-**Role**: author
+**Role**: author, during the Master's degree in Telecommunications Engineering
 
 ## What was done
 

@@ -8,6 +8,8 @@ Curso en [contemporanea2-0.it](https://www.contemporanea2-0.it/landing-dizione/)
 
 ## Obra de teatro
 
+**Periodo**: 06/2026
+
 Dos obras, ambas comedias de misterio: "La morte viene a cena" y "Callaghan". [Vídeo de la obra](https://www.youtube.com/watch?v=RFfEyYXSV2s).
 
 ## Workshop EFT "Hold Me Tight"

@@ -2,7 +2,7 @@
 
 **Periodo**: 2017
 
-**Ruolo**: autore
+**Ruolo**: autore, durante la laurea magistrale in Ingegneria delle telecomunicazioni
 
 ## Cosa è stato fatto
 

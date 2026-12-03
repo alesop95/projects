@@ -2,7 +2,7 @@
 
 **Periodo**: 2017
 
-**Rol**: autor
+**Rol**: autor, durante el máster en Ingeniería de Telecomunicaciones
 
 ## Qué se hizo
 

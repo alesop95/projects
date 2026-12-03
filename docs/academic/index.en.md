@@ -9,5 +9,5 @@ Projects carried out during the Bachelor's degree in Electronic Engineering, the
 | [EOLO tv spot](eolo-tv-spot.md) | 09/2019 - 12/2019 | Sound design and post-production |
 | [Harmonic Tension Extractor](../personal/harmonic-tension-vst3.md) | 03/2019 - 08/2019 | Author, in collaboration |
 | [Gesture Glove Harmonizer](../personal/gesture-glove-harmonizer.md) | 2019 | Author |
-| [Channel Estimation and Equalization for MIMO Systems](channel-estimation-mimo.md) | 2017 | Author |
+| [Channel Estimation and Equalization for MIMO Systems](channel-estimation-mimo.md) | 2017 | Author (Master's degree) |
 | [GPS time synchronization on Arduino and STM32](../personal/gps-time-synchronization-arduino-stm32.md) | 2017 | Author (Bachelor's thesis) |

@@ -8,6 +8,8 @@ Course at [contemporanea2-0.it](https://www.contemporanea2-0.it/landing-dizione/
 
 ## Theatre play
 
+**Period**: 06/2026
+
 Two plays, both comic mysteries: "La morte viene a cena" and "Callaghan". [Video of the play](https://www.youtube.com/watch?v=RFfEyYXSV2s).
 
 ## "Hold Me Tight" EFT workshop
