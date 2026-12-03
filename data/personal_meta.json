@@ -1,7 +1,7 @@
 {
   "_nota": "Campi scritti a mano per le pagine personali, letti da scripts/update_personal_projects.py. inizio e fine in forma AAAA-MM (o AAAA); stato fra in_corso, fermo, concluso, sospeso; privato true tiene la pagina senza collegamento al repository. Periodi e tecnologie vengono dalla revisione del 2026-09-24 (rapporti in _notes/audit-2026-09-24/, non versionati), misurati sui commit sostanziali e non sulle propagazioni del template.",
   "analog-to-digital-vhs-converter": {"inizio": "2026-06", "stato": "fermo", "tecnologie": "OBS Studio, StarTech SVID2USB232, Topaz Video AI (previsto)"},
-  "app-cross-training": {"inizio": "2026-06", "stato": "fermo", "tecnologie": "Flutter, Dart"},
+  "app-cross-training": {"inizio": "2026-06", "stato": "fermo", "privato": true, "tecnologie": "Flutter, Dart"},
   "blog": {"inizio": "2026-05", "stato": "in_corso", "tecnologie": "Next.js 16, React 19, Tailwind 4, MDX"},
   "civitanext": {"inizio": "2026-07", "stato": "in_corso", "privato": true, "tecnologie": "Next.js 16, React 19, TypeScript, Prisma 7, PostgreSQL, Auth.js"},
   "crosswords": {"inizio": "2026-07", "fine": "2026-07", "stato": "concluso", "tecnologie": "TypeScript, Vite, Web Worker"},
