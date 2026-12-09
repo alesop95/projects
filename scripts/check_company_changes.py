@@ -1,8 +1,11 @@
 #!/usr/bin/env python3
-"""Rileva quali cartelle progetto sotto X:\\ sono cambiate dall'ultima esecuzione.
+"""Rileva quali cartelle progetto della radice aziendale sono cambiate dall'ultima esecuzione.
 
 Uso:
-    python scripts/check_company_changes.py [--source X:\\]
+    python scripts/check_company_changes.py [--source <radice>]
+
+La radice predefinita sta nella prima riga di _notes/radice-aziendale.txt, privato e ignorato
+da git, perche' il percorso non entra nel codice pubblico. Senza quel file serve --source.
 
 Vincolo di riservatezza: questo script non legge e non pubblica MAI il contenuto dei file dei
 progetti aziendali. Calcola solo un'impronta di metadati per ogni cartella (l'hash del commit
@@ -80,8 +83,15 @@ def save_manifest(manifest):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--source", default=r"X:\\", help="Cartella da scandire (default X:\\)")
+    parser.add_argument("--source", default=None, help="Cartella da scandire (default: _notes/radice-aziendale.txt)")
     args = parser.parse_args()
+    if args.source is None:
+        privato = Path(__file__).resolve().parent.parent / "_notes" / "radice-aziendale.txt"
+        righe = privato.read_text(encoding="utf-8").split() if privato.is_file() else []
+        if not righe:
+            print("[check_company_changes] manca _notes/radice-aziendale.txt: passare --source", file=sys.stderr)
+            return 2
+        args.source = righe[0]
 
     source_dir = Path(args.source)
     if not source_dir.exists():
@@ -106,7 +116,7 @@ def main():
         if current[name] != previous[name]
     )
 
-    print("[check_company_changes] Confronto metadati X:\\ (nessun contenuto letto o pubblicato)")
+    print("[check_company_changes] Confronto metadati della radice aziendale (nessun contenuto letto o pubblicato)")
     if new_folders:
         print(f"\nNuove cartelle ({len(new_folders)}): da valutare per una voce anonimizzata:")
         for name in new_folders:
