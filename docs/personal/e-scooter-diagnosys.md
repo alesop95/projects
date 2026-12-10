@@ -1,5 +1,7 @@
 # e-scooter-diagnosys
 
+Diagnosi da utente finale di un difetto in garanzia sulle batterie di uno scooter elettrico.
+
 - **Repository**: [alesop95/e-scooter-diagnosys](https://github.com/alesop95/e-scooter-diagnosys)
 - **Tecnologie**: Python, RapidOCR, grafici SVG, HTML verso PDF con chrome-headless-shell
 - **Periodo**: 07/2025 - in corso

@@ -1,5 +1,7 @@
 # real-estate
 
+Evaluación de la compra de un inmueble en Italia, con un libro Excel de fórmulas vivas.
+
 - **Repositorio**: [alesop95/real-estate](https://github.com/alesop95/real-estate)
 - **Tecnologías**: Python, TypeScript, React, Excel
 - **Periodo**: 08/2026 - en curso

@@ -1,6 +1,6 @@
 # crosswords
 
-A personal repo to develop new crossword games (italian language)
+Costruttore di cruciverba all'italiana che gira nel browser, senza server.
 
 - **Repository**: [alesop95/crosswords](https://github.com/alesop95/crosswords)
 - **Tecnologie**: TypeScript, Vite, Web Worker

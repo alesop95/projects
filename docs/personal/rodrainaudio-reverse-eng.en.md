@@ -1,9 +1,9 @@
 # rodrainaudio-reverse-eng
 
-A non-complete reverse-engineering of a customized DAC, 4fun
+Hardware reverse-engineering report on a headphone amplifier with a USB DAC.
 
 - **Repository**: [alesop95/rodrainaudio-reverse-eng](https://github.com/alesop95/rodrainaudio-reverse-eng)
-- **Technologies**: LaTeX, analisi hardware di un DAC ES9023
+- **Technologies**: LaTeX, hardware analysis of an ES9023 DAC
 - **Period**: 12/2025 - 06/2026, paused
 
 A LaTeX technical report on the hardware reverse engineering of a cheap "Rod Rain audio" headphone amplifier, a rebrand with an embedded USB DAC module. The chassis follows the general topology of the Beyerdynamic A1 headphone amplifier, while the DAC path combines a SaviTech SA9023 USB-to-I2S receiver with an ESS ES9023 DAC chip, reconstructed from datasheets, visual inspection of the board and behavior observed under Windows 11.

@@ -1,9 +1,9 @@
 # pok-collecting_update_collection
 
-Just a personal project to update my collection
+Price updates for a card collection kept in Excel.
 
 - **Repository**: [alesop95/pok-collecting_update_collection](https://github.com/alesop95/pok-collecting_update_collection)
-- **Technologies**: Python, xlwings, openpyxl, SQLite, API REST di CardTrader
+- **Technologies**: Python, xlwings, openpyxl, SQLite, CardTrader REST API
 - **Period**: 05/2026 - 06/2026, paused
 
 A price-tracking companion for a personal Pokémon TCG collection kept in an Excel workbook. The script treats the spreadsheet as the source of truth: it reads the owned cards directly from the workbook through COM automation (xlwings), fetches current market prices from the CardTrader v2 REST API, and writes a lookup cache with ready-to-paste formulas, so that Excel shows up-to-date prices through XLOOKUP-style lookups. A SQLite database keeps an append-only price history, so trends are not lost between runs.

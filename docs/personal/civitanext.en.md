@@ -1,5 +1,7 @@
 # civitanext
 
+Civic participation web platform for a city's young people.
+
 - **Repository**: private, not browsable
 - **Technologies**: Next.js 16, React 19, TypeScript, Prisma 7, PostgreSQL, Auth.js
 - **Period**: 07/2026 - ongoing

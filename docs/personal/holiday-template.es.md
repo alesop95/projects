@@ -1,9 +1,9 @@
 # holiday-template
 
-A free-customized interactive holiday tracker
+Plantilla de app web para planificar un viaje en pareja, sincronizada con Firebase.
 
 - **Repositorio**: [alesop95/holiday-template](https://github.com/alesop95/holiday-template)
-- **Tecnologías**: JavaScript (moduli ES), Firebase Firestore e Hosting, Leaflet, Python, FastAPI
+- **Tecnologías**: JavaScript (módulos ES), Firebase Firestore y Hosting, Leaflet, Python, FastAPI
 - **Periodo**: 06/2026 - en curso
 
 Plantilla para construir progressive web apps de planificación de viajes compartida entre dos personas. Un único shell HTML y JavaScript, dividido en módulos ES, gestiona el renderizado, el estado y la sincronización con Firebase y no se modifica nunca; cada viaje tiene su propia carpeta bajo `trips/` con un solo archivo de configuración para itinerario, restaurantes, marcadores del mapa y checklist. Todos los viajes comparten un proyecto de Firebase y se separan en Firestore mediante un identificador, así la checklist se sincroniza en tiempo real entre los dos dispositivos sin un backend por viaje. Cada pestaña se puede imprimir en PDF.

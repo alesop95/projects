@@ -1,5 +1,7 @@
 # harmonic-tension-vst3
 
+Plugin VST3 que convierte la tensión armónica del MIDI en control de luces.
+
 - **Repositorio**: [alesop95/harmonic-tension-vst3](https://github.com/alesop95/harmonic-tension-vst3)
 - **Tecnologías**: C++, JUCE, VST3
 - **Periodo**: 03/2019 - 08/2019, finalizado

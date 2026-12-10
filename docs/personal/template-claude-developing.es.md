@@ -1,6 +1,6 @@
 # template-claude-developing
 
-A customized Claude code setup for starting a project from scratch (or.... boosting it!)
+Sistema de memoria, documentación y control de versiones para proyectos con Claude Code y Codex.
 
 - **Repositorio**: [alesop95/template-claude-developing](https://github.com/alesop95/template-claude-developing)
 - **Tecnologías**: Claude Code, Markdown, Python, PowerShell

@@ -1,5 +1,7 @@
 # fiscal-toolkit
 
+Del bruto al neto de un asalariado en Italia, con cada partida ligada a su norma.
+
 - **Repositorio**: [alesop95/fiscal-toolkit](https://github.com/alesop95/fiscal-toolkit)
 - **Tecnologías**: Node.js, TypeScript, SQLite (node:sqlite), Vitest
 - **Periodo**: 07/2026 - en curso

@@ -1,5 +1,7 @@
 # trader-bot
 
+Bot de trading algorítmico para Interactive Brokers, con estrategias componibles.
+
 - **Repositorio**: [alesop95/trader-bot](https://github.com/alesop95/trader-bot)
 - **Tecnologías**: Python, vectorbt, Docker, IB Gateway, PostgreSQL, Prometheus, Grafana
 - **Periodo**: 06/2026, en pausa

@@ -1,6 +1,6 @@
 # holiday-template
 
-A free-customized interactive holiday tracker
+Template di web app per pianificare un viaggio in due, sincronizzato con Firebase.
 
 - **Repository**: [alesop95/holiday-template](https://github.com/alesop95/holiday-template)
 - **Tecnologie**: JavaScript (moduli ES), Firebase Firestore e Hosting, Leaflet, Python, FastAPI

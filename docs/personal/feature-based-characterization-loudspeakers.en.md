@@ -1,9 +1,9 @@
 # feature-based_characterization_loudspeakers
 
-Master Degree project
+Master's thesis: predicting how a loudspeaker is perceived from objective measurements alone.
 
 - **Repository**: [alesop95/feature-based_characterization_loudspeakers](https://github.com/alesop95/feature-based_characterization_loudspeakers)
-- **Technologies**: MATLAB (GUIDE, Statistics and Machine Learning Toolbox), Reaper con OSC, Python (SciPy)
+- **Technologies**: MATLAB (GUIDE, Statistics and Machine Learning Toolbox), Reaper with OSC, Python (SciPy)
 - **Period**: 01/2020 - 02/2020, completed
 
 Experimental work of a Master's thesis in Telecommunications Engineering that tries to predict how a loudspeaker is perceived from objective measurements alone. Fifteen listeners rated four woofers and four tweeters on loudness, timbral balance and preference in a controlled listening room, with switching between the speakers driven in Reaper over OSC and a test interface written in MATLAB. In parallel, thirteen spectral descriptors (including centroid, rolloff, kurtosis and entropy) are extracted from the anechoic frequency response and the distortion measurements of each driver.

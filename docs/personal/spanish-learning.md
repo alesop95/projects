@@ -1,5 +1,7 @@
 # spanish-learning
 
+Tutoraggio di spagnolo costruito su Claude Code e su una knowledge base locale.
+
 - **Repository**: [alesop95/spanish-learning](https://github.com/alesop95/spanish-learning)
 - **Tecnologie**: Claude Code, Anki, base di conoscenza locale
 - **Periodo**: 07/2026, fermo

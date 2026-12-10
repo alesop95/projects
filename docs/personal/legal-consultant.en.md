@@ -1,9 +1,9 @@
 # legal-consultant
 
-Local-first project to navigate through Italian legislation with a simple MCP server
+Local MCP server for researching Italian law from Claude Desktop.
 
 - **Repository**: [alesop95/legal-consultant](https://github.com/alesop95/legal-consultant)
-- **Technologies**: Python, server MCP, SQLite FTS5 (BM25), Claude Desktop, API Open Data di Normattiva
+- **Technologies**: Python, MCP server, SQLite FTS5 (BM25), Claude Desktop, Normattiva Open Data API
 - **Period**: 06/2026 - ongoing
 
 A local MCP (Model Context Protocol) server that turns Claude Desktop into a research assistant for Italian law. The reasoning happens in Claude Desktop on the existing subscription, with no pay-per-use API, and the server exposes three tools: BM25 full-text search over SQLite FTS5 with citable excerpts, retrieval of an article's full text by URN, and corpus information. No GPU or embeddings are needed. A one-click Windows installer sets up git and uv, builds the index, registers the server in Claude Desktop and schedules the daily data refresh.

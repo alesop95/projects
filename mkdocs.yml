@@ -5,6 +5,8 @@ site_url: https://alesop95.github.io/projects/
 theme:
   name: material
   language: it
+  logo: assets/face.png
+  favicon: assets/favicon.png
   features:
     - navigation.tabs
     - navigation.sections

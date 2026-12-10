@@ -1,6 +1,6 @@
 # rodrainaudio-reverse-eng
 
-A non-complete reverse-engineering of a customized DAC, 4fun
+Report di reverse engineering hardware di un amplificatore per cuffie con DAC USB.
 
 - **Repository**: [alesop95/rodrainaudio-reverse-eng](https://github.com/alesop95/rodrainaudio-reverse-eng)
 - **Tecnologie**: LaTeX, analisi hardware di un DAC ES9023

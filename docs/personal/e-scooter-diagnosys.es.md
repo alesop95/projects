@@ -1,7 +1,9 @@
 # e-scooter-diagnosys
 
+Diagnóstico como usuario final de un defecto en garantía en las baterías de un patinete eléctrico.
+
 - **Repositorio**: [alesop95/e-scooter-diagnosys](https://github.com/alesop95/e-scooter-diagnosys)
-- **Tecnologías**: Python, RapidOCR, grafici SVG, HTML verso PDF con chrome-headless-shell
+- **Tecnologías**: Python, RapidOCR, gráficos SVG, HTML a PDF con chrome-headless-shell
 - **Periodo**: 07/2025 - en curso
 
 Diagnóstico, como usuario final, de un defecto en garantía de las dos baterías extraíbles de un scooter eléctrico, realizado solo con las herramientas de un usuario: la app del fabricante, el salpicadero y un teléfono. Trece meses de observaciones, divididos en cuatro ventanas de registro entre julio de 2025 y agosto de 2026, se convierten en series de datos comparables, razonadas sobre el número de serie de cada batería y no sobre la etiqueta de la app. La cuarta ventana funciona como experimento natural: la batería sospechosa se sustituye por una del servicio técnico, y los síntomas que permanecen indican que el defecto principal está en el vehículo y no en las baterías.

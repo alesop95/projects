@@ -1,5 +1,7 @@
 # sony-xperia-1-III-customization
 
+Runbook e script per un Sony Xperia 1 III con LineageOS.
+
 - **Repository**: [alesop95/sony-xperia-1-III-customization](https://github.com/alesop95/sony-xperia-1-III-customization)
 - **Tecnologie**: LineageOS 22.2, Android, Python
 - **Periodo**: 2025, fermo

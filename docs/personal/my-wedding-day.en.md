@@ -1,5 +1,7 @@
 # my-wedding-day
 
+React and Firebase web app for organising a real wedding, from guests to the evening.
+
 - **Repository**: private, not browsable
 - **Technologies**: React 18, TypeScript, Firebase (Firestore, Authentication, Cloud Functions, Hosting), Terraform
 - **Period**: 04/2026 - ongoing

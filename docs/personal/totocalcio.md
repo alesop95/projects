@@ -1,6 +1,6 @@
 # totocalcio
 
-A tool for investigating statistic pattern in the historical italian betting game
+Brief di ricerca, senza codice, per un dataset storico del Totocalcio.
 
 - **Repository**: [alesop95/totocalcio](https://github.com/alesop95/totocalcio)
 - **Tecnologie**: nessuna ancora: brief di ricerca senza codice

@@ -1,6 +1,6 @@
 # pok--competitive-teambuilder
 
-A customizable tool for building competitive teams for pokèmon champions
+Generador de equipos competitivos con reglas deterministas, en TypeScript.
 
 - **Repositorio**: [alesop95/pok--competitive-teambuilder](https://github.com/alesop95/pok--competitive-teambuilder)
 - **Tecnologías**: Node.js 20, TypeScript, Fastify, Vite

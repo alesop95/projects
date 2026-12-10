@@ -1,5 +1,7 @@
 # telegram-bot
 
+Bot Telegram in Python con persistenza su SQLite in locale e PostgreSQL in cloud.
+
 - **Repository**: [alesop95/telegram-bot](https://github.com/alesop95/telegram-bot)
 - **Tecnologie**: Python, API Bot di Telegram
 - **Periodo**: 09/2025 - 06/2026, fermo

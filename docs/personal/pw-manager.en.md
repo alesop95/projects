@@ -1,6 +1,6 @@
 # pw-manager
 
-A complete 24/7 workflow for personal password management, secrets, authenticator with vaultwarden and enteAuth
+Self-hosted password manager on Vaultwarden, with TLS and dynamic DNS.
 
 - **Repository**: [alesop95/pw-manager](https://github.com/alesop95/pw-manager)
 - **Technologies**: Vaultwarden, Caddy, Docker Compose, deSEC (DNS dinamico)

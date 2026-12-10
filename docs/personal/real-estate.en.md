@@ -1,5 +1,7 @@
 # real-estate
 
+Assessment of a home purchase in Italy, with a live-formula Excel workbook.
+
 - **Repository**: [alesop95/real-estate](https://github.com/alesop95/real-estate)
 - **Technologies**: Python, TypeScript, React, Excel
 - **Period**: 08/2026 - ongoing

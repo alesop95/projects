@@ -1,6 +1,6 @@
 # gps-time-synchronization-arduino-stm32
 
-Bachelor degree project
+Tesis de grado: deriva del reloj de Arduino y STM32 medida frente al tiempo GPS.
 
 - **Repositorio**: [alesop95/gps-time-synchronization-arduino-stm32](https://github.com/alesop95/gps-time-synchronization-arduino-stm32)
 - **Tecnologías**: Arduino (C++), STM32 HAL, Contiki OS, Python 2.7 (pySerial)

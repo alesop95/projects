@@ -1,6 +1,6 @@
 # harmony-book
 
-The technical under the hood of my book writing
+Toolchain tipografica e di build di un libro di armonia.
 
 - **Repository**: [alesop95/harmony-book](https://github.com/alesop95/harmony-book)
 - **Tecnologie**: LuaLaTeX (memoir), LilyPond, biblatex e biber, TinyTeX, Python

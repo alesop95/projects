@@ -1,5 +1,7 @@
 # lettore-doc
 
+Pipeline che ricava da documentazione locale un vault privato e una tassonomia di competenze.
+
 - **Repository**: [alesop95/lettore-doc](https://github.com/alesop95/lettore-doc)
 - **Tecnologie**: Python, PowerShell, graphify, MkDocs
 - **Periodo**: 05/2026 - in corso

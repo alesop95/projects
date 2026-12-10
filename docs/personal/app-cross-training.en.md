@@ -1,5 +1,7 @@
 # app-cross-training
 
+Flutter mobile app for planning cross-training workouts.
+
 - **Repository**: private, not browsable
 - **Technologies**: Flutter, Dart
 - **Period**: 06/2026, paused

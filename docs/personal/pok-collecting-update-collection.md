@@ -1,6 +1,6 @@
 # pok-collecting_update_collection
 
-Just a personal project to update my collection
+Aggiornamento dei prezzi di una collezione di carte tenuta in Excel.
 
 - **Repository**: [alesop95/pok-collecting_update_collection](https://github.com/alesop95/pok-collecting_update_collection)
 - **Tecnologie**: Python, xlwings, openpyxl, SQLite, API REST di CardTrader

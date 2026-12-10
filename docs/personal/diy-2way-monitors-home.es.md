@@ -1,7 +1,9 @@
 # diy-2way-monitors-home
 
+Diseño y construcción de dos monitores de estudio de dos vías para una sala no tratable.
+
 - **Repositorio**: [alesop95/diy-2way-monitors-home](https://github.com/alesop95/diy-2way-monitors-home)
-- **Tecnologías**: REW, Blender, GNU Octave (MATAA), VituixCAD, FreeCAD, Akabak 3 sotto Wine, Ubuntu Studio
+- **Tecnologías**: REW, Blender, GNU Octave (MATAA), VituixCAD, FreeCAD, Akabak 3 con Wine, Ubuntu Studio
 - **Periodo**: 06/2026 - en curso
 
 Diseño y construcción de un par de monitores de estudio de dos vías para un punto de escucha doméstico con techo inclinado, que no admite tratamiento acústico. El proyecto parte de la sala: se mide el punto de escucha, se valida un modelo geométrico de la sala contra la medición, se diseña el altavoz y solo al final se optimiza la posición con los dos modelos juntos. El objetivo es una respuesta dentro de más o menos 2 dB de 60 Hz a unos 20 kHz, en eje y hasta diez grados fuera de eje, medida en el punto de escucha real.

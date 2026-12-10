@@ -1,9 +1,9 @@
 # harmony-book
 
-The technical under the hood of my book writing
+Typesetting and build toolchain for a harmony book.
 
 - **Repository**: [alesop95/harmony-book](https://github.com/alesop95/harmony-book)
-- **Technologies**: LuaLaTeX (memoir), LilyPond, biblatex e biber, TinyTeX, Python
+- **Technologies**: LuaLaTeX (memoir), LilyPond, biblatex and biber, TinyTeX, Python
 - **Period**: 06/2026 - ongoing
 
 Publishing toolchain for a book on harmony: the repository versions the typographic method and the build, while the text of the book stays out of git. Typesetting uses LuaLaTeX with the memoir class, LilyPond embedded through lilypond-book for the musical examples, biblatex and biber for the bibliography, imakeidx and glossaries for index and glossary. The TeX environment is a local TinyTeX installation described by a package manifest, reproducible on Windows and Linux.

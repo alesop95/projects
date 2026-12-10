@@ -1,5 +1,7 @@
 # blog
 
+Blog personale su Next.js, esportato statico e pubblicato su GitHub Pages.
+
 - **Repository**: [alesop95/blog](https://github.com/alesop95/blog)
 - **Tecnologie**: Next.js 16, React 19, Tailwind 4, MDX
 - **Periodo**: 05/2026 - in corso

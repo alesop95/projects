@@ -1,5 +1,7 @@
 # local-audio-transcriptor
 
+Offline transcription of audio and video into searchable text, with WhisperX.
+
 - **Repository**: [alesop95/local-audio-transcriptor](https://github.com/alesop95/local-audio-transcriptor)
 - **Technologies**: Python, WhisperX (faster-whisper), yt-dlp, ffmpeg, pyannote, Ollama
 - **Period**: 06/2026 - 07/2026, paused

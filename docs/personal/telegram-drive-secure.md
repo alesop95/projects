@@ -1,6 +1,6 @@
 # telegram-drive-secure
 
-A customization from the https://github.com/caamer20/Telegram-Drive repo without forking it.
+Personalizzazione di Telegram-Drive, app desktop che archivia file su Telegram.
 
 - **Repository**: [alesop95/telegram-drive-secure](https://github.com/alesop95/telegram-drive-secure)
 - **Tecnologie**: Tauri, Rust, React (fork)

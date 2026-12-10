@@ -1,5 +1,7 @@
 # diy-2way-monitors-home
 
+Progetto e costruzione di due monitor da studio a due vie per una stanza non trattabile.
+
 - **Repository**: [alesop95/diy-2way-monitors-home](https://github.com/alesop95/diy-2way-monitors-home)
 - **Tecnologie**: REW, Blender, GNU Octave (MATAA), VituixCAD, FreeCAD, Akabak 3 sotto Wine, Ubuntu Studio
 - **Periodo**: 06/2026 - in corso

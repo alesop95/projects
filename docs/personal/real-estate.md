@@ -1,5 +1,7 @@
 # real-estate
 
+Valutazione dell'acquisto di un immobile in Italia, con workbook Excel a formule vive.
+
 - **Repository**: [alesop95/real-estate](https://github.com/alesop95/real-estate)
 - **Tecnologie**: Python, TypeScript, React, Excel
 - **Periodo**: 08/2026 - in corso

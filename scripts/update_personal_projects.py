@@ -345,6 +345,14 @@ def load_override(slug, lang):
     return None
 
 
+def localized(value, lang):
+    """Un campo scritto a mano vale in tutte le lingue se è una stringa, altrimenti è un oggetto
+    {it, en, es}: si prende la lingua richiesta, con l'italiano come ripiego."""
+    if isinstance(value, dict):
+        return value.get(lang) or value.get("it") or ""
+    return value or ""
+
+
 def build_project_page(lang, title, owner, repo, meta, entry, readme_excerpt, override_text):
     labels = LABELS[lang]
     entry = entry or {}
@@ -364,8 +372,9 @@ def build_project_page(lang, title, owner, repo, meta, entry, readme_excerpt, ov
         lines.append(f"- **{labels['repository']}**: {labels['private_repo']}")
     else:
         lines.append(f"- **{labels['repository']}**: [{owner}/{repo}]({meta.get('html_url')})")
-    if entry.get("tecnologie"):
-        lines.append(f"- **{labels['technologies']}**: {entry['tecnologie']}")
+    technologies = localized(entry.get("tecnologie"), lang)
+    if technologies:
+        lines.append(f"- **{labels['technologies']}**: {technologies}")
     if meta.get("topics"):
         lines.append(f"- **{labels['topics']}**: {', '.join(meta['topics'])}")
     period = format_period(lang, entry)
@@ -529,7 +538,7 @@ def main():
             for row in rows:
                 entry = row["entry"]
                 description = ((entry.get("descrizione") or {}).get(lang) or row["gh_description"]).replace("|", "/")
-                technologies = (entry.get("tecnologie") or "").replace("|", "/")
+                technologies = localized(entry.get("tecnologie"), lang).replace("|", "/")
                 period = format_period(lang, entry) or ""
                 index_lines.append(
                     f"| [{row['title']}]({row['slug']}.md) | {description} | {technologies} | {period} |"

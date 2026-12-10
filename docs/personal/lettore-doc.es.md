@@ -1,5 +1,7 @@
 # lettore-doc
 
+Pipeline que convierte documentación local en un vault privado y una taxonomía de competencias.
+
 - **Repositorio**: [alesop95/lettore-doc](https://github.com/alesop95/lettore-doc)
 - **Tecnologías**: Python, PowerShell, graphify, MkDocs
 - **Periodo**: 05/2026 - en curso

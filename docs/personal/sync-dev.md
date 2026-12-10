@@ -1,6 +1,6 @@
 # sync-dev
 
-Just a simple repo for syncing development personal projects among different SSDs
+Backup dei progetti di sviluppo su Windows con soli strumenti nativi.
 
 - **Repository**: [alesop95/sync-dev](https://github.com/alesop95/sync-dev)
 - **Tecnologie**: PowerShell, robocopy, Utilità di pianificazione di Windows

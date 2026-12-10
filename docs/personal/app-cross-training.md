@@ -1,5 +1,7 @@
 # app-cross-training
 
+App mobile Flutter per programmare allenamenti di cross-training.
+
 - **Repository**: privato, non consultabile
 - **Tecnologie**: Flutter, Dart
 - **Periodo**: 06/2026, fermo

@@ -1,5 +1,7 @@
 # fiscal-toolkit
 
+From gross to net pay for an employee in Italy, each item tied to its legal source.
+
 - **Repository**: [alesop95/fiscal-toolkit](https://github.com/alesop95/fiscal-toolkit)
 - **Technologies**: Node.js, TypeScript, SQLite (node:sqlite), Vitest
 - **Period**: 07/2026 - ongoing

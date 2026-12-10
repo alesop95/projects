@@ -1,6 +1,6 @@
 # feature-based_characterization_loudspeakers
 
-Master Degree project
+Tesi magistrale: predire la percezione di un altoparlante dalle sole misure oggettive.
 
 - **Repository**: [alesop95/feature-based_characterization_loudspeakers](https://github.com/alesop95/feature-based_characterization_loudspeakers)
 - **Tecnologie**: MATLAB (GUIDE, Statistics and Machine Learning Toolbox), Reaper con OSC, Python (SciPy)

@@ -1,5 +1,7 @@
 # fiscal-toolkit
 
+Dal lordo al netto di un dipendente in Italia, con ogni voce legata alla sua norma.
+
 - **Repository**: [alesop95/fiscal-toolkit](https://github.com/alesop95/fiscal-toolkit)
 - **Tecnologie**: Node.js, TypeScript, SQLite (node:sqlite), Vitest
 - **Periodo**: 07/2026 - in corso

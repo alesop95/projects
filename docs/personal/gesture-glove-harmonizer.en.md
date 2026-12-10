@@ -1,5 +1,7 @@
 # gesture_glove_harmonizer
 
+Web app that harmonises a MIDI keyboard by following hand movement.
+
 - **Repository**: [alesop95/gesture_glove_harmonizer](https://github.com/alesop95/gesture_glove_harmonizer)
 - **Technologies**: JavaScript, Web Audio API, Web Bluetooth, Vue.js, Three.js, MATLAB
 - **Period**: 2019, completed

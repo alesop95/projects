@@ -1,5 +1,7 @@
 # home-lab-cybersec-networking
 
+Red doméstica segmentada con firewall OPNsense, VLAN y servicios autoalojados.
+
 - **Repositorio**: [alesop95/home-lab-cybersec-networking](https://github.com/alesop95/home-lab-cybersec-networking)
 - **Tecnologías**: OPNsense, VLAN 802.1Q, TrueNAS (previsto)
 - **Periodo**: 01/2026 - en curso

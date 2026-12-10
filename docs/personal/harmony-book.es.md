@@ -1,9 +1,9 @@
 # harmony-book
 
-The technical under the hood of my book writing
+Cadena tipográfica y de compilación de un libro de armonía.
 
 - **Repositorio**: [alesop95/harmony-book](https://github.com/alesop95/harmony-book)
-- **Tecnologías**: LuaLaTeX (memoir), LilyPond, biblatex e biber, TinyTeX, Python
+- **Tecnologías**: LuaLaTeX (memoir), LilyPond, biblatex y biber, TinyTeX, Python
 - **Periodo**: 06/2026 - en curso
 
 Cadena de publicación de un libro de armonía: el repositorio versiona el método tipográfico y la compilación, mientras que el texto del libro queda fuera de git. La composición usa LuaLaTeX con la clase memoir, LilyPond incorporado con lilypond-book para los ejemplos musicales, biblatex y biber para la bibliografía, imakeidx y glossaries para índice y glosario. El entorno TeX es una instalación local de TinyTeX descrita por un manifiesto de paquetes, reproducible en Windows y Linux.

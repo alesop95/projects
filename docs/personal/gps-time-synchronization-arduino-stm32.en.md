@@ -1,6 +1,6 @@
 # gps-time-synchronization-arduino-stm32
 
-Bachelor degree project
+Bachelor's thesis: clock drift of Arduino and STM32 measured against GPS time.
 
 - **Repository**: [alesop95/gps-time-synchronization-arduino-stm32](https://github.com/alesop95/gps-time-synchronization-arduino-stm32)
 - **Technologies**: Arduino (C++), STM32 HAL, Contiki OS, Python 2.7 (pySerial)

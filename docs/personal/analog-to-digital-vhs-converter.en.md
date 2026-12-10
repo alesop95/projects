@@ -1,6 +1,6 @@
 # analog-to-digital-VHS-converter
 
-A personal project to collect memories coming from tapes
+Documented chain for digitising VHS tapes into a preservation master.
 
 - **Repository**: [alesop95/analog-to-digital-VHS-converter](https://github.com/alesop95/analog-to-digital-VHS-converter)
 - **Technologies**: OBS Studio, StarTech SVID2USB232, Topaz Video AI (previsto)

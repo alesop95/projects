@@ -1,7 +1,9 @@
 # e-scooter-diagnosys
 
+End-user diagnosis of a warranty defect in an e-scooter's batteries.
+
 - **Repository**: [alesop95/e-scooter-diagnosys](https://github.com/alesop95/e-scooter-diagnosys)
-- **Technologies**: Python, RapidOCR, grafici SVG, HTML verso PDF con chrome-headless-shell
+- **Technologies**: Python, RapidOCR, SVG charts, HTML to PDF with chrome-headless-shell
 - **Period**: 07/2025 - ongoing
 
 An end-user diagnosis of a warranty defect affecting the two removable batteries of an electric scooter, carried out with only the tools a user has: the manufacturer's app, the dashboard and a phone. Thirteen months of observations, split into four recording windows between July 2025 and August 2026, become comparable data series, reasoned on each pack's serial number rather than on the app's label. The fourth window works as a natural experiment: the suspect pack is replaced with one from the service centre, and the symptoms that remain point to the vehicle, not the packs, as the main fault.

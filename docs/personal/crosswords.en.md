@@ -1,6 +1,6 @@
 # crosswords
 
-A personal repo to develop new crossword games (italian language)
+Browser-only builder for Italian-style crosswords, with no server.
 
 - **Repository**: [alesop95/crosswords](https://github.com/alesop95/crosswords)
 - **Technologies**: TypeScript, Vite, Web Worker

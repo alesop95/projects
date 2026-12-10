@@ -6,66 +6,66 @@ Proyectos personales, agrupados por área. Cada página indica tecnologías, per
 
 | Proyecto | Descripción | Tecnologías | Periodo |
 |---|---|---|---|
-| [diy-2way-monitors-home](diy-2way-monitors-home.md) |  | REW, Blender, GNU Octave (MATAA), VituixCAD, FreeCAD, Akabak 3 sotto Wine, Ubuntu Studio | 06/2026 - en curso |
-| [harmony-book](harmony-book.md) | The technical under the hood of my book writing | LuaLaTeX (memoir), LilyPond, biblatex e biber, TinyTeX, Python | 06/2026 - en curso |
-| [rodrainaudio-reverse-eng](rodrainaudio-reverse-eng.md) | A non-complete reverse-engineering of a customized DAC, 4fun | LaTeX, analisi hardware di un DAC ES9023 | 12/2025 - 06/2026, en pausa |
-| [feature-based_characterization_loudspeakers](feature-based-characterization-loudspeakers.md) | Master Degree project | MATLAB (GUIDE, Statistics and Machine Learning Toolbox), Reaper con OSC, Python (SciPy) | 01/2020 - 02/2020, finalizado |
-| [harmonic-tension-vst3](harmonic-tension-vst3.md) |  | C++, JUCE, VST3 | 03/2019 - 08/2019, finalizado |
-| [gesture_glove_harmonizer](gesture-glove-harmonizer.md) |  | JavaScript, Web Audio API, Web Bluetooth, Vue.js, Three.js, MATLAB | 2019, finalizado |
+| [diy-2way-monitors-home](diy-2way-monitors-home.md) | Diseño y construcción de dos monitores de estudio de dos vías para una sala no tratable. | REW, Blender, GNU Octave (MATAA), VituixCAD, FreeCAD, Akabak 3 con Wine, Ubuntu Studio | 06/2026 - en curso |
+| [harmony-book](harmony-book.md) | Cadena tipográfica y de compilación de un libro de armonía. | LuaLaTeX (memoir), LilyPond, biblatex y biber, TinyTeX, Python | 06/2026 - en curso |
+| [rodrainaudio-reverse-eng](rodrainaudio-reverse-eng.md) | Informe de ingeniería inversa de hardware de un amplificador de auriculares con DAC USB. | LaTeX, análisis de hardware de un DAC ES9023 | 12/2025 - 06/2026, en pausa |
+| [feature-based_characterization_loudspeakers](feature-based-characterization-loudspeakers.md) | Tesis de máster: predecir la percepción de un altavoz solo a partir de medidas objetivas. | MATLAB (GUIDE, Statistics and Machine Learning Toolbox), Reaper con OSC, Python (SciPy) | 01/2020 - 02/2020, finalizado |
+| [harmonic-tension-vst3](harmonic-tension-vst3.md) | Plugin VST3 que convierte la tensión armónica del MIDI en control de luces. | C++, JUCE, VST3 | 03/2019 - 08/2019, finalizado |
+| [gesture_glove_harmonizer](gesture-glove-harmonizer.md) | App web que armoniza un teclado MIDI siguiendo el movimiento de la mano. | JavaScript, Web Audio API, Web Bluetooth, Vue.js, Three.js, MATLAB | 2019, finalizado |
 
 ## Agentes de IA y herramientas local-first
 
 | Proyecto | Descripción | Tecnologías | Periodo |
 |---|---|---|---|
-| [spanish-learning](spanish-learning.md) |  | Claude Code, Anki, base di conoscenza locale | 07/2026, en pausa |
-| [legal-consultant](legal-consultant.md) | Local-first project to navigate through Italian legislation with a simple MCP server | Python, server MCP, SQLite FTS5 (BM25), Claude Desktop, API Open Data di Normattiva | 06/2026 - en curso |
-| [local-audio-transcriptor](local-audio-transcriptor.md) |  | Python, WhisperX (faster-whisper), yt-dlp, ffmpeg, pyannote, Ollama | 06/2026 - 07/2026, en pausa |
-| [template-claude-developing](template-claude-developing.md) | A customized Claude code setup for starting a project from scratch (or.... boosting it!) | Claude Code, Markdown, Python, PowerShell | 06/2026 - en curso |
-| [lettore-doc](lettore-doc.md) |  | Python, PowerShell, graphify, MkDocs | 05/2026 - en curso |
+| [spanish-learning](spanish-learning.md) | Tutoría de español construida sobre Claude Code y una base de conocimiento local. | Claude Code, Anki, base de conocimiento local | 07/2026, en pausa |
+| [legal-consultant](legal-consultant.md) | Servidor MCP local para investigar el derecho italiano desde Claude Desktop. | Python, servidor MCP, SQLite FTS5 (BM25), Claude Desktop, API Open Data de Normattiva | 06/2026 - en curso |
+| [local-audio-transcriptor](local-audio-transcriptor.md) | Transcripción offline de audio y vídeo a texto consultable, con WhisperX. | Python, WhisperX (faster-whisper), yt-dlp, ffmpeg, pyannote, Ollama | 06/2026 - 07/2026, en pausa |
+| [template-claude-developing](template-claude-developing.md) | Sistema de memoria, documentación y control de versiones para proyectos con Claude Code y Codex. | Claude Code, Markdown, Python, PowerShell | 06/2026 - en curso |
+| [lettore-doc](lettore-doc.md) | Pipeline que convierte documentación local en un vault privado y una taxonomía de competencias. | Python, PowerShell, graphify, MkDocs | 05/2026 - en curso |
 
 ## Seguridad e infraestructura autoalojada
 
 | Proyecto | Descripción | Tecnologías | Periodo |
 |---|---|---|---|
-| [telegram-drive-secure](telegram-drive-secure.md) | A customization from the https://github.com/caamer20/Telegram-Drive repo without forking it. | Tauri, Rust, React (fork) | 07/2026, en pausa |
-| [pw-manager](pw-manager.md) | A complete 24/7 workflow for personal password management, secrets, authenticator with vaultwarden and enteAuth | Vaultwarden, Caddy, Docker Compose, deSEC (DNS dinamico) | 06/2026 - en curso |
-| [sync-dev](sync-dev.md) | Just a simple repo for syncing development personal projects among different SSDs | PowerShell, robocopy, Utilità di pianificazione di Windows | 06/2026 - en curso |
-| [home-lab-cybersec-networking](home-lab-cybersec-networking.md) |  | OPNsense, VLAN 802.1Q, TrueNAS (previsto) | 01/2026 - en curso |
+| [telegram-drive-secure](telegram-drive-secure.md) | Personalización de Telegram-Drive, app de escritorio que guarda archivos en Telegram. | Tauri, Rust, React (fork) | 07/2026, en pausa |
+| [pw-manager](pw-manager.md) | Gestor de contraseñas autoalojado en Vaultwarden, con TLS y DNS dinámico. | Vaultwarden, Caddy, Docker Compose, deSEC (DNS dinamico) | 06/2026 - en curso |
+| [sync-dev](sync-dev.md) | Copia de seguridad de proyectos de desarrollo en Windows solo con herramientas nativas. | PowerShell, robocopy, Programador de tareas de Windows | 06/2026 - en curso |
+| [home-lab-cybersec-networking](home-lab-cybersec-networking.md) | Red doméstica segmentada con firewall OPNsense, VLAN y servicios autoalojados. | OPNsense, VLAN 802.1Q, TrueNAS (previsto) | 01/2026 - en curso |
 
 ## Finanzas personales y automatización de trading
 
 | Proyecto | Descripción | Tecnologías | Periodo |
 |---|---|---|---|
-| [real-estate](real-estate.md) |  | Python, TypeScript, React, Excel | 08/2026 - en curso |
-| [fiscal-toolkit](fiscal-toolkit.md) |  | Node.js, TypeScript, SQLite (node:sqlite), Vitest | 07/2026 - en curso |
-| [trader-bot](trader-bot.md) |  | Python, vectorbt, Docker, IB Gateway, PostgreSQL, Prometheus, Grafana | 06/2026, en pausa |
+| [real-estate](real-estate.md) | Evaluación de la compra de un inmueble en Italia, con un libro Excel de fórmulas vivas. | Python, TypeScript, React, Excel | 08/2026 - en curso |
+| [fiscal-toolkit](fiscal-toolkit.md) | Del bruto al neto de un asalariado en Italia, con cada partida ligada a su norma. | Node.js, TypeScript, SQLite (node:sqlite), Vitest | 07/2026 - en curso |
+| [trader-bot](trader-bot.md) | Bot de trading algorítmico para Interactive Brokers, con estrategias componibles. | Python, vectorbt, Docker, IB Gateway, PostgreSQL, Prometheus, Grafana | 06/2026, en pausa |
 
 ## Hardware, embebidos y personalización de dispositivos
 
 | Proyecto | Descripción | Tecnologías | Periodo |
 |---|---|---|---|
-| [analog-to-digital-VHS-converter](analog-to-digital-vhs-converter.md) | A personal project to collect memories coming from tapes | OBS Studio, StarTech SVID2USB232, Topaz Video AI (previsto) | 06/2026, en pausa |
-| [e-scooter-diagnosys](e-scooter-diagnosys.md) |  | Python, RapidOCR, grafici SVG, HTML verso PDF con chrome-headless-shell | 07/2025 - en curso |
-| [sony-xperia-1-III-customization](sony-xperia-1-iii-customization.md) |  | LineageOS 22.2, Android, Python | 2025, en pausa |
-| [gps-time-synchronization-arduino-stm32](gps-time-synchronization-arduino-stm32.md) | Bachelor degree project | Arduino (C++), STM32 HAL, Contiki OS, Python 2.7 (pySerial) | 2017, finalizado |
+| [analog-to-digital-VHS-converter](analog-to-digital-vhs-converter.md) | Cadena documentada para digitalizar cintas VHS en un máster de conservación. | OBS Studio, StarTech SVID2USB232, Topaz Video AI (previsto) | 06/2026, en pausa |
+| [e-scooter-diagnosys](e-scooter-diagnosys.md) | Diagnóstico como usuario final de un defecto en garantía en las baterías de un patinete eléctrico. | Python, RapidOCR, gráficos SVG, HTML a PDF con chrome-headless-shell | 07/2025 - en curso |
+| [sony-xperia-1-III-customization](sony-xperia-1-iii-customization.md) | Runbooks y scripts para un Sony Xperia 1 III con LineageOS. | LineageOS 22.2, Android, Python | 2025, en pausa |
+| [gps-time-synchronization-arduino-stm32](gps-time-synchronization-arduino-stm32.md) | Tesis de grado: deriva del reloj de Arduino y STM32 medida frente al tiempo GPS. | Arduino (C++), STM32 HAL, Contiki OS, Python 2.7 (pySerial) | 2017, finalizado |
 
 ## Juegos, aficiones y herramientas de colección
 
 | Proyecto | Descripción | Tecnologías | Periodo |
 |---|---|---|---|
-| [retrogame-mod-pok-dev](retrogame-mod-pok-dev.md) |  | Python, formati di salvataggio delle generazioni 1-3 | 08/2026 - en curso |
-| [crosswords](crosswords.md) | A personal repo to develop new crossword games (italian language) | TypeScript, Vite, Web Worker | 07/2026, finalizado |
-| [pok--competitive-teambuilder](pok-competitive-teambuilder.md) | A customizable tool for building competitive teams for pokèmon champions | Node.js 20, TypeScript, Fastify, Vite | 06/2026, en pausa |
-| [totocalcio](totocalcio.md) | A tool for investigating statistic pattern in the historical italian betting game | nessuna ancora: brief di ricerca senza codice | 06/2026, en pausa |
-| [pok-collecting_update_collection](pok-collecting-update-collection.md) | Just a personal project to update my collection | Python, xlwings, openpyxl, SQLite, API REST di CardTrader | 05/2026 - 06/2026, en pausa |
+| [retrogame-mod-pok-dev](retrogame-mod-pok-dev.md) | Investigación y código para trasladar datos de juego entre consolas y generaciones. | Python, formatos de guardado de las generaciones 1-3 | 08/2026 - en curso |
+| [crosswords](crosswords.md) | Constructor de crucigramas al estilo italiano que funciona en el navegador, sin servidor. | TypeScript, Vite, Web Worker | 07/2026, finalizado |
+| [pok--competitive-teambuilder](pok-competitive-teambuilder.md) | Generador de equipos competitivos con reglas deterministas, en TypeScript. | Node.js 20, TypeScript, Fastify, Vite | 06/2026, en pausa |
+| [totocalcio](totocalcio.md) | Brief de investigación, aún sin código, para un dataset histórico del Totocalcio. | ninguna todavía: brief de investigación sin código | 06/2026, en pausa |
+| [pok-collecting_update_collection](pok-collecting-update-collection.md) | Actualización de precios de una colección de cartas guardada en Excel. | Python, xlwings, openpyxl, SQLite, API REST de CardTrader | 05/2026 - 06/2026, en pausa |
 
 ## Apps personales y bots
 
 | Proyecto | Descripción | Tecnologías | Periodo |
 |---|---|---|---|
-| [civitanext](civitanext.md) |  | Next.js 16, React 19, TypeScript, Prisma 7, PostgreSQL, Auth.js | 07/2026 - en curso |
-| [app-cross-training](app-cross-training.md) |  | Flutter, Dart | 06/2026, en pausa |
-| [holiday-template](holiday-template.md) | A free-customized interactive holiday tracker | JavaScript (moduli ES), Firebase Firestore e Hosting, Leaflet, Python, FastAPI | 06/2026 - en curso |
-| [blog](blog.md) |  | Next.js 16, React 19, Tailwind 4, MDX | 05/2026 - en curso |
-| [my-wedding-day](my-wedding-day.md) |  | React 18, TypeScript, Firebase (Firestore, Authentication, Cloud Functions, Hosting) | 04/2026 - en curso |
-| [telegram-bot](telegram-bot.md) |  | Python, API Bot di Telegram | 09/2025 - 06/2026, en pausa |
+| [civitanext](civitanext.md) | Plataforma web de participación cívica para los jóvenes de una ciudad. | Next.js 16, React 19, TypeScript, Prisma 7, PostgreSQL, Auth.js | 07/2026 - en curso |
+| [app-cross-training](app-cross-training.md) | App móvil Flutter para programar entrenamientos de cross-training. | Flutter, Dart | 06/2026, en pausa |
+| [holiday-template](holiday-template.md) | Plantilla de app web para planificar un viaje en pareja, sincronizada con Firebase. | JavaScript (módulos ES), Firebase Firestore y Hosting, Leaflet, Python, FastAPI | 06/2026 - en curso |
+| [blog](blog.md) | Blog personal en Next.js, exportado como sitio estático y publicado en GitHub Pages. | Next.js 16, React 19, Tailwind 4, MDX | 05/2026 - en curso |
+| [my-wedding-day](my-wedding-day.md) | App web React y Firebase para organizar una boda real, de los invitados a la fiesta. | React 18, TypeScript, Firebase (Firestore, Authentication, Cloud Functions, Hosting), Terraform | 04/2026 - en curso |
+| [telegram-bot](telegram-bot.md) | Bot de Telegram en Python con SQLite en local y PostgreSQL en la nube. | Python, API de bots de Telegram | 09/2025 - 06/2026, en pausa |

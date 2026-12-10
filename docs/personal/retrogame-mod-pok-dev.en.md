@@ -1,7 +1,9 @@
 # retrogame-mod-pok-dev
 
+Research and code for moving game data across consoles and generations.
+
 - **Repository**: [alesop95/retrogame-mod-pok-dev](https://github.com/alesop95/retrogame-mod-pok-dev)
-- **Technologies**: Python, formati di salvataggio delle generazioni 1-3
+- **Technologies**: Python, save formats of generations 1-3
 - **Period**: 08/2026 - ongoing
 
 Technical research, code and procedures for reading, verifying and transforming Pokémon data across consoles and generations, with the goal of completing a collection in Pokémon Home starting from owned cartridges and consoles. The repository is split into ten subprojects that move forward in parallel, from Nintendo 3DS modding and cartridge dumps to battery replacement, and from local wireless trading with the Nintendo Switch to recreating historical distributions and events.

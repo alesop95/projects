@@ -1,5 +1,7 @@
 # retrogame-mod-pok-dev
 
+Ricerca e codice per trasferire dati di gioco fra console e generazioni diverse.
+
 - **Repository**: [alesop95/retrogame-mod-pok-dev](https://github.com/alesop95/retrogame-mod-pok-dev)
 - **Tecnologie**: Python, formati di salvataggio delle generazioni 1-3
 - **Periodo**: 08/2026 - in corso
