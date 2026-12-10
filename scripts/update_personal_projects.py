@@ -150,7 +150,7 @@ LABELS = {
         "state_concluso": "concluso",
         "state_sospeso": "sospeso",
         "from_readme": "Dal README",
-        "index_title": "Personal projects",
+        "index_title": "Progetti personali",
         "index_intro": (
             "I progetti personali, raggruppati per area. Per ciascuno la pagina riporta "
             "tecnologie, periodo e stato, e il collegamento al repository quando è pubblico."
@@ -212,7 +212,7 @@ LABELS = {
         "state_concluso": "finalizado",
         "state_sospeso": "suspendido",
         "from_readme": "Del README",
-        "index_title": "Personal projects",
+        "index_title": "Proyectos personales",
         "index_intro": (
             "Proyectos personales, agrupados por área. Cada página indica tecnologías, periodo "
             "y estado, y enlaza el repositorio cuando es público."

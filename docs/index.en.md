@@ -1,8 +1,19 @@
-# Projects
+# Overview
 
-Navigator of Alessio Sopranzi's personal and professional projects, meant as a detailed companion to the [CV](https://github.com/alesop95/my-cv) and to the [skills taxonomy](https://alesop95.github.io/skills/): the CV states skills and projects concisely, this site tells their technical context in full, without having to read every single README on GitHub.
+The detail behind Alessio Sopranzi's [CV](https://github.com/alesop95/my-cv) and his [skills taxonomy](https://alesop95.github.io/skills/). The CV names each project in one line; here each one has a page with its context, technologies, period and status.
 
-## Structure
+## [Company projects](company/index.md)
 
-- **[Personal projects](personal/index.md)**: public GitHub repositories, generated and updated automatically by `scripts/update_personal_projects.py` from each repository's real metadata (description, main language, last commit date).
-- **[Company projects](company/index.md)**: professional projects carried out for the current employer, told in a **fully anonymized** form (no company, client or internal system name): written and reviewed by hand, never generated automatically from the original content, for confidentiality reasons.
+Work done for the current employer, from networking and security to portals and services built on language models. The pages are written by hand and anonymised: no names of companies, clients, suppliers or internal systems, except public products.
+
+## [Personal projects](personal/index.md)
+
+Personal repositories, grouped by area: audio, agents and local tools, security and self-hosted infrastructure, personal finance, hardware, games and apps. Where the repository is public, the page links to it.
+
+## [Academic projects](academic/index.md)
+
+Theses and projects from the bachelor's degree in Electronic Engineering and the master's degree in Telecommunications Engineering.
+
+## [Courses and events](courses/index.md)
+
+Technical training and programmes followed outside university and work.

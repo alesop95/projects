@@ -28,3 +28,9 @@ le variabili CSS del tema, sia per lo schema chiaro (default) sia per quello scu
   --md-accent-fg-color--transparent: #8AA7CC1a;
   --md-typeset-a-color: #8AA7CC;
 }
+
+/* Logo del volto più grande del predefinito (1.2rem), richiesta del 2026-12-10. */
+.md-header__button.md-logo img {
+  height: 2.2rem;
+  width: 2.2rem;
+}

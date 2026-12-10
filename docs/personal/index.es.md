@@ -1,4 +1,4 @@
-# Personal projects
+# Proyectos personales
 
 Proyectos personales, agrupados por área. Cada página indica tecnologías, periodo y estado, y enlaza el repositorio cuando es público.
 

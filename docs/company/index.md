@@ -1,4 +1,4 @@
-# Company projects
+# Progetti aziendali
 
 Progetti professionali svolti per il datore di lavoro attuale. Ogni voce è raccontata in forma **completamente anonimizzata**: nessun nome di azienda, cliente, fornitore o sistema interno, solo il contesto tecnico e il ruolo svolto.
 

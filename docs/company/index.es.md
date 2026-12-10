@@ -1,4 +1,4 @@
-# Company projects
+# Proyectos de empresa
 
 Proyectos profesionales realizados para el empleador actual. Cada entrada se relata en forma **completamente anonimizada**: ningún nombre de empresa, cliente, proveedor o sistema interno, solo el contexto técnico y el rol desempeñado.
 

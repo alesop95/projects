@@ -72,12 +72,22 @@ plugins:
           default: true
           name: Italiano
           build: true
+          nav_translations:
+            Academic: Accademici
+            Company: Aziendali
+            Courses: Corsi
+            Personal: Personali
         - locale: en
           name: English
           build: true
         - locale: es
           name: Español
           build: true
+          nav_translations:
+            Academic: Académicos
+            Company: Empresa
+            Courses: Cursos
+            Personal: Personales
 
 markdown_extensions:
   - pymdownx.highlight
