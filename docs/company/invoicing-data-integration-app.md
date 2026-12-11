@@ -1,21 +1,23 @@
 # Applicazione di integrazione con il gestionale e parsing dati di fatturazione
 
-**Settore**: azienda di servizi linguistici e traduzione professionale
+**Settore**: PMI di servizi alle imprese
 
 **Periodo**: 11/2024 - in corso
 
-**Ruolo**: IT Manager: presa in carico, documentazione e messa in esercizio su macchina virtuale
+**Ruolo**: IT Manager: presa in carico di un'applicazione già esistente, messa in esercizio su macchina virtuale, riscrittura della conversione, ambienti di test e produzione, irrobustimento della macchina
 
-**Tecnologie**: Next.js e React, Python con Flask, XML-RPC verso un gestionale ERP open source, elaborazione di file Excel, Ubuntu su macchina virtuale
+**Tecnologie**: React con Material UI, Python con Flask, XML-RPC verso un gestionale ERP open source, openpyxl, nginx, systemd, Ubuntu su Proxmox VE
 
 ## Contesto
 
-Per un grande cliente la fatturazione mensile richiede un report che il gestionale non produce da solo: i dati che il cliente chiede, cioè quantità e tariffe per ogni ordine, stanno sulle righe degli ordini e non sulla testata, e ricostruirli a mano ogni mese era lento e soggetto a errori.
+Serviva un report di fatturazione mensile che il gestionale non produce da solo: i dati richiesti, cioè quantità e tariffe per ogni ordine, stanno sulle righe degli ordini e non sulla testata, e ricostruirli a mano ogni mese era lento e soggetto a errori.
 
 ## Cosa è stato fatto
 
-L'applicazione è stata sviluppata da un ex collega; io l'ho presa in carico, l'ho documentata passo per passo e l'ho messa in esercizio su una macchina virtuale interna, dove prima girava su una singola postazione. Il frontend Next.js e il backend Python Flask ricevono il riepilogo mensile inviato dal cliente in Excel, leggono dal gestionale via XML-RPC le righe degli ordini corrispondenti e restituiscono il report completo, da cui parte la fatturazione.
+L'applicazione di partenza esisteva già; io l'ho presa in carico e l'ho messa in esercizio su una macchina virtuale interna, dove prima girava su una singola postazione. Il frontend React e il backend Python Flask ricevono il periodo di riferimento, leggono dal gestionale via XML-RPC le righe degli ordini corrispondenti e restituiscono il file da consegnare.
 
-## Risultato
+Il rilascio l'ho impostato con nginx come reverse proxy: serve la build statica del frontend e inoltra al backend, ridotto a sole API, le rotte dell'applicazione. Gli ambienti sono separati: la produzione parte dal ramo principale, lo staging da un ramo di sviluppo con un backend dedicato, e il codice arriva sulla macchina con un pull da Git. Sulla sessione di collegamento al gestionale ho aggiunto una cache, che ha ridotto di oltre la metà i tempi di conversione.
 
-La rendicontazione mensile per il cliente è una procedura di caricamento e scaricamento invece di una ricostruzione manuale, e non dipende più dal computer di una singola persona.
+Ho poi riscritto la conversione. Prima l'operatore ricostruiva a mano il file finale partendo da un export intermedio; ora l'applicazione scrive i valori in posizione sul foglio del riepilogo del cliente, conservando formule e struttura, e produce direttamente il file consegnabile con un foglio di controllo che elenca ogni valore modificato. La logica l'ho dedotta confrontando coppie reali di file di partenza e file consegnato.
+
+Ho ripulito il repository e ridotto le dipendenze. Ho irrobustito la macchina con interventi documentati e reversibili.

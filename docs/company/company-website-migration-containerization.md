@@ -1,23 +1,31 @@
-# Migrazione, containerizzazione ed evoluzione del sito aziendale
+# Sito aziendale intrawelt.com: migrazione, ricostruzione e messa in produzione
 
 **Settore**: azienda di servizi linguistici e traduzione professionale
 
 **Periodo**: 07/2026 - in corso
 
-**Ruolo**: IT Manager, architettura degli ambienti, sistemista
+**Ruolo**: IT Manager e co-autore: infrastruttura, ambienti, rilascio e sicurezza; traduzione del sito in sviluppo
 
-**Tecnologie**: WordPress, Docker Compose, Caddy, Proxmox VE, Next.js, Payload CMS, PostgreSQL, GitHub Actions
+**Tecnologie**: Next.js, Payload CMS, PostgreSQL, TypeScript, Docker, Caddy, Proxmox VE, Microsoft Graph, Vitest, Playwright, WordPress (sito di partenza)
 
 ## Contesto
 
-Il sito aziendale, basato su WordPress, era ospitato da un provider esterno, e un rifacimento commissionato a un'agenzia esterna non era arrivato a un risultato pubblicabile. L'azienda ha deciso di riportare il sito sotto il proprio controllo diretto, prima mettendo in sicurezza ciò che esisteva, poi ricostruendolo internamente su uno stack proprio.
+Il sito aziendale, [intrawelt.com](https://intrawelt.com/), girava su WordPress presso un hosting esterno. L'azienda ha deciso di riportarlo sotto il proprio controllo e poi di ricostruirlo su uno stack proprio. È un lavoro a più mani: il codice applicativo è in gran parte del team di sviluppo, io sono co-autore e conduco tutto ciò che sta fra il codice e la produzione.
 
-## Cosa è stato fatto
+## Cosa ho fatto
 
-La prima fase è la migrazione: il sito WordPress è stato portato 1:1 dall'hosting esterno a una macchina virtuale sulla rete interna, containerizzato (web server, database e reverse proxy in container separati) e servito in LAN con redirect DNS. Questa copia resta come ambiente di riferimento, in sola lettura, per la migrazione dei contenuti.
+**Migrazione.** Ho portato il sito WordPress 1:1 dall'hosting esterno a una macchina virtuale interna, containerizzato con web server, database e reverse proxy separati. Quella copia resta in sola lettura come riferimento per migrare i contenuti.
 
-La seconda fase, in corso, è la ricostruzione. Il nuovo sito si sviluppa su Next.js con Payload come CMS e PostgreSQL come database, con uno schema dei contenuti progettato da zero invece di ereditare la struttura di WordPress. Gli ambienti sono separati per funzione: sviluppo e staging su una macchina virtuale interna raggiungibile solo dalla LAN, produzione su un server cloud dedicato e già messo in sicurezza (accesso SSH solo a chiave, firewall ristretto ai servizi pubblici), che non compila niente ma esegue l'immagine container prodotta dalla pipeline di build. Il codice è versionato nell'organizzazione GitHub aziendale, con un ramo di staging e l'integrazione del lavoro tramite pull request. Il CMS è già trilingue (italiano, inglese, tedesco), con utenti a ruoli, tassonomie, blocchi di contenuto e impostazioni globali; sul frontend sono in lavorazione le pagine una alla volta a partire dai design token condivisi, con la decisione esplicita che il sito debba funzionare bene da telefono, e una vetrina in LAN permette di rivedere lo stato del sito prima del rilascio. Sono pianificati backup cifrati con copia off-site e una prova di ripristino prima della messa in produzione.
+**Ambienti e rilascio.** Tre rami legati a tre macchine: rami di sviluppo per tema, staging come vetrina raggiungibile solo dalla LAN, produzione su un server cloud con Caddy davanti e l'immagine costruita sulla macchina di produzione. Ho aperto e unito le pull request di rilascio, compresa quella della messa in produzione, e dopo il lancio ho fissato la regola per cui ogni correzione si sviluppa e si prova su staging e va in produzione con una sola pull request.
+
+**Sicurezza.** Ho misurato che il firewall di sistema non protegge le porte pubblicate da Docker e ho legato il database alla sola interfaccia locale, con la verifica prima e dopo. Ho portato gli aggiornamenti di sicurezza dello stack (Next.js, React, sharp, Node) e ho reso l'immagine riproducibile fuori dalla macchina di sviluppo, con utente non privilegiato e nessun file di ambiente dentro.
+
+**Posta, dati e salvataggi.** La posta dei moduli passa da Microsoft Graph con un permesso limitato a una sola casella e un certificato. La misura del traffico non riconosce il visitatore fra una visita e l'altra, i dati raccolti si conservano dodici mesi (la newsletter fino alla disiscrizione) e un salvataggio notturno gira in un contenitore dedicato verso lo storage di rete.
+
+**Traduzione del sito, in sviluppo.** Sto costruendo lo strumento che esporta e reimporta i testi in XLIFF, tiene lo stato di traduzione nel CMS e protegge i segnaposto dei testi fissi del codice.
+
+**Metodo.** Il repository lavora con memoria versionata, registro delle decisioni, prove automatiche (Vitest e Playwright, su un database di prova separato) e agenti di IA sotto regole scritte, con commit e push sempre manuali. Le decisioni di infrastruttura del sito stanno nel progetto di rete che conduco.
 
 ## Risultato
 
-Il sito esistente è oggi interamente sotto controllo interno e containerizzato. L'infrastruttura del nuovo sito è pronta sui due ambienti, e lo sviluppo applicativo è in corso: la pubblicazione non è ancora avvenuta.
+Il nuovo sito è in produzione su intrawelt.com dal 16/11/2026, con rilasci successivi fino all'aggiornamento di sicurezza dell'11/12/2026. Oggi è servito in italiano; le altre lingue e lo strumento di traduzione arriveranno dopo.

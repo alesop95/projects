@@ -1,6 +1,6 @@
 # Portal de gestión de activos de TI y cumplimiento ISO/IEC 27001
 
-**Sector**: empresa de servicios lingüísticos y traducción profesional
+**Sector**: pyme de servicios a empresas
 
 **Periodo**: 06/2026 - en curso
 

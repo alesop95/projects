@@ -52,7 +52,6 @@ from pathlib import Path
 
 EXCLUDE_NAMES = {
     "my-cv", "skills", "projects", "prova",
-    "windows-status",  # tooling di sistema, non un "progetto" da vetrina
     "$RECYCLE.BIN", "System Volume Information", ".pnpm-store", ".claude",
 }
 

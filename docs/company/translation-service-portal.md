@@ -7,26 +7,32 @@
 
 **Periodo**: 10/2024 - in corso
 
-**Ruolo**: IT Manager, sviluppo dell'integrazione con il gestionale aziendale
+**Ruolo**: IT Manager del progetto; dal 2026 anche sviluppo, sicurezza, rilascio e decisioni architetturali
 
-**Tecnologie**: Next.js (App Router), React, TypeScript strict, Prisma su MariaDB, Zod, bcrypt, JWT, Tailwind CSS, MJML per le email transazionali, upload in streaming, pnpm workspace, deployment su VPS con PM2 e Nginx
+**Tecnologie**: Next.js (App Router), React, TypeScript strict, Prisma su MariaDB, Zod, JWT su cookie httpOnly, Tailwind CSS, MJML e SMTP per le email transazionali, upload in streaming, Jest, pnpm workspace, Node.js, PM2, Nginx e systemd su VPS; backend Python FastAPI separato per analisi e stima
 
 ## Contesto
 
-Il servizio di traduzione rivolto ai clienti aveva bisogno di un portale SaaS proprio, con un modello di accesso su più livelli e un flusso completo di gestione degli incarichi di traduzione, dalla richiesta di preventivo al caricamento dei file fino al completamento.
+Il servizio di traduzione rivolto ai clienti aveva bisogno di un portale SaaS proprio: il cliente carica i documenti, riceve una stima in crediti, avvia l'incarico e ne segue lo stato, senza passare da una richiesta manuale. Il portale dialoga con il sistema di gestione dei progetti di traduzione, con un backend di analisi e stima e con il gestionale aziendale.
 
-## Cosa è stato fatto
+## Come è fatto
 
-Il portale è un prodotto di squadra: il codice è scritto in gran parte da colleghi, e io seguo il progetto come IT Manager dal suo avvio. Il mio contributo diretto al codice, dal 2026, riguarda l'integrazione con il gestionale aziendale, descritta nell'ultimo capoverso.
+Il portale è un prodotto di squadra. L'impianto applicativo è del resto del team, che scrive la maggior parte del codice: un'architettura a livelli orientata al dominio, con il dominio indipendente dal framework (`core`), le implementazioni verso database e servizi esterni (`infra`) e rotte sottili che si limitano a validare, autorizzare e chiamare un servizio (`app`). Un composition root unico assembla i servizi per ogni richiesta e istanzia in modo lazy le integrazioni lente. Le regole di visibilità dei dati stanno nel livello di servizio e non nelle rotte, con cinque ruoli, dal cliente al super-amministratore. Il concetto di "consumer" unifica clienti privati, aziende e team, e la fatturazione funziona a crediti prepagati di due tipi.
 
-L'architettura è domain-driven, con separazione netta tra dominio (`core`, logica di business indipendente dal framework) e infrastruttura (`infra`, implementazioni concrete verso database e servizi esterni), collegate tramite interfacce di repository e un composition root unico che assembla i servizi per ogni richiesta. L'autorizzazione si basa su cinque ruoli (utente finale, capo team, project manager, amministratore, super-amministratore), con le regole di visibilità dei dati applicate nel livello di servizio e non nelle singole rotte, così la logica di scoping resta in un solo posto.
+## Il mio contributo
 
-Il dominio centrale è l'incarico di traduzione: ogni incarico ha un proprio workflow di stato, i file in ingresso e in uscita, una o più coppie di lingue e un'analisi automatica che stima il costo prima dell'avvio. La fatturazione ai clienti funziona a crediti prepagati di due tipi, standard e premium, con un registro delle transazioni; dal 2026 il calcolo dei crediti premium avviene dentro il portale invece che nel servizio esterno. Il concetto di "consumer" unifica sotto un'unica astrazione clienti privati, aziende e team, e il ruolo di capo team, aggiunto ai quattro iniziali, permette a un'azienda cliente di distribuire crediti e progetti fra i propri gruppi di lavoro.
+Seguo il progetto come IT Manager dal suo avvio. Dal 2026 lavoro anche sul codice e sulle scelte di progetto, in cinque aree.
 
-Le integrazioni esterne, cioè il sistema di gestione progetti e memorie di traduzione e il backend di calcolo e orchestrazione, sono istanziate in modo lazy dal composition root, così una dipendenza lenta non blocca l'intera richiesta. Il caricamento dei file avviene in streaming, senza bufferizzare in memoria gli allegati grandi, con lo storage fuori dalla web root; in produzione ha richiesto di disattivare il buffering del proxy Nginx sulle rotte API, senza il quale gli upload grandi fallivano senza errori. Il portale accetta anche cartelle e archivi con più lingue di destinazione. L'interfaccia, in italiano e inglese, ha un'internazionalizzazione scritta senza librerie di terze parti, con risoluzione della lingua per cookie, poi header del browser, poi lingua predefinita.
+**Integrazione con il gestionale (2026-05 - 2026-07).** Ho esteso lo schema a porte e adattatori introdotto per il gestionale e ho preso le decisioni di dominio che lo reggono, ciascuna registrata come ADR: l'addebito dei crediti sull'utente con la fatturazione sull'azienda, l'ordine di vendita solo per i servizi premium e in bozza, la guardia contro il doppio avvio di un incarico e l'annullo con rimborso, il tracciamento del riferimento d'ordine sulle transazioni di credito senza entità nuove. L'integrazione non è mai andata in produzione: dopo il ritiro dall'ambiente di collaudo l'ho sospesa con una decisione esplicita, perché il modello di fatturazione andava prima consolidato.
 
-Il mio contributo di codice è l'integrazione con il gestionale aziendale: la creazione automatica degli ordini di vendita all'avvio di un incarico, con la mappatura di clienti e servizi. L'integrazione è stata sviluppata su un ramo dedicato, è stata ritirata dall'ambiente di collaudo a luglio 2026 e oggi è sospesa.
+**Calcolo e integrazione con il backend di stima.** Ho fissato la regola per cui l'analisi preliminare di un progetto si fa una volta sola sul sorgente e non a ogni lingua, con le prove che confrontano il calcolo con il foglio di logica aziendale. Sul backend Python ho progettato il controllo d'accesso come middleware globale, così che ogni richiesta in ingresso passi da un unico punto, e ho separato i token per chiamate, callback e avanzamento, ognuno con il proprio ambito.
+
+**Sicurezza e manutenzione in produzione (2026-10 - oggi).** Lavoro sulla sicurezza e sulla manutenzione in produzione: controlli d'accesso, limiti di frequenza, aggiornamento delle dipendenze, rilascio ripetibile.
+
+**Rilascio.** Un rilascio ripetibile, con sonde in sola lettura che verificano lo stato del server prima e dopo.
+
+**Governo del progetto.** Ho introdotto il sistema di documentazione con ADR, schede tecniche e memoria versionata, poi adottato dal team, e la scheda degli obblighi esterni che collega il prodotto all'AI Act, a ISO/IEC 42001 e a NIS2.
 
 ## Risultato
 
-Un portale self-service in produzione su [scenia.it](https://scenia.it/), con cui i clienti aziendali caricano i documenti, ricevono una stima in crediti e avviano l'incarico senza passare da una richiesta manuale.
+Un portale self-service in produzione su [scenia.it](https://scenia.it/), con cui i clienti aziendali caricano i documenti, ricevono una stima in crediti e avviano l'incarico. Oggi il mio lavoro sul prodotto è soprattutto di sicurezza, manutenzione e rilascio; l'integrazione con il gestionale resta sospesa.

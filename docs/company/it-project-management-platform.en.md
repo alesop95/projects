@@ -1,6 +1,6 @@
 # Containerized deployment of an open-source project management platform
 
-**Sector**: language services and professional translation company
+**Sector**: SME providing business services
 
 **Period**: 10/2025, installed and not in use
 
@@ -14,7 +14,7 @@ Planning activities with dependencies and deadlines called for evaluating a tool
 
 ## What was done
 
-Containerized deployment of OpenProject with the official Docker Compose setup on an internal virtual machine, with the network configuration needed to reach it from workstations and outgoing mail for notifications. After the disk ran out of space, the machine was resized.
+Containerized deployment of OpenProject with the official Docker Compose setup on an internal virtual machine, with the network configuration needed to reach it from workstations and outgoing mail for notifications. The disk was resized.
 
 ## Result
 

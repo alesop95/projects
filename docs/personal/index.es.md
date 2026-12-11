@@ -69,3 +69,9 @@ Proyectos personales, agrupados por área. Cada página indica tecnologías, per
 | [blog](blog.md) | Blog personal en Next.js, exportado como sitio estático y publicado en GitHub Pages. | Next.js 16, React 19, Tailwind 4, MDX | 05/2026 - en curso |
 | [my-wedding-day](my-wedding-day.md) | App web React y Firebase para organizar una boda real, de los invitados a la fiesta. | React 18, TypeScript, Firebase (Firestore, Authentication, Cloud Functions, Hosting), Terraform | 04/2026 - en curso |
 | [telegram-bot](telegram-bot.md) | Bot de Telegram en Python con SQLite en local y PostgreSQL en la nube. | Python, API de bots de Telegram | 09/2025 - 06/2026, en pausa |
+
+## Sin categorizar
+
+| Proyecto | Descripción | Tecnologías | Periodo |
+|---|---|---|---|
+| [windows-status](windows-status.md) | Configuración abstracta y reproducible que deja un Windows 11 recién instalado aligerado y protegido: fotografía del estado, debloat con herramientas fijadas y verificadas, línea base de seguridad y monitorización. | PowerShell 5.1, Python, winget, Veeam Agent, Prometheus, Grafana | 06/2026 - en curso |

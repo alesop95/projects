@@ -1,27 +1,27 @@
 # Diseño y documentación de la red corporativa
 
-**Sector**: empresa de servicios lingüísticos y traducción profesional
+**Sector**: pyme de servicios a empresas
 
-**Periodo**: 10/2024 - en curso
+**Periodo**: 10/2024 - en curso; repositorio de documentación desde 06/2026
 
-**Rol**: IT Manager, administrador de red
+**Rol**: IT Manager, responsable técnico de la red y de los proveedores de TI
 
-**Tecnologías**: Proxmox VE, PowerShell, Python, API REST de Proxmox para los snapshots de la infraestructura, topología en JSON como fuente de verdad con un mapa HTML generado, documentación técnica alineada con ISO/IEC 27001
+**Tecnologías**: VLAN 802.1Q, firewall de sede, VPN IPsec site-to-site, Wi-Fi 7 gestionado en la nube, Proxmox VE y su API REST, plataformas RMM y EDR, Microsoft 365 con SPF, DKIM y DMARC, autoridad de certificación interna, recogida centralizada de registros, Netdata, PowerShell, Python, topología en JSON como fuente de verdad con mapa generado, ISO/IEC 27001:2022
 
 ## Contexto
 
-El historial de intervenciones sobre la red corporativa (topología, firewall, virtualización) no contaba con documentación centralizada y reconstruible: cada intervención corría el riesgo de depender de la memoria de quien la había ejecutado, sin un snapshot actual fiable del estado de la infraestructura del que partir.
+Cuando asumí la TI, la historia de la red (topología, firewall, virtualización, enlaces) no tenía una documentación centralizada: cada intervención dependía de la memoria de quien la había hecho y no existía una imagen fiable del estado actual desde la que partir. Desde 2024 he llevado los cambios estructurales, de la nueva línea de fibra al servidor de virtualización, y desde junio de 2026 los he llevado a un repositorio que reconstruye la red desde 2023 y la describe tal como es hoy.
 
 ## Qué se hizo
 
-Repositorio de documentación y diseño de la red con doble capa: una narrativa para el diario operativo y el contexto extendido, y una técnica versionada con fichas estructuradas, la cronología de las intervenciones y la documentación del firewall y demás componentes, con un enfoque orientado al cumplimiento de ISO/IEC 27001 para la parte de seguridad de red. Un script de PowerShell consulta la API REST del hipervisor Proxmox VE y produce un snapshot del estado de la infraestructura virtualizada; un segundo script compara la topología documentada con los snapshots y señala las diferencias. Las direcciones IP reales de la infraestructura quedan fuera del repositorio versionado.
+Soy el responsable técnico de la red: decido los cambios, los aplico yo mismo en los equipos o los apruebo, trato con el proveedor de soporte y con los demás proveedores, y respondo ante la dirección. En el repositorio trabajo con agentes de IA que redactan documentos, scripts y comprobaciones bajo reglas escritas; cada cambio y cada commit pasan por mí.
 
-El proyecto pasó de la sola documentación a una intervención estructural sobre la red: segmentación en VLAN dedicadas por clase de dispositivo, una auditoría de la capa física y eléctrica (alimentación, continuidad, cableado), una campaña de hardening del perímetro de seguridad, la migración de la telefonía corporativa a un sistema en la nube, y un mapa de red interactivo generado a partir de la fuente de verdad estructurada en lugar de mantenido a mano. En 2026 el trabajo incluyó también una investigación sobre las copias de seguridad de las máquinas virtuales, realizada mediante mediciones sucesivas, que descartó el servidor y localizó el cuello de botella en el almacenamiento de red.
+La red está segmentada en VLAN por clase de dispositivo. El Wi-Fi está gestionado en la nube, el correo usa SPF, DKIM y DMARC, un túnel IPsec une la sede con el centro de datos externo y una autoridad de certificación interna firma los certificados de los servicios internos. La telefonía migró a una centralita en la nube con softphones, y la centralita física se retiró en julio de 2026.
 
-![Intervenciones de red por área de competencia](../assets/network-interventions-overview.es.svg)
+La topología vive en un archivo JSON versionado del que se generan el mapa de red interactivo y las comprobaciones de desviación: un script de PowerShell consulta la API REST de Proxmox VE, otros leen las consolas de la plataforma RMM y del EDR, y una comparación señala dónde divergen la documentación y la infraestructura real. Los secretos operativos quedan fuera del repositorio, con tokens de API separados y de mínimo privilegio para cada herramienta. Alrededor de la red están la monitorización de las máquinas, la recogida centralizada de los registros de acceso de los administradores, que tiene su propia página, la cualificación de los proveedores también desde el punto de vista del RGPD y una auditoría de la capa física y eléctrica, del cableado a la continuidad.
 
-*Recuento agregado por área de competencia, sin ningún detalle sobre cliente, IP o fecha específica de las intervenciones individuales.*
+El camino hacia la certificación ISO/IEC 27001 es un registro operativo: intervenciones divididas en fases, cada una con las cláusulas y los controles del Anexo A que atiende, un análisis de los controles del Anexo A y el alcance del sistema de gestión acordado con la dirección.
 
 ## Resultado
 
-Una fuente de verdad única para el estado de la red, verificable frente a la infraestructura real, que reduce la dependencia de la memoria de quien ejecutó cada intervención.
+Una única fuente de verdad sobre el estado de la red, contrastada con la infraestructura real mediante comprobaciones automáticas de desviación, y una historia de intervenciones que ya no depende de la memoria de quien las hizo. El repositorio reúne más de cien decisiones registradas y unos sesenta scripts, y hoy es también la base documental del camino hacia ISO/IEC 27001.

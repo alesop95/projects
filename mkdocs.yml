@@ -29,6 +29,13 @@ theme:
 extra_css:
   - stylesheets/extra.css
 
+# Vetrina: preferiti e progetti oscurati da data/vetrina.json (voce 43 della roadmap di my-cv).
+extra_javascript:
+  - javascripts/vetrina.js
+
+hooks:
+  - hooks/vetrina.py
+
 # Icone footer (Material le mostra accanto alla nota "Made with Material for MkDocs", che
 # resta perche' non impostiamo extra.generator: false).
 extra:

@@ -1,6 +1,6 @@
 # Migración y gestión del ciclo de vida de licencias de software
 
-**Sector**: empresa de servicios lingüísticos y traducción profesional
+**Sector**: pyme de servicios a empresas
 
 **Periodo**: 01/2025 - 03/2025
 
@@ -14,8 +14,8 @@ Una herramienta de reconocimiento óptico de caracteres (OCR) y una herramienta 
 
 ## Qué se hizo
 
-El trabajo lo planteó y lo dirigió el IT Manager, que decidió el orden de los pasos, las comprobaciones y las decisiones sobre el perímetro de las licencias, con la ayuda de un compañero presente solo por las mañanas; el proveedor interviene únicamente cuando cambia el suministro de licencias. Las licencias del OCR son perpetuas pero sin contrato de mantenimiento, así que la asistencia del proveedor se limitaba a activaciones y paquetes de instalación. El primer paquete descargable por cuenta propia instalaba un gestor de una versión posterior, incompatible con las licencias adquiridas, y se descartó en favor del paquete de la versión correcta; la versión de la herramienta OCR no cambió. La activación sin conexión no funcionó y copiar a mano las carpetas de licencias desde el servidor antiguo resultó inútil, porque la configuración no reside en archivos copiables: el nuevo gestor se activó en línea. En ese momento el gestor antiguo y el nuevo exponían el mismo número de serie, y la concurrencia real habría superado el número de licencias compradas; por eso se decidió reinstalar rápidamente los puestos y desmantelar el gestor antiguo. Para la reinstalación se preparó en el nuevo servidor un punto de instalación administrativa compartido en red, y un error de instalación causado por datos residuales de la instalación anterior se resolvió eliminando sus carpetas antes de volver a lanzarla.
+El trabajo lo planteó y lo dirigió el IT Manager, que decidió el orden de los pasos, las comprobaciones y las decisiones sobre el perímetro de las licencias, con la ayuda del equipo; el proveedor interviene únicamente cuando cambia el suministro de licencias. Las licencias del OCR son perpetuas y la asistencia del proveedor se limitaba a activaciones y paquetes de instalación. El primer paquete descargable por cuenta propia instalaba un gestor de una versión posterior, incompatible con las licencias adquiridas, y se descartó en favor del paquete de la versión correcta; la versión de la herramienta OCR no cambió. La activación sin conexión no funcionó y copiar a mano las carpetas de licencias desde el servidor antiguo resultó inútil, porque la configuración no reside en archivos copiables: el nuevo gestor se activó en línea. En ese momento el gestor antiguo y el nuevo exponían el mismo número de serie; por eso se decidió reinstalar rápidamente los puestos, evitando dejar puestos sin licencia, y desmantelar el gestor antiguo. Para la reinstalación se preparó en el nuevo servidor un punto de instalación administrativa compartido en red, y un error de instalación causado por datos residuales de la instalación anterior se resolvió eliminando sus carpetas antes de volver a lanzarla.
 
 ## Resultado
 
-El gestor de licencias del OCR funciona en Windows Server 2022 en la nueva infraestructura, con la misma versión de la herramienta y el primer puesto reinstalado leyendo correctamente la licencia desde el nuevo servidor. Las licencias de la herramienta CAT siguen siendo licencias de red, servidas por un servidor y distribuidas en unos dieciocho puestos.
+El gestor de licencias del OCR funciona en Windows Server 2022 en la nueva infraestructura, con la misma versión de la herramienta y el primer puesto reinstalado leyendo correctamente la licencia desde el nuevo servidor. Las licencias de la herramienta CAT siguen siendo licencias de red, servidas por un servidor y distribuidas en los puestos.

@@ -1,0 +1,1594 @@
+{
+  "_nota": "Tassonomia delle competenze e mappa pagina->competenze (ADR-023 di my-cv). Fonte del sito alesop95.github.io/skills, generato da scripts/genera_competenze.py del repository skills. Le pagine si indicano come sezione/slug del sito projects. Le righe di prova per coppia stanno in prove. ignorate: pagine che non dimostrano una competenza (totocalcio è un documento di requisiti senza codice).",
+  "aree": {
+    "infrastructure": {
+      "en": "Infrastructure & Cloud",
+      "it": "Infrastruttura e cloud",
+      "es": "Infraestructura y nube"
+    },
+    "security": {
+      "en": "Security",
+      "it": "Sicurezza",
+      "es": "Seguridad"
+    },
+    "operations": {
+      "en": "IT Operations",
+      "it": "Operazioni IT",
+      "es": "Operaciones de TI"
+    },
+    "software": {
+      "en": "Software Engineering",
+      "it": "Ingegneria del software",
+      "es": "Ingeniería de software"
+    },
+    "data": {
+      "en": "Data",
+      "it": "Dati",
+      "es": "Datos"
+    },
+    "audio": {
+      "en": "Audio, Embedded & Hardware",
+      "it": "Audio, embedded e hardware",
+      "es": "Audio, sistemas embebidos y hardware"
+    },
+    "management": {
+      "en": "Management & Documentation",
+      "it": "Gestione e documentazione",
+      "es": "Gestión y documentación"
+    }
+  },
+  "competenze": [
+    {
+      "id": "infra-net",
+      "percorso": "technical/infrastructure/networking-engineering-security",
+      "area": "infrastructure",
+      "titolo": {
+        "en": "Network Design & Security",
+        "it": "Progettazione e sicurezza delle reti",
+        "es": "Diseño y seguridad de redes"
+      }
+    },
+    {
+      "id": "infra-virt",
+      "percorso": "technical/infrastructure/infrastructure-virtualization",
+      "area": "infrastructure",
+      "titolo": {
+        "en": "Infrastructure & Virtualization",
+        "it": "Infrastruttura e virtualizzazione",
+        "es": "Infraestructura y virtualización"
+      }
+    },
+    {
+      "id": "infra-backup",
+      "percorso": "technical/infrastructure/backup-disaster-recovery",
+      "area": "infrastructure",
+      "titolo": {
+        "en": "Backup, Storage & Disaster Recovery",
+        "it": "Backup, storage e disaster recovery",
+        "es": "Copias de seguridad, almacenamiento y recuperación ante desastres"
+      }
+    },
+    {
+      "id": "cloud",
+      "percorso": "technical/cloud/cloud-platforms-services",
+      "area": "infrastructure",
+      "titolo": {
+        "en": "Cloud Platforms & Services",
+        "it": "Piattaforme e servizi cloud",
+        "es": "Plataformas y servicios en la nube"
+      }
+    },
+    {
+      "id": "sec-gov",
+      "percorso": "technical/security/cybersecurity-it-governance",
+      "area": "security",
+      "titolo": {
+        "en": "Cybersecurity & IT Governance",
+        "it": "Cybersecurity e governance IT",
+        "es": "Ciberseguridad y gobierno de TI"
+      }
+    },
+    {
+      "id": "sec-data",
+      "percorso": "technical/security/data-protection-cryptography",
+      "area": "security",
+      "titolo": {
+        "en": "Data Protection, Evidence & Cryptography",
+        "it": "Protezione dei dati, prove digitali e crittografia",
+        "es": "Protección de datos, pruebas digitales y criptografía"
+      }
+    },
+    {
+      "id": "sec-hard",
+      "percorso": "technical/security/system-application-hardening",
+      "area": "security",
+      "titolo": {
+        "en": "System & Application Hardening",
+        "it": "Hardening di sistemi e applicazioni",
+        "es": "Bastionado de sistemas y aplicaciones"
+      }
+    },
+    {
+      "id": "ops-sys",
+      "percorso": "technical/it-operations/system-administration",
+      "area": "operations",
+      "titolo": {
+        "en": "System Administration & Troubleshooting",
+        "it": "Amministrazione di sistema e diagnosi dei guasti",
+        "es": "Administración de sistemas y diagnóstico de averías"
+      }
+    },
+    {
+      "id": "ops-m365",
+      "percorso": "technical/it-operations/microsoft-365-business",
+      "area": "operations",
+      "titolo": {
+        "en": "Microsoft 365 Administration",
+        "it": "Amministrazione di Microsoft 365",
+        "es": "Administración de Microsoft 365"
+      }
+    },
+    {
+      "id": "ops-mon",
+      "percorso": "technical/it-operations/monitoring-endpoint-management",
+      "area": "operations",
+      "titolo": {
+        "en": "Monitoring, Logging & Endpoint Management",
+        "it": "Monitoraggio, raccolta log e gestione degli endpoint",
+        "es": "Monitorización, registros y gestión de endpoints"
+      }
+    },
+    {
+      "id": "sw-full",
+      "percorso": "technical/software-engineering/fullstack-development-devops",
+      "area": "software",
+      "titolo": {
+        "en": "Full-Stack Development",
+        "it": "Sviluppo full-stack",
+        "es": "Desarrollo full-stack"
+      }
+    },
+    {
+      "id": "sw-devops",
+      "percorso": "technical/software-engineering/devops",
+      "area": "software",
+      "titolo": {
+        "en": "Testing, CI/CD & Release Engineering",
+        "it": "Test, CI/CD e rilascio",
+        "es": "Pruebas, CI/CD y despliegue"
+      }
+    },
+    {
+      "id": "sw-llm",
+      "percorso": "technical/software-engineering/llms-generative-ai",
+      "area": "software",
+      "titolo": {
+        "en": "LLMs & Generative AI",
+        "it": "LLM e intelligenza artificiale generativa",
+        "es": "LLM e inteligencia artificial generativa"
+      }
+    },
+    {
+      "id": "sw-agent",
+      "percorso": "technical/software-engineering/ai-agent-engineering",
+      "area": "software",
+      "titolo": {
+        "en": "AI Agent Engineering & Governance",
+        "it": "Ingegneria e governo degli agenti di IA",
+        "es": "Ingeniería y gobierno de agentes de IA"
+      }
+    },
+    {
+      "id": "sw-erp",
+      "percorso": "technical/software-engineering/erp-business-applications",
+      "area": "software",
+      "titolo": {
+        "en": "ERP & Business Applications",
+        "it": "ERP e applicazioni gestionali",
+        "es": "ERP y aplicaciones de gestión"
+      }
+    },
+    {
+      "id": "sw-auto",
+      "percorso": "technical/software-engineering/workflow-automation-api-integration",
+      "area": "software",
+      "titolo": {
+        "en": "Workflow Automation & API Integration",
+        "it": "Automazione dei flussi e integrazione di API",
+        "es": "Automatización de flujos e integración de API"
+      }
+    },
+    {
+      "id": "data",
+      "percorso": "technical/data/data-management-analytics-reporting",
+      "area": "data",
+      "titolo": {
+        "en": "Data Engineering, Analytics & Reporting",
+        "it": "Ingegneria dei dati, analisi e reportistica",
+        "es": "Ingeniería de datos, análisis e informes"
+      }
+    },
+    {
+      "id": "audio",
+      "percorso": "technical/audio-embedded/audio-acoustics-dsp",
+      "area": "audio",
+      "titolo": {
+        "en": "Audio, Acoustics & DSP",
+        "it": "Audio, acustica e DSP",
+        "es": "Audio, acústica y DSP"
+      }
+    },
+    {
+      "id": "hw",
+      "percorso": "technical/audio-embedded/embedded-hardware-reverse-engineering",
+      "area": "audio",
+      "titolo": {
+        "en": "Embedded Systems, Hardware & Reverse Engineering",
+        "it": "Sistemi embedded, hardware e reverse engineering",
+        "es": "Sistemas embebidos, hardware e ingeniería inversa"
+      }
+    },
+    {
+      "id": "docs",
+      "percorso": "technical/management/technical-knowledge-architecture",
+      "area": "management",
+      "titolo": {
+        "en": "Technical Documentation & Knowledge Architecture",
+        "it": "Documentazione tecnica e architettura della conoscenza",
+        "es": "Documentación técnica y arquitectura del conocimiento"
+      }
+    },
+    {
+      "id": "lead",
+      "percorso": "technical/management/leadership-management",
+      "area": "management",
+      "titolo": {
+        "en": "IT Leadership & Vendor Management",
+        "it": "Leadership IT e gestione dei fornitori",
+        "es": "Liderazgo de TI y gestión de proveedores"
+      }
+    },
+    {
+      "id": "plan",
+      "percorso": "technical/management/project-planning-scheduling",
+      "area": "management",
+      "titolo": {
+        "en": "Project Planning & Delivery",
+        "it": "Pianificazione e conduzione dei progetti",
+        "es": "Planificación y ejecución de proyectos"
+      }
+    }
+  ],
+  "mappa": {
+    "company/network-infrastructure-documentation": [
+      "infra-net",
+      "sec-gov",
+      "infra-virt",
+      "infra-backup",
+      "ops-mon",
+      "sec-hard",
+      "lead",
+      "plan",
+      "docs"
+    ],
+    "company/translation-service-portal": [
+      "sw-full",
+      "sec-hard",
+      "sw-erp",
+      "sw-devops",
+      "lead",
+      "docs"
+    ],
+    "company/translation-integration-backend": [
+      "sw-auto",
+      "sec-hard"
+    ],
+    "company/security-questionnaire-compiler": [
+      "sw-llm",
+      "data",
+      "sec-data",
+      "docs"
+    ],
+    "company/invoicing-data-integration-app": [
+      "sw-erp",
+      "infra-virt",
+      "sec-hard",
+      "sw-devops"
+    ],
+    "company/commercial-data-analysis-leads": [
+      "data",
+      "sw-erp",
+      "sec-data",
+      "sw-llm",
+      "sec-hard",
+      "lead"
+    ],
+    "company/translation-production-automation": [
+      "sw-auto",
+      "infra-backup",
+      "data"
+    ],
+    "company/document-integrity-attestation": [
+      "sec-data",
+      "sec-gov",
+      "sw-devops"
+    ],
+    "company/local-llm-benchmark": [
+      "sw-llm",
+      "data"
+    ],
+    "company/translation-qa-verifier": [
+      "sw-llm",
+      "sw-devops",
+      "sec-data"
+    ],
+    "company/admin-access-log-collector": [
+      "sec-data",
+      "ops-mon",
+      "sec-gov",
+      "sw-devops"
+    ],
+    "company/mailbox-export-archiving-toolkit": [
+      "ops-m365",
+      "sec-data"
+    ],
+    "company/mailbox-monitoring-toolkit": [
+      "ops-m365",
+      "ops-mon",
+      "sw-auto"
+    ],
+    "company/it-project-management-platform": [
+      "plan",
+      "infra-virt"
+    ],
+    "company/internal-generative-ai-platform": [
+      "sw-llm",
+      "sw-full",
+      "infra-virt"
+    ],
+    "company/company-website-migration-containerization": [
+      "infra-virt",
+      "sw-devops"
+    ],
+    "company/it-asset-management-portal": [
+      "sw-full",
+      "sec-gov",
+      "plan"
+    ],
+    "company/legacy-management-software-migration": [
+      "infra-virt",
+      "ops-sys",
+      "sw-erp"
+    ],
+    "company/software-license-lifecycle-management": [
+      "ops-sys",
+      "lead",
+      "infra-virt"
+    ],
+    "company/time-attendance-software-management": [
+      "ops-sys",
+      "infra-virt"
+    ],
+    "personal/my-wedding-day": [
+      "sw-full",
+      "sec-hard",
+      "cloud",
+      "sw-devops",
+      "sec-data",
+      "docs"
+    ],
+    "personal/template-claude-developing": [
+      "sw-agent",
+      "docs",
+      "sec-data",
+      "sw-llm"
+    ],
+    "personal/home-lab-cybersec-networking": [
+      "infra-net",
+      "sec-gov",
+      "infra-backup",
+      "sec-hard"
+    ],
+    "personal/retrogame-mod-pok-dev": [
+      "hw",
+      "data",
+      "docs"
+    ],
+    "personal/diy-2way-monitors-home": [
+      "audio",
+      "hw",
+      "docs"
+    ],
+    "personal/e-scooter-diagnosys": [
+      "data",
+      "sec-data",
+      "docs"
+    ],
+    "personal/civitanext": [
+      "sw-full",
+      "cloud",
+      "sec-hard",
+      "sw-devops"
+    ],
+    "personal/blog": [
+      "sw-full",
+      "sw-devops"
+    ],
+    "personal/fiscal-toolkit": [
+      "data"
+    ],
+    "personal/real-estate": [
+      "data",
+      "cloud"
+    ],
+    "personal/legal-consultant": [
+      "sw-llm",
+      "data"
+    ],
+    "personal/lettore-doc": [
+      "data",
+      "sw-llm",
+      "sec-data",
+      "docs"
+    ],
+    "personal/local-audio-transcriptor": [
+      "sw-llm",
+      "audio"
+    ],
+    "personal/holiday-template": [
+      "sw-full",
+      "cloud"
+    ],
+    "personal/pw-manager": [
+      "cloud",
+      "sec-hard",
+      "infra-backup"
+    ],
+    "personal/sync-dev": [
+      "ops-sys",
+      "infra-backup"
+    ],
+    "personal/trader-bot": [
+      "sw-devops",
+      "data"
+    ],
+    "personal/telegram-bot": [
+      "sw-auto"
+    ],
+    "personal/telegram-drive-secure": [
+      "sec-data"
+    ],
+    "personal/sony-xperia-1-iii-customization": [
+      "hw",
+      "audio"
+    ],
+    "personal/gps-time-synchronization-arduino-stm32": [
+      "hw"
+    ],
+    "personal/harmonic-tension-vst3": [
+      "audio"
+    ],
+    "personal/gesture-glove-harmonizer": [
+      "audio",
+      "hw"
+    ],
+    "personal/feature-based-characterization-loudspeakers": [
+      "audio",
+      "data"
+    ],
+    "personal/rodrainaudio-reverse-eng": [
+      "audio",
+      "hw"
+    ],
+    "personal/analog-to-digital-vhs-converter": [
+      "hw"
+    ],
+    "personal/harmony-book": [
+      "docs"
+    ],
+    "personal/spanish-learning": [
+      "sw-agent"
+    ],
+    "personal/crosswords": [
+      "sw-full",
+      "data"
+    ],
+    "personal/pok-competitive-teambuilder": [
+      "sw-full"
+    ],
+    "personal/pok-collecting-update-collection": [
+      "data"
+    ],
+    "personal/app-cross-training": [
+      "plan"
+    ],
+    "academic/nonlinear-devices-guitar-speakers": [
+      "audio"
+    ],
+    "academic/channel-estimation-mimo": [
+      "data"
+    ],
+    "company/erp-integration-impact-analysis": [
+      "sw-erp",
+      "sw-auto",
+      "lead"
+    ],
+    "company/rmm-alert-relay": [
+      "ops-mon",
+      "sw-auto"
+    ],
+    "personal/windows-status": [
+      "ops-sys",
+      "sec-hard",
+      "ops-mon"
+    ]
+  },
+  "prove": {
+    "academic/channel-estimation-mimo": {
+      "data": {
+        "en": "A course project on a matrix scheme for channel estimation and equalization in MIMO systems, done during my master's degree. The page gives few details, so it shows statistical signal processing at study level only.",
+        "it": "Un progetto di corso su uno schema matriciale per la stima e l'equalizzazione del canale in sistemi MIMO, svolto durante la laurea magistrale. La pagina dà pochi dettagli: mostra elaborazione statistica dei segnali solo a livello di studio.",
+        "es": "Un proyecto de curso sobre un esquema matricial para la estimación y ecualización del canal en sistemas MIMO, realizado durante el máster. La página da pocos detalles: muestra procesamiento estadístico de señales solo a nivel de estudio."
+      }
+    },
+    "academic/nonlinear-devices-guitar-speakers": {
+      "audio": {
+        "en": "A university project on nonlinear devices and guitar speakers using Volterra series and exponential sweeps. A classmate conducted it and took the exam; I contributed bibliographic study and help with the implementation, not the leadership of the work.",
+        "it": "Un progetto universitario su dispositivi non lineari e diffusori per chitarra con serie di Volterra ed exponential sweep. L'ha condotto un collega di corso, che ha sostenuto l'esame; il mio contributo è stato lo studio bibliografico e l'aiuto all'implementazione, non la conduzione del lavoro.",
+        "es": "Un proyecto universitario sobre dispositivos no lineales y altavoces de guitarra con series de Volterra y barridos exponenciales. Lo dirigió un compañero de curso, que hizo el examen; mi contribución fue el estudio bibliográfico y la ayuda con la implementación, no la dirección del trabajo."
+      }
+    },
+    "company/admin-access-log-collector": {
+      "sw-devops": {
+        "en": "I wrote the Python modules and a pytest suite that includes deliberately injected mutations to check that the tests catch them, plus one runbook per log source. A real-world acceptance test is kept distinct from local tests.",
+        "it": "Ho scritto i moduli Python e una suite pytest che comprende mutazioni introdotte apposta per verificare che le prove le rilevino, più un runbook per ogni sorgente di log. Il collaudo reale è tenuto distinto dalle prove locali.",
+        "es": "Escribí los módulos Python y una suite pytest que incluye mutaciones introducidas a propósito para comprobar que las pruebas las detectan, más un runbook por cada fuente de logs. La prueba de aceptación real se mantiene separada de las pruebas locales."
+      },
+      "sec-gov": {
+        "en": "I designed a collector on the principle that those who administer systems do not hold the evidence of their own access. The project is ongoing, and each guarantee it will offer is stated one by one and checked by acceptance testing.",
+        "it": "Ho progettato un collettore sul principio che chi amministra i sistemi non custodisce la prova dei propri accessi. Il progetto è in corso e le garanzie che offrirà sono dichiarate una per una e verificate per collaudo.",
+        "es": "Diseñé un colector basado en el principio de que quien administra los sistemas no custodia la prueba de sus propios accesos. El proyecto está en curso y cada garantía que ofrecerá se declara una por una y se verifica mediante pruebas de aceptación."
+      },
+      "sec-data": {
+        "en": "I designed the integrity chain: log batches linked to RFC 3161 timestamps, verified, sealed and copied to a separate store that is read back. Tests include mutations introduced on purpose to check that the controls catch them.",
+        "it": "Ho progettato la catena di integrità: lotti di log legati a marche temporali RFC 3161, verificati, sigillati e copiati su un deposito separato che viene riletto. Le prove includono mutazioni introdotte apposta per controllare che i controlli le rilevino.",
+        "es": "Diseñé la cadena de integridad: lotes de registros vinculados a sellos de tiempo RFC 3161, verificados, sellados y copiados a un depósito separado que se vuelve a leer. Las pruebas incluyen mutaciones introducidas a propósito para comprobar que los controles las detectan."
+      },
+      "ops-mon": {
+        "en": "I wrote a central collector of administrators' access logs, split into collection, evidence and analysis, with RFC 3161 timestamps and sealed batches. Each guarantee is stated one by one.",
+        "it": "Ho scritto un collettore centrale dei log di accesso degli amministratori, diviso in raccolta, prova e analisi, con marche temporali RFC 3161 e lotti sigillati. Le garanzie sono dichiarate una per una.",
+        "es": "Escribí un colector central de los registros de acceso de los administradores, dividido en recogida, prueba y análisis, con sellos de tiempo RFC 3161 y lotes sellados. Cada garantía se declara una por una."
+      }
+    },
+    "company/commercial-data-analysis-leads": {
+      "sw-llm": {
+        "en": "In a data pipeline I use a local language model to measure similarity between customers and to classify sectors. The model is one step among deterministic ETL steps, and the data never leaves a dedicated server. I develop it with the team.",
+        "it": "In una pipeline di dati uso un modello linguistico locale per la somiglianza fra clienti e per i settori. Il modello è un passo fra molti passi ETL deterministici, e i dati non escono da un server dedicato. Lo sviluppo con il team.",
+        "es": "En una pipeline de datos uso un modelo de lenguaje local para la similitud entre clientes y para los sectores. El modelo es un paso entre muchos pasos ETL deterministas, y los datos no salen de un servidor dedicado. Lo desarrollo con el equipo."
+      },
+      "sw-erp": {
+        "en": "I wrote the read-only extractor for the ERP over XML-RPC and the final step that prepares leads for the CRM, assigned to sales people; so far they are loaded only into a test instance. I own the architecture and review the pull requests of other team members who write the SQL business views.",
+        "it": "Ho scritto l'estrattore in sola lettura del gestionale via XML-RPC e il passo finale che prepara i lead per il CRM, assegnati ai commerciali; per ora sono caricati solo su un'istanza di prova. Sono proprietario dell'architettura e rivedo le pull request di altri membri del team che scrivono le viste SQL di business.",
+        "es": "Escribí el extractor de solo lectura del ERP por XML-RPC y el paso final que prepara los leads para el CRM, asignados a comerciales; por ahora solo se han cargado en una instancia de prueba. Soy responsable de la arquitectura y reviso las pull requests de otros miembros del equipo que escriben las vistas SQL."
+      },
+      "sec-data": {
+        "en": "I set the data rules for this pipeline, built with the team: a dedicated server the data never leaves, read-only extractors on authorised mailboxes only, mail on an encrypted disk, access through personal SSH keys.",
+        "it": "Ho fissato le regole sui dati di questa pipeline, costruita con il team: server dedicato da cui i dati non escono, estrattori in sola lettura solo sulle caselle autorizzate, posta su disco cifrato, accesso con chiavi SSH personali.",
+        "es": "Fijé las reglas sobre los datos de esta pipeline, construida con el equipo: servidor dedicado del que los datos no salen, extractores de solo lectura únicamente en los buzones autorizados, correo en disco cifrado, acceso con claves SSH personales."
+      },
+      "sec-hard": {
+        "en": "I hardened the Ubuntu virtual machine the pipeline runs on: access by personal SSH key, releases from the main branch carrying file fingerprints and the commit. I work on it with the team.",
+        "it": "Ho irrobustito la macchina virtuale Ubuntu su cui gira la pipeline: accesso con chiave SSH personale, rilasci dal ramo principale che portano le impronte dei file e il commit. Ci lavoro con il team.",
+        "es": "Reforcé la máquina virtual Ubuntu en la que corre la pipeline: acceso con clave SSH personal, despliegues desde la rama principal que llevan las huellas de los archivos y el commit. Trabajo en ella con el equipo."
+      },
+      "lead": {
+        "en": "I own the architecture and the data rules, and I review the pull requests of other team members who wrote the business SQL views. Releases go out with file fingerprints and the commit on the server.",
+        "it": "Mi occupo di architettura e regole sui dati, e rivedo le pull request di altri membri del team che hanno scritto le viste SQL di business. I rilasci portano le impronte dei file e il commit sul server.",
+        "es": "Me ocupo de la arquitectura y de las reglas sobre los datos, y reviso las pull requests de otros miembros del equipo que escribieron las vistas SQL de negocio. Los despliegues llevan las huellas de los archivos y el commit en el servidor."
+      },
+      "data": {
+        "en": "ETL from two management systems and the mail into DuckDB and Parquet, with one file of SQL views for both sources and an import file of assigned leads for the CRM, so far loaded only into a test instance. Developed with the team, who wrote the business views.",
+        "it": "ETL da due gestionali e dalla posta verso DuckDB e Parquet, con un solo file di viste SQL per entrambe le sorgenti e un file d'importazione dei lead assegnati per il CRM, per ora caricato solo su un'istanza di prova. Sviluppato con il team, che ha scritto le viste di business.",
+        "es": "ETL desde dos sistemas de gestión y el correo hacia DuckDB y Parquet, con un archivo de vistas SQL para ambas fuentes y un archivo de importación de leads asignados para el CRM, por ahora cargado solo en una instancia de prueba. Desarrollado con el equipo, que escribió las vistas de negocio."
+      }
+    },
+    "company/company-website-migration-containerization": {
+      "sw-devops": {
+        "it": "Sul sito aziendale intrawelt.com, di cui sono co-autore, conduco ambienti e rilascio: tre rami per tre macchine, staging in LAN, produzione su server cloud, pull request di rilascio compresa la messa in produzione del 16/11/2026, e la regola per cui ogni correzione passa da staging con una sola pull request.",
+        "en": "On the company website intrawelt.com, which I co-author, I lead environments and release: three branches for three machines, staging on the LAN, production on a cloud server, the release pull requests including the go-live of 16/11/2026, and the rule that every fix goes through staging with a single pull request.",
+        "es": "En el sitio web de la empresa intrawelt.com, del que soy coautor, dirijo los entornos y el despliegue: tres ramas para tres máquinas, staging en la LAN, producción en un servidor cloud, las pull requests de despliegue incluida la puesta en producción del 16/11/2026, y la regla de que cada corrección pasa por staging con una sola pull request."
+      },
+      "infra-virt": {
+        "it": "Ho portato il sito WordPress dall'hosting esterno a una VM interna in tre container e preparato staging in LAN e produzione cloud con SSH solo a chiave e firewall ristretto; ho legato il database alla sola interfaccia locale dopo aver misurato che il firewall non protegge le porte pubblicate da Docker. Il nuovo sito è in produzione dal 16/11/2026.",
+        "en": "I moved the WordPress site from the external host to an internal VM in three containers and prepared LAN staging and cloud production with key-only SSH and a restricted firewall; I bound the database to the local interface after measuring that the firewall does not protect ports published by Docker. The new site has been live since 16/11/2026.",
+        "es": "Trasladé el sitio WordPress del alojamiento externo a una VM interna en tres contenedores y preparé staging en la LAN y producción cloud con SSH solo con clave y cortafuegos restringido; limité la base de datos a la interfaz local tras medir que el cortafuegos no protege los puertos publicados por Docker. El nuevo sitio está en producción desde el 16/11/2026."
+      }
+    },
+    "company/document-integrity-attestation": {
+      "sw-devops": {
+        "en": "I defined the code signing and distribution policy, set up the company signing authority and certificate, and shipped the first signed release of the prototype in dated versions. The tool is still a proposal, not an adopted measure.",
+        "it": "Ho definito la politica di firma del codice e di distribuzione, creato l'autorità di firma aziendale e il certificato e pubblicato la prima versione firmata del prototipo, in versioni datate. Lo strumento resta una proposta, non una misura adottata.",
+        "es": "Definí la política de firma de código y distribución, creé la autoridad de firma de la empresa y el certificado y publiqué la primera versión firmada del prototipo, en versiones fechadas. La herramienta sigue siendo una propuesta, no una medida adoptada."
+      },
+      "sec-gov": {
+        "en": "I turned a contractual security requirement into a prototype that records document fingerprints and anchors them to an external timestamp. It is a study and a prototype, not yet adopted as a company measure.",
+        "it": "Ho tradotto un requisito contrattuale di sicurezza in un prototipo che registra le impronte dei documenti ricevuti e le ancora a una marca temporale esterna. È uno studio con prototipo, non ancora adottato come misura aziendale.",
+        "es": "Traduje un requisito contractual de seguridad en un prototipo que registra las huellas de los documentos recibidos y las ancla a un sello de tiempo externo. Es un estudio con prototipo, aún no adoptado como medida de la empresa."
+      },
+      "sec-data": {
+        "en": "I chose and prototyped a hash-chained register anchored to an external RFC 3161 timestamp, instead of a key held in-house, and signed the program with Authenticode. It remains a proposal, not adopted.",
+        "it": "Ho scelto e prototipato un registro a hash concatenati ancorato a una marca temporale RFC 3161 esterna, al posto di una chiave custodita in casa, e firmato il programma con Authenticode. Resta una proposta, non adottata.",
+        "es": "Elegí y prototipé un registro de hashes encadenados anclado a un sello de tiempo RFC 3161 externo, en lugar de una clave custodiada internamente, y firmé el programa con Authenticode. Sigue siendo una propuesta, no adoptada."
+      }
+    },
+    "company/internal-generative-ai-platform": {
+      "sw-full": {
+        "en": "Rewrote the internal assistant in 2026 with a Node.js backend, a React frontend and Qdrant, in containers behind a reverse proxy, with sign-in through the company identity. It is a RAG chat over internal documents, in production.",
+        "it": "Nel 2026 ho riscritto l'assistente interno con backend Node.js, frontend React e Qdrant, in container dietro un reverse proxy e con accesso tramite l'identità aziendale. È una chat RAG sui documenti interni, in produzione.",
+        "es": "En 2026 reescribí el asistente interno con backend Node.js, frontend React y Qdrant, en contenedores detrás de un proxy inverso y con acceso mediante la identidad corporativa. Es un chat RAG sobre documentos internos, en producción."
+      },
+      "sw-llm": {
+        "en": "I built an internal RAG chat on company documents, with Ollama on a dedicated GPU and Qdrant, so documents stay on the internal network. An MCP server for department tools exists only in a test environment, not in production.",
+        "it": "Ho costruito una chat RAG sui documenti aziendali, con Ollama su GPU dedicata e Qdrant, così che i documenti restino sulla rete interna. Un server MCP con strumenti per reparto esiste solo in un ambiente di test, non in produzione.",
+        "es": "Construí un chat RAG sobre documentos de la empresa, con Ollama en una GPU dedicada y Qdrant, de modo que los documentos no salen de la red interna. Un servidor MCP con herramientas por departamento existe solo en un entorno de prueba, no en producción."
+      },
+      "infra-virt": {
+        "en": "Containers (Node.js backend, React frontend, Qdrant) behind a reverse proxy, with Ollama inference on an internal host with a dedicated GPU. I am developer and owner of the environment; the weight here is on the application and GPU host rather than on virtualization.",
+        "it": "Container (backend Node.js, frontend React, Qdrant) dietro un reverse proxy, con inferenza Ollama su un host interno con GPU dedicata. Sono sviluppatore e responsabile dell'ambiente; qui il peso sta nell'applicazione e nell'host GPU più che nella virtualizzazione.",
+        "es": "Contenedores (backend Node.js, frontend React, Qdrant) detrás de un proxy inverso, con inferencia Ollama en un host interno con GPU dedicada. Soy desarrollador y responsable del entorno; aquí el peso está en la aplicación y el host GPU más que en la virtualización."
+      }
+    },
+    "company/invoicing-data-integration-app": {
+      "sw-devops": {
+        "en": "I took over an application that ran on one workstation, documented it step by step, and put it into service on an internal virtual machine behind a reverse proxy, with separate test and production setups.",
+        "it": "Ho preso in carico un'applicazione che girava su una sola postazione, l'ho documentata passo per passo e messa in esercizio su una macchina virtuale interna dietro un reverse proxy, con ambienti di prova e di produzione separati.",
+        "es": "Asumí una aplicación que funcionaba en un solo puesto, la documenté paso a paso y la puse en servicio en una máquina virtual interna detrás de un proxy inverso, con entornos de prueba y de producción separados."
+      },
+      "sw-erp": {
+        "en": "I took over an application that already existed, documented it and moved it to an internal virtual machine. It reads order lines from the ERP over XML-RPC to build the monthly invoicing report. Later I also rewrote the conversion logic.",
+        "it": "Ho preso in carico un'applicazione che esisteva già, l'ho documentata e spostata su una macchina virtuale interna. Legge dal gestionale le righe degli ordini via XML-RPC per costruire il report di fatturazione mensile. In seguito ho anche riscritto la logica di conversione.",
+        "es": "Asumí una aplicación escrita por un excolega, la documenté y la trasladé a una máquina virtual interna. Lee del ERP las líneas de pedido por XML-RPC para construir el informe de facturación mensual. Más tarde reescribí también la lógica de conversión."
+      },
+      "infra-virt": {
+        "en": "I took over an application that already existed and moved it from one workstation to an internal VM, with nginx as reverse proxy, a systemd service and separate staging and production, then hardened the VM.",
+        "it": "Ho preso in carico un'applicazione che esisteva già e l'ho spostata da una sola postazione a una VM interna, con nginx come reverse proxy, servizio systemd e staging separato dalla produzione, poi ho irrobustito la configurazione della VM.",
+        "es": "Asumí una aplicación que ya existía y la pasé de un solo puesto a una VM interna, con nginx como proxy inverso, un servicio systemd y staging separado de producción, y después endurecí la configuración de la VM."
+      },
+      "sec-hard": {
+        "en": "I took over an application that already existed and moved it to an internal virtual machine, which I hardened with documented, reversible changes.",
+        "it": "Ho preso in carico un'applicazione che esisteva già e l'ho messa su una macchina virtuale interna, che ho irrobustito con interventi documentati e reversibili.",
+        "es": "Asumí una aplicación que ya existía y la llevé a una máquina virtual interna, que reforcé con intervenciones documentadas y reversibles."
+      }
+    },
+    "company/it-asset-management-portal": {
+      "sw-full": {
+        "en": "I designed and built it as product owner and sole full-stack developer: Fastify backend with runtime validation, React frontend, typed PostgreSQL schema, Keycloak sign-in and an append-only audit log. It is an internal pilot, not exposed outside.",
+        "it": "L'ho progettato e sviluppato come product owner e unico sviluppatore full-stack: backend Fastify con validazione a runtime, frontend React, schema PostgreSQL tipizzato, accesso con Keycloak e registro di audit append-only. È un pilota interno, non esposto all'esterno.",
+        "es": "Lo diseñé y desarrollé como product owner y único desarrollador full-stack: backend Fastify con validación en tiempo de ejecución, frontend React, esquema PostgreSQL tipado, acceso con Keycloak y registro de auditoría de solo añadir. Es un piloto interno, no expuesto al exterior."
+      },
+      "sec-gov": {
+        "en": "I designed and built, as sole developer, the portal that holds the IT asset inventory, incidents, reviews and the mapping to the 93 Annex A controls, with an append-only audit log. It is an internal pilot and its effect on audits is not measured yet.",
+        "it": "Ho progettato e sviluppato da solo il portale che tiene inventario degli asset IT, incidenti, revisioni e mapping ai 93 controlli dell'Annex A, con registro di audit append-only. È un pilota interno e l'effetto sugli audit non è ancora misurato.",
+        "es": "Diseñé y desarrollé yo solo el portal con el inventario de activos de TI, incidentes, revisiones y la correspondencia con los 93 controles del Anexo A, con registro de auditoría append-only. Es un piloto interno; su efecto en las auditorías aún no está medido."
+      },
+      "plan": {
+        "en": "I designed this portal, as product owner and developer, to support the operational side of an ISO/IEC 27001:2022 certification: asset lifecycle, incidents, vulnerabilities, scheduled reviews and mapping to the Annex A controls. It is an internal pilot with no measured effect yet.",
+        "it": "Ho progettato questo portale, come product owner e sviluppatore, per supportare la parte operativa di una certificazione ISO/IEC 27001:2022: ciclo di vita degli asset, incidenti, vulnerabilità, revisioni pianificate e mapping ai controlli dell'Annex A. È un pilota interno senza effetto ancora misurato.",
+        "es": "Diseñé este portal, como product owner y desarrollador, para apoyar la parte operativa de una certificación ISO/IEC 27001:2022: ciclo de vida de activos, incidentes, vulnerabilidades, revisiones programadas y mapeo a los controles del Anexo A. Es un piloto interno sin efecto medido todavía."
+      }
+    },
+    "company/it-project-management-platform": {
+      "infra-virt": {
+        "en": "I deployed OpenProject with Docker Compose on an Ubuntu 24.04 VM in Proxmox, configured outgoing mail and resized the disk after it filled up. The instance is installed but not in use.",
+        "it": "Ho installato OpenProject con Docker Compose su una VM Ubuntu 24.04 in Proxmox, configurato la posta in uscita e ridimensionato il disco dopo che si era riempito. L'istanza è installata ma non in uso.",
+        "es": "Instalé OpenProject con Docker Compose en una VM Ubuntu 24.04 en Proxmox, configuré el correo saliente y amplié el disco cuando se llenó. La instancia está instalada pero no se usa."
+      },
+      "plan": {
+        "en": "I compared four Gantt tools and installed OpenProject with Docker Compose, then resized the machine after the disk filled up. The instance runs on the internal network but is not in use: this shows the evaluation, not adoption.",
+        "it": "Ho confrontato quattro strumenti con diagrammi di Gantt e installato OpenProject con Docker Compose, poi ridimensionato la macchina dopo l'esaurimento del disco. L'istanza gira sulla rete interna ma non è in uso: la pagina dimostra la valutazione, non l'adozione.",
+        "es": "Comparé cuatro herramientas con diagramas de Gantt e instalé OpenProject con Docker Compose, y luego redimensioné la máquina tras agotarse el disco. La instancia funciona en la red interna pero no se usa: la página demuestra la evaluación, no la adopción."
+      }
+    },
+    "company/legacy-management-software-migration": {
+      "sw-erp": {
+        "en": "I rebuilt a legacy management application, used as a historical archive, on a supported Ubuntu virtual machine with containers and separate production and test instances. Done with the working group.",
+        "it": "Ho ricostruito un gestionale storico, oggi archivio di consultazione, su una macchina virtuale Ubuntu supportata, con container e istanze separate di esercizio e collaudo. Lavoro svolto con il gruppo di lavoro.",
+        "es": "Reconstruí una aplicación de gestión histórica, hoy archivo de consulta, en una máquina virtual Ubuntu soportada, con contenedores e instancias separadas de producción y pruebas. Trabajo hecho con el grupo de trabajo."
+      },
+      "infra-virt": {
+        "en": "I rebuilt on an Ubuntu LTS VM in Proxmox a management application that ran on an unsupported system, with application and database in containers and separate production and test instances.",
+        "it": "Ho ricostruito su una VM Ubuntu LTS in Proxmox un gestionale che girava su un sistema non più supportato, con applicazione e database in container e istanze separate di esercizio e collaudo.",
+        "es": "Reconstruí en una VM Ubuntu LTS en Proxmox una aplicación de gestión que funcionaba en un sistema sin soporte, con aplicación y base de datos en contenedores e instancias separadas de producción y pruebas."
+      },
+      "ops-sys": {
+        "en": "I rebuilt a legacy management application on a virtual machine with a supported system, with containers and separate production and test instances.",
+        "it": "Ho ricostruito un gestionale legacy su una macchina virtuale con un sistema supportato, con contenitori e istanze separate di esercizio e collaudo.",
+        "es": "Reconstruí una aplicación de gestión heredada en una máquina virtual con un sistema con soporte, con contenedores e instancias separadas de producción y pruebas."
+      }
+    },
+    "company/local-llm-benchmark": {
+      "sw-llm": {
+        "en": "I designed a reproducible benchmark of open source models on a 16 GB consumer GPU, with load and thermal tests and a LaTeX whitepaper. Each run keeps configuration and file hashes. The project is stopped after this phase.",
+        "it": "Ho disegnato un benchmark riproducibile di modelli open source su una GPU consumer da 16 GB, con prove di carico e termiche e un whitepaper in LaTeX. Ogni prova conserva configurazione e impronte dei file. Il progetto è fermo dopo questa fase.",
+        "es": "Diseñé un benchmark reproducible de modelos abiertos en una GPU de consumo de 16 GB, con pruebas de carga y térmicas y un whitepaper en LaTeX. Cada prueba conserva configuración y huellas de archivos. El proyecto está parado tras esta fase."
+      },
+      "data": {
+        "en": "A benchmark of open-source language models on a consumer GPU, with the experimental design written before the measurements and every run keeping configuration, sources and file fingerprints for repeatability. I am the main author of the current phase; on hold.",
+        "it": "Un benchmark di modelli linguistici open source su una GPU di fascia consumer, con il disegno sperimentale scritto prima delle misure e ogni prova che conserva configurazione, fonti e impronte dei file per poterla rifare. Sono l'autore principale della fase corrente; il progetto è fermo.",
+        "es": "Un benchmark de modelos de lenguaje abiertos en una GPU de consumo, con el diseño experimental escrito antes de medir y cada prueba conservando configuración, fuentes y huellas de archivos para repetirla. Soy el autor principal de la fase actual; parado."
+      }
+    },
+    "company/mailbox-export-archiving-toolkit": {
+      "sec-data": {
+        "en": "I archived two shared mailboxes, proving completeness by item counts folder by folder and copying with SHA-256 checks. I also wrote a read-only-permission script for chat extraction. Emptying the mailboxes is a separate phase, not yet done.",
+        "it": "Ho archiviato due caselle condivise, provando la completezza con il conteggio degli elementi cartella per cartella e copiando con verifica SHA-256. Ho scritto anche uno script a soli permessi di lettura per estrarre chat. Lo svuotamento delle caselle è una fase separata, non ancora eseguita.",
+        "es": "Archivé dos buzones compartidos, demostrando la integridad con el recuento de elementos carpeta por carpeta y copiando con verificación SHA-256. También escribí un script de solo permisos de lectura para extraer chats. El vaciado de los buzones es una fase aparte, aún no realizada."
+      },
+      "ops-m365": {
+        "en": "I exported two full shared mailboxes with their archives from the desktop client, since the server-side tool required an additional license. I proved completeness with per-folder counts, archived with SHA-256, and wrote a read-only Graph script for Teams chats.",
+        "it": "Ho esportato due caselle condivise complete di archivio da Outlook classico, perché lo strumento lato server richiedeva una licenza aggiuntiva. Ho provato la completezza con conteggi per cartella, archiviato con SHA-256 e scritto uno script Graph per le chat.",
+        "es": "Exporté dos buzones compartidos completos con su archivo desde Outlook clásico, porque la herramienta del lado del servidor exigía una licencia adicional. Probé la integridad con recuentos por carpeta, archivé con SHA-256 y escribí un script Graph para los chats."
+      }
+    },
+    "company/mailbox-monitoring-toolkit": {
+      "sw-auto": {
+        "en": "A PowerShell toolkit, written and run by me, that reads all mailboxes through Microsoft Graph with certificate authentication, stores 22 metrics in SQLite and sends threshold alerts. Excel reports are produced by Python. In daily use since May 2026.",
+        "it": "Un toolkit PowerShell, scritto e gestito da me, che legge tutte le caselle con Microsoft Graph e autenticazione a certificato, salva 22 metriche in SQLite e invia avvisi a soglia. I report Excel li produce Python. In uso quotidiano da maggio 2026.",
+        "es": "Un kit en PowerShell, escrito y operado por mí, que lee todos los buzones con Microsoft Graph y autenticación por certificado, guarda 22 métricas en SQLite y envía alertas por umbral. Los informes Excel los produce Python. En uso diario desde mayo de 2026."
+      },
+      "ops-m365": {
+        "en": "I wrote and run a daily script that reads all mailboxes through Graph and Exchange Online with certificate authentication, stores 22 metrics per mailbox in SQLite and sends alerts at 80% and 95% occupancy. It has run daily since May 2026.",
+        "it": "Faccio girare ogni giorno uno script che legge tutte le caselle con Graph ed Exchange Online con autenticazione a certificato, salva 22 metriche per casella in SQLite e invia avvisi all'80% e al 95% di occupazione. È in esercizio quotidiano da maggio 2026.",
+        "es": "Escribí y ejecuto cada día un script que lee todos los buzones con Graph y Exchange Online con autenticación por certificado, guarda 22 métricas por buzón en SQLite y envía avisos al 80% y al 95% de ocupación. Funciona a diario desde mayo de 2026."
+      },
+      "ops-mon": {
+        "en": "A daily scheduled script that collects 22 metrics per mailbox into a history database and sends tiered alerts to IT and to mailbox owners. I am the sole author and operator, and it has run every day since May 2026.",
+        "it": "Uno script pianificato ogni giorno che raccoglie 22 metriche per casella in un database storico e invia avvisi a due livelli al reparto IT e ai titolari delle caselle. Ne sono autore e operatore unico, ed è in esercizio quotidiano da maggio 2026.",
+        "es": "Un script diario que recoge 22 métricas por buzón en una base de datos histórica y envía avisos en dos niveles al departamento de TI y a los titulares de los buzones. Soy su único autor y funciona a diario desde mayo de 2026."
+      }
+    },
+    "company/network-infrastructure-documentation": {
+      "infra-net": {
+        "en": "VLANs for staff, guests and telephony, cloud-managed Wi-Fi 7 access points, the site firewall and the IPsec tunnel to an external datacenter. I decide and apply the changes with the support provider; the topology is a JSON file that generates the map.",
+        "it": "VLAN per staff, ospiti e fonia, access point Wi-Fi 7 gestiti da cloud, firewall di sede e tunnel IPsec verso un datacenter esterno. Decido e applico le modifiche con il fornitore di assistenza; la topologia è un JSON da cui si genera la mappa.",
+        "es": "VLAN para personal, invitados y telefonía, puntos de acceso Wi-Fi 7 gestionados desde la nube, firewall de la sede y túnel IPsec a un centro de datos externo. Decido y aplico los cambios con el proveedor; la topología es un JSON que genera el mapa."
+      },
+      "infra-virt": {
+        "en": "I document the Proxmox node (bridges, physical ports, reboot runbook) and a PowerShell script reads its REST API to produce infrastructure snapshots; a second script compares documented topology and snapshots. Documentation is written with AI agents under my control.",
+        "it": "Documento il nodo Proxmox (bridge, porte fisiche, runbook di riavvio) e uno script PowerShell ne legge l'API REST per produrre snapshot dell'infrastruttura; un secondo script confronta topologia documentata e snapshot. La documentazione è scritta con agenti di IA sotto il mio controllo.",
+        "es": "Documento el nodo Proxmox (bridges, puertos físicos, runbook de reinicio) y un script PowerShell lee su API REST para generar instantáneas de la infraestructura; un segundo script compara la topología documentada con las instantáneas. La documentación se escribe con agentes de IA bajo mi control."
+      },
+      "infra-backup": {
+        "en": "I configured Proxmox VM backup jobs to a network NAS and ran isolated restore tests: VM restored powered off and without network, content checked with SHA-256 hashes. I investigated backup speed through successive measurements.",
+        "it": "Ho configurato i job di backup delle VM Proxmox su un NAS di rete e ho eseguito prove di ripristino isolato: VM ripristinata spenta e senza rete, contenuto verificato con hash SHA-256. Ho indagato la velocità dei salvataggi per misure successive.",
+        "es": "Configuré los trabajos de copia de las VM de Proxmox en un NAS de red y realicé pruebas de restauración aislada: VM restaurada apagada y sin red, contenido verificado con hashes SHA-256. Investigué la velocidad de las copias con mediciones sucesivas."
+      },
+      "sec-gov": {
+        "en": "I keep the network documentation as a source of truth that can be checked against the real infrastructure, with an ISO/IEC 27001 slant for network security. I decide and apply the VLAN segmentation; AI agents draft much of the text under my control.",
+        "it": "Tengo la documentazione della rete come fonte di verità verificabile contro l'infrastruttura reale, con taglio ISO/IEC 27001 per la sicurezza di rete. Decido e applico la segmentazione in VLAN; gli agenti di IA redigono gran parte del testo sotto il mio controllo.",
+        "es": "Mantengo la documentación de la red como fuente de verdad verificable contra la infraestructura real, con enfoque ISO/IEC 27001 para la seguridad de red. Decido y aplico la segmentación en VLAN; los agentes de IA redactan gran parte del texto bajo mi control."
+      },
+      "sec-hard": {
+        "en": "I ran a hardening campaign on the security perimeter and the VLAN segmentation by device class, applying configuration changes myself on the devices with a confirmation before each save.",
+        "it": "Ho condotto una campagna di hardening sul perimetro di sicurezza e la segmentazione in VLAN per classe di dispositivo, applicando io i cambi di configurazione sugli apparati con una conferma prima di ogni salvataggio.",
+        "es": "Dirigí una campaña de bastionado del perímetro de seguridad y la segmentación en VLAN por clase de dispositivo, aplicando yo los cambios de configuración en los equipos con una confirmación antes de cada guardado."
+      },
+      "ops-mon": {
+        "en": "I keep the network topology as a structured source of truth, with a PowerShell script that snapshots the virtualization infrastructure through the Proxmox REST API and a second script that flags differences from the documented state.",
+        "it": "Tengo la topologia di rete come fonte di verità strutturata, con uno script PowerShell che fotografa l'infrastruttura virtuale tramite l'API REST di Proxmox e un secondo script che segnala le differenze rispetto allo stato documentato.",
+        "es": "Mantengo la topología de red como fuente de verdad estructurada, con un script PowerShell que fotografía la infraestructura virtual mediante la API REST de Proxmox y un segundo script que señala las diferencias con el estado documentado."
+      },
+      "lead": {
+        "en": "I am the sole technical owner and decision maker of the company network: I apply or approve every change, work with providers and report to management. AI agents drafted much of the text under written rules.",
+        "it": "Sono unico responsabile tecnico e decisore della rete aziendale: applico o approvo ogni modifica, lavoro con i fornitori e rispondo alla direzione. Gli agenti di IA hanno redatto molto testo sotto regole scritte.",
+        "es": "Soy el único responsable técnico y quien decide sobre la red de la empresa: aplico o apruebo cada cambio, trabajo con los proveedores y respondo ante la dirección. los agentes de IA redactaron mucho texto bajo reglas escritas."
+      },
+      "plan": {
+        "en": "The project grew from documentation into a staged network overhaul: VLAN segmentation, a physical and electrical audit, hardening and a telephony migration, tracked in a chronological timeline with decision records. I set the scope and priorities; AI agents drafted much of the text.",
+        "it": "Il progetto è passato dalla sola documentazione a un intervento a fasi sulla rete: segmentazione in VLAN, audit fisico ed elettrico, hardening e migrazione della telefonia, seguiti in una cronologia con registri delle decisioni. Perimetro e priorità li fisso io.",
+        "es": "El proyecto pasó de ser solo documentación a una intervención por fases en la red: segmentación en VLAN, auditoría física y eléctrica, hardening y migración de la telefonía, seguidos en una cronología con registros de decisiones. Alcance y prioridades los fijo yo."
+      },
+      "docs": {
+        "en": "A documentation repository with narrative and technical layers, a timeline of interventions and a network map generated from a JSON source of truth, plus scripts comparing the documented topology with infrastructure snapshots. I am the technical owner; AI assistants help write it.",
+        "it": "Un repository di documentazione con livelli narrativo e tecnico, una timeline degli interventi e una mappa di rete generata da una fonte di verità in JSON, più script che confrontano la topologia con gli snapshot. Sono il responsabile tecnico; assistenti di IA aiutano a scriverlo.",
+        "es": "Un repositorio de documentación con capas narrativa y técnica, una cronología de intervenciones y un mapa de red generado desde una fuente de verdad en JSON, más scripts que comparan la topología con instantáneas. Soy el responsable técnico; asistentes de IA ayudan a redactarlo."
+      }
+    },
+    "company/security-questionnaire-compiler": {
+      "sw-llm": {
+        "en": "A tool that fills in customer security questionnaires from a base of validated answers. The matching is deterministic, and local models are used only for semantic search. Customer data stays outside the repository. The LLM share of the work is small.",
+        "it": "Uno strumento che compila i questionari di sicurezza dei clienti da una base di risposte validate. La corrispondenza è deterministica e i modelli locali servono solo alla ricerca semantica. I dati dei clienti restano fuori dal repository. La parte LLM del lavoro è piccola.",
+        "es": "Una herramienta que rellena cuestionarios de seguridad de clientes desde una base de respuestas validadas. La correspondencia es determinista y los modelos locales solo sirven a la búsqueda semántica. Los datos de clientes quedan fuera del repositorio. La parte LLM es pequeña."
+      },
+      "sec-data": {
+        "en": "I wrote this pipeline alone: it fills customer security questionnaires from earlier answers. Code and data are kept apart, and an automatic check stops customer content from entering versioned files.",
+        "it": "Ho scritto da solo questa pipeline che compila i questionari di sicurezza dei clienti dalle risposte già date. Codice e dati sono separati, e un controllo automatico impedisce che contenuti dei clienti entrino nei file versionati.",
+        "es": "Escribí yo solo esta pipeline que rellena los cuestionarios de seguridad de los clientes a partir de respuestas anteriores. Código y datos están separados, y un control automático impide que contenido de los clientes entre en los archivos versionados."
+      },
+      "data": {
+        "en": "A Python pipeline that reads Excel and Word questionnaires, finds answers in a base of question-answer pairs with a lexical matcher I wrote, and fills the file while keeping its formatting. I am the only developer.",
+        "it": "Una pipeline Python che legge questionari Excel e Word, cerca le risposte in una base di coppie domanda-risposta con un motore di corrispondenza lessicale scritto da me e compila il file conservandone la formattazione. Sono l'unico sviluppatore.",
+        "es": "Una pipeline de Python que lee cuestionarios de Excel y Word, busca respuestas en una base de pares pregunta-respuesta con un motor de coincidencia léxica escrito por mí y rellena el archivo conservando su formato. Soy el único desarrollador."
+      },
+      "docs": {
+        "en": "Part of the project turns the company's content into branded documents: Markdown to HTML, Word and PDF with a design system, with each statement traceable to its source document. Documentation rules and checks run at every closure. Sole developer.",
+        "it": "Una parte del progetto trasforma i contenuti dell'azienda in documenti con la grafica aziendale: da Markdown a HTML, Word e PDF con un design system, con ogni affermazione risalibile al documento di origine. Regole e controlli sulla documentazione girano a ogni chiusura. Unico sviluppatore.",
+        "es": "Una parte del proyecto convierte los contenidos de la empresa en documentos con imagen corporativa: de Markdown a HTML, Word y PDF con un sistema de diseño, con cada afirmación trazable hasta su fuente. Reglas y controles de documentación en cada cierre. Único desarrollador."
+      }
+    },
+    "company/software-license-lifecycle-management": {
+      "infra-virt": {
+        "en": "I moved the OCR license manager from Windows Server 2012 R2 on the old host to a Windows Server 2022 VM on Proxmox, choosing the steps and resolving activation and duplicate-serial issues. The first reinstalled workstation read the license correctly.",
+        "it": "Ho spostato il gestore delle licenze OCR da Windows Server 2012 R2 sul vecchio host a una VM Windows Server 2022 su Proxmox, scegliendo i passi e risolvendo i problemi di attivazione e di seriale duplicato. La prima postazione reinstallata legge correttamente la licenza.",
+        "es": "Pasé el gestor de licencias OCR de Windows Server 2012 R2 en el host antiguo a una VM Windows Server 2022 en Proxmox, eligiendo los pasos y resolviendo problemas de activación y de número de serie duplicado. El primer puesto reinstalado lee bien la licencia."
+      },
+      "ops-sys": {
+        "en": "I moved a network license manager from Windows Server 2012 R2 to 2022 during a hypervisor replacement, as the person deciding the steps. I discarded an incompatible installer, activated online and reinstalled the workstations from an administrative install point to avoid exceeding the licenses.",
+        "it": "Ho spostato un gestore di licenze di rete da Windows Server 2012 R2 a 2022 durante la sostituzione dell'hypervisor, decidendo io i passi. Ho scartato un pacchetto incompatibile, attivato online e reinstallato le postazioni da un punto di installazione amministrativa per non superare le licenze.",
+        "es": "Trasladé un gestor de licencias de red de Windows Server 2012 R2 a 2022 durante la sustitución del hipervisor, decidiendo yo los pasos. Descarté un instalador incompatible, activé en línea y reinstalé los puestos desde un punto de instalación administrativa para no superar las licencias."
+      },
+      "lead": {
+        "en": "I led a license manager migration with the team. I decided the order of steps, the checks and the license scope; the provider was involved only for activations.",
+        "it": "Ho condotto la migrazione di un gestore di licenze con il team. Ho deciso ordine dei passi, verifiche e perimetro delle licenze; il fornitore è intervenuto solo per le attivazioni.",
+        "es": "Dirigí la migración de un gestor de licencias con el equipo. Decidí el orden de los pasos, las comprobaciones y el alcance de las licencias; el proveedor intervino solo para las activaciones."
+      }
+    },
+    "company/time-attendance-software-management": {
+      "infra-virt": {
+        "en": "I migrated the time-and-attendance software from the old vSphere host to Proxmox: the Windows VM looped on reboot after a direct move, so I rebuilt IIS and MariaDB on Windows Server 2022. I also diagnosed a reader fault linked to VLAN segmentation.",
+        "it": "Ho migrato il software di rilevazione presenze dal vecchio host vSphere a Proxmox: la VM Windows andava in ciclo di riavvii dopo lo spostamento diretto, quindi ho ricostruito IIS e MariaDB su Windows Server 2022. Ho diagnosticato anche un guasto del lettore legato alle VLAN.",
+        "es": "Migré el software de control de asistencia del antiguo host vSphere a Proxmox: la VM Windows entraba en bucle de reinicios tras el traslado directo, así que reconstruí IIS y MariaDB sobre Windows Server 2022. También diagnostiqué una avería del lector ligada a las VLAN."
+      },
+      "ops-sys": {
+        "en": "I diagnosed a biometric reader that stopped syncing, ruling out cables and switches and tracing the symptom to VLAN segmentation, then replaced the reader. When the virtual machine looped on reboot, I migrated its IIS and MariaDB services to a new Windows Server 2022 machine.",
+        "it": "Ho diagnosticato un lettore biometrico che non sincronizzava ricondotto alla segmentazione in VLAN, poi ho sostituito il lettore. Quando la macchina virtuale è finita in un ciclo di riavvii, ho migrato i servizi IIS e MariaDB su un nuovo Windows Server 2022.",
+        "es": "Diagnostiqué un lector biométrico que dejó de sincronizar atribuido a la segmentación en VLAN, y luego lo sustituí. Cuando la máquina virtual entró en un bucle de reinicios, migré sus servicios IIS y MariaDB a un nuevo Windows Server 2022."
+      }
+    },
+    "company/translation-integration-backend": {
+      "sw-auto": {
+        "en": "A REST backend that links the customer portal to a translation project system and a machine translation engine, from quote to first draft. It is mostly the team's work. I created the repository, did the security review and fixed the credit calculation.",
+        "it": "Backend REST che collega il portale clienti a un sistema di gestione progetti di traduzione e a un motore di traduzione automatica, dal preventivo alla prima bozza. Per lo più opera del team. Ho creato il repository, fatto la revisione di sicurezza e corretto i crediti.",
+        "es": "Backend REST que enlaza el portal de clientes con un sistema de gestión de proyectos de traducción y un motor de traducción automática, del presupuesto al primer borrador. Sobre todo obra del equipo. Creé el repositorio, hice la revisión de seguridad y corregí los créditos."
+      },
+      "sec-hard": {
+        "en": "I created the repository and did its security review and cleanup, then added endpoint authentication and webhook signature checks. Most of the application code is by the team.",
+        "it": "Ho creato il repository e ne ho fatto la revisione di sicurezza e la pulizia, poi ho aggiunto l'autenticazione degli endpoint e la verifica della firma dei webhook. La maggior parte del codice applicativo è del team.",
+        "es": "Creé el repositorio, hice su revisión de seguridad y limpieza, y después añadí la autenticación de los endpoints y la verificación de la firma de los webhooks. La mayor parte del código de aplicación es del equipo."
+      }
+    },
+    "company/translation-production-automation": {
+      "sw-auto": {
+        "en": "Python scripts that prepare material for translation and a daily PowerShell backup of the translation memories, with AutoHotkey driving the export tool, retention and a scheduled task. Written by me, with the team on one folder. The flow is now being moved to a new network destination.",
+        "it": "Script Python per preparare il materiale da tradurre e backup giornaliero in PowerShell delle memorie di traduzione, con AutoHotkey che pilota lo strumento di esportazione, conservazione e attività pianificata. Scritti da me, con il team su una cartella. Il flusso viene ora portato su una nuova destinazione di rete.",
+        "es": "Scripts de Python que preparan el material para traducir y una copia diaria en PowerShell de las memorias de traducción, con AutoHotkey que maneja la herramienta de exportación, retención y tarea programada. Escritos por mí, con el equipo en una carpeta. El flujo se está llevando ahora a un nuevo destino de red."
+      },
+      "infra-backup": {
+        "en": "I wrote the PowerShell and AutoHotkey scripts that export the translation memories into dated folders with retention, as a scheduled task. In 2026 I prepared the new destination on a company NAS with restricted access and encrypted transport.",
+        "it": "Ho scritto gli script PowerShell e AutoHotkey che esportano le memorie di traduzione in cartelle datate con una retention, come attività pianificata. Nel 2026 ho predisposto la nuova destinazione su un NAS aziendale con accesso ristretto e cifratura del trasporto.",
+        "es": "Escribí los scripts de PowerShell y AutoHotkey que exportan las memorias de traducción a carpetas fechadas con retención, como tarea programada. En 2026 preparé el nuevo destino en un NAS de la empresa con acceso restringido y transporte cifrado."
+      },
+      "data": {
+        "en": "Python scripts that extract text from HTML, PDF, XML, Word and Excel, sample translation memories and extract n-grams with spaCy and NLTK to find recurring terminology. Used in 2024 and 2025 projects; no longer developed, and part of the scripts was written by other team members.",
+        "it": "Script Python che estraggono testo da HTML, PDF, XML, Word ed Excel, riducono a campione le memorie di traduzione ed estraggono n-grammi con spaCy e NLTK. Usati nei progetti del 2024 e 2025, oggi non più sviluppati; una parte è di altri membri del team.",
+        "es": "Scripts de Python que extraen texto de HTML, PDF, XML, Word y Excel, reducen memorias de traducción a muestra y extraen n-gramas con spaCy y NLTK. Usados en proyectos de 2024 y 2025, hoy sin desarrollo; una parte es de otros miembros del equipo."
+      }
+    },
+    "company/translation-qa-verifier": {
+      "sw-devops": {
+        "en": "I added a CI gate with Ruff and Mypy at zero findings, a per-language test bench with injected defects, and a deterministic checks layer. Only the original code of the first phases is by another author. Final installation on the server is still pending.",
+        "it": "Ho aggiunto il cancello in CI con Ruff e Mypy a zero segnalazioni, un banco di prova per lingua con difetti iniettati e controlli deterministici. Solo il codice delle prime fasi è di un altro autore. L'installazione sul server è da fare.",
+        "es": "Añadí la puerta de CI con Ruff y Mypy sin avisos, un banco de pruebas por idioma con defectos inyectados y comprobaciones deterministas. Solo el código de las primeras fases es de otro autor. La instalación en el servidor está pendiente."
+      },
+      "sw-llm": {
+        "en": "A shared web app: project managers upload a translation export and get an Excel report from a model judging segment batches. A local model is primary; the API model is a reserve, never used on confidential projects. Part of the code is by another author.",
+        "it": "Webapp condivisa: i project manager caricano un export di traduzione e ricevono un report Excel con la valutazione dei segmenti da un modello. Il modello locale è il primario; quello via API è di riserva, mai sui progetti riservati. Parte del codice è di altri.",
+        "es": "Webapp compartida: los project managers suben una exportación de traducción y reciben un informe Excel con la evaluación de los segmentos por un modelo. El modelo local es el principal; el de API, de reserva, nunca en proyectos confidenciales. Parte del código es de otros."
+      },
+      "sec-data": {
+        "en": "I handled the data-protection side of this web app, whose original code is another author's: reserved projects never go to the API model, sign-in uses the company account, and jobs are visible only to who started them and are not written to disk.",
+        "it": "Ho curato la protezione dei dati di questa webapp, il cui codice originale è di un altro autore: i progetti riservati non vanno mai al modello via API, l'accesso usa l'account aziendale, i job sono visibili solo a chi li lancia.",
+        "es": "Me encargué de la protección de datos de esta aplicación, cuyo código original es de otro autor: los proyectos reservados nunca van al modelo por API, el acceso usa la cuenta de la empresa y los trabajos solo los ve quien los lanza."
+      }
+    },
+    "company/translation-service-portal": {
+      "sw-full": {
+        "en": "Scenia is a team product and the application framework is the team's. My full-stack work is the global access middleware on the Python backend, with separate tokens for calls, callbacks and progress, the security work in production and the domain decisions of the ERP integration, now suspended.",
+        "it": "Scenia è un prodotto di squadra e l'impianto applicativo è del team. Il mio lavoro full-stack è il middleware globale di accesso sul backend Python, con token separati per chiamate, callback e avanzamento, il lavoro di sicurezza in produzione e le decisioni di dominio dell'integrazione con il gestionale, oggi sospesa.",
+        "es": "Scenia es un producto de equipo y la estructura de la aplicación es del equipo. Mi trabajo full-stack es el middleware global de acceso en el backend Python, con tokens separados para llamadas, callbacks y progreso, el trabajo de seguridad en producción y las decisiones de dominio de la integración con el ERP, hoy suspendida."
+      },
+      "sw-devops": {
+        "en": "I wrote the repeatable release procedure, with read-only probes before and after, qualified the new Node.js runtime and added monitoring of rate limits in Nginx. Most of the application code is the team's.",
+        "it": "Ho scritto la procedura di rilascio ripetibile, con sonde in sola lettura prima e dopo, ho qualificato il nuovo runtime Node.js e aggiunto l'osservazione dei limiti di frequenza in Nginx. Il codice applicativo è in gran parte del team.",
+        "es": "Escribí el procedimiento de despliegue repetible, con sondas de solo lectura antes y después, califiqué el nuevo runtime de Node.js y añadí la observación de los límites de frecuencia en Nginx. La mayor parte del código de la aplicación es del equipo."
+      },
+      "sw-erp": {
+        "en": "On the customer portal, built mainly by the team, I extended the ERP integration and took the domain decisions behind it, each recorded as an ADR: credits charged to the user, company invoiced, draft sales orders. Never in production; suspended.",
+        "it": "Sul portale clienti, sviluppato soprattutto dal team, ho esteso l'integrazione con il gestionale e preso le decisioni di dominio che la reggono, registrate come ADR: crediti all'utente, fattura all'azienda, ordini di vendita in bozza. Mai in produzione; sospesa.",
+        "es": "En el portal de clientes, desarrollado sobre todo por el equipo, amplié la integración con el ERP y tomé las decisiones de dominio que la sostienen, registradas como ADR: créditos al usuario, factura a la empresa, pedidos de venta en borrador. Nunca en producción; suspendida."
+      },
+      "sec-hard": {
+        "en": "On the customer portal, largely built by the team, I look after security in production: access controls, rate limits, dependency updates. On the Python backend I chose a global access middleware with separate tokens.",
+        "it": "Sul portale clienti, in gran parte opera del team, seguo la sicurezza in produzione: controlli d'accesso, limiti di frequenza, aggiornamento delle dipendenze. Sul backend Python ho scelto un middleware globale di accesso con token separati.",
+        "es": "En el portal de clientes, en gran parte obra del equipo, me ocupo de la seguridad en producción: controles de acceso, límites de frecuencia, actualización de dependencias. En el backend Python elegí un middleware global de acceso con tokens separados."
+      },
+      "lead": {
+        "en": "I follow this team product as its IT Manager. The architecture and most of the code are by the team, and my focus is security, release and project governance.",
+        "it": "Seguo questo prodotto di squadra come IT Manager. L'impianto e la maggior parte del codice sono del team, e il mio ruolo è sicurezza, rilascio e governo del progetto.",
+        "es": "Sigo este producto de equipo como IT Manager. La arquitectura y la mayor parte del código son del equipo, y mi papel es seguridad, despliegue y gobierno del proyecto."
+      },
+      "docs": {
+        "en": "In a product team that is mostly the team's code, I introduced the documentation system with decision records, technical sheets and versioned memory, later adopted by the team, and a sheet linking the product to external regulatory obligations. Used in a product in production.",
+        "it": "In un team di prodotto il cui codice è in gran parte del team, ho introdotto il sistema di documentazione con registri delle decisioni, schede tecniche e memoria versionata, poi adottato dal team, e una scheda degli obblighi normativi esterni. Prodotto in produzione.",
+        "es": "En un equipo de producto cuyo código es en gran parte del equipo, introduje el sistema de documentación con registros de decisiones, fichas técnicas y memoria versionada, luego adoptado por el equipo, y una ficha de obligaciones normativas externas. Producto en producción."
+      }
+    },
+    "personal/analog-to-digital-vhs-converter": {
+      "hw": {
+        "en": "A documented capture chain from a VCR through a composite adapter and a USB capture card to OBS Studio, with a preservation master that keeps both interlaced fields. Hardware, drivers and OBS were checked with a test capture; the first master capture is still missing.",
+        "it": "Una catena di acquisizione documentata da videoregistratore, tramite adattatore composito e scheda di cattura USB, a OBS Studio, con un master di conservazione che mantiene entrambi i campi interlacciati. Hardware, driver e OBS sono verificati con una cattura di prova; manca la prima cattura master.",
+        "es": "Una cadena de captura documentada desde un vídeo VHS, con adaptador compuesto y capturadora USB, hasta OBS Studio, con un máster de conservación que mantiene ambos campos entrelazados. Se comprobó con una captura de prueba; falta la primera captura máster."
+      }
+    },
+    "personal/app-cross-training": {
+      "plan": {
+        "en": "A personal project, now on hold: from a presentation and a spreadsheet I wrote ten specification documents, a data model, five design directions and a Flutter scaffold. Nothing was compiled, because Flutter was not installed on my machine.",
+        "it": "Un progetto personale, ora fermo: da una presentazione e un foglio di calcolo ho ricavato dieci documenti di specifica, un modello dati, cinque direzioni grafiche e uno scaffold Flutter. Nulla è stato compilato, perché Flutter non era installato sulla mia macchina.",
+        "es": "Un proyecto personal, ahora detenido: a partir de una presentación y una hoja de cálculo redacté diez documentos de especificación, un modelo de datos, cinco direcciones de diseño y un scaffold de Flutter. Nada se compiló, porque Flutter no estaba instalado en mi máquina."
+      }
+    },
+    "personal/blog": {
+      "sw-full": {
+        "en": "My bilingual blog on Next.js 16 and MDX, exported as a static site with build-time search and social images, and published on GitHub Pages. I am the only author and developer.",
+        "it": "Il mio blog bilingue su Next.js 16 e MDX, esportato come sito statico con ricerca e immagini social generate in fase di build, pubblicato su GitHub Pages. Ne sono unico autore e sviluppatore.",
+        "es": "Mi blog bilingüe en Next.js 16 y MDX, exportado como sitio estático con búsqueda e imágenes sociales generadas en la compilación, publicado en GitHub Pages. Soy su único autor y desarrollador."
+      },
+      "sw-devops": {
+        "en": "A GitHub Actions pipeline that builds and publishes the static site on GitHub Pages, with a quality gate of TypeScript, Biome, Vitest, Playwright with axe-core accessibility checks, and Lighthouse CI. The accessibility run still has known contrast failures.",
+        "it": "Una pipeline GitHub Actions che compila e pubblica il sito statico su GitHub Pages, con un cancello di qualità di TypeScript, Biome, Vitest, Playwright con controlli di accessibilità axe-core e Lighthouse CI. La prova di accessibilità ha ancora fallimenti di contrasto noti.",
+        "es": "Una pipeline de GitHub Actions que compila y publica el sitio estático en GitHub Pages, con una puerta de calidad de TypeScript, Biome, Vitest, Playwright con comprobaciones de accesibilidad axe-core y Lighthouse CI. La prueba de accesibilidad aún tiene fallos de contraste conocidos."
+      }
+    },
+    "personal/civitanext": {
+      "sw-full": {
+        "en": "A civic participation platform I built alone on Next.js 16, Prisma and Auth.js, with roles, moderation and account deletion. The features are implemented and tested; it is not in production yet because the hosting choice is on hold.",
+        "it": "Una piattaforma di partecipazione civica che ho costruito da solo su Next.js 16, Prisma e Auth.js, con ruoli, moderazione e cancellazione dell'account. Le funzioni sono implementate e provate; non è ancora in produzione perché la scelta dell'hosting è sospesa.",
+        "es": "Una plataforma de participación cívica que construí en solitario sobre Next.js 16, Prisma y Auth.js, con roles, moderación y eliminación de cuenta. Las funciones están implementadas y probadas; aún no está en producción porque la elección del hosting está en suspenso."
+      },
+      "sw-devops": {
+        "en": "A test suite with Vitest and Playwright against a real Postgres, and a CI that also starts the app on the Cloudflare Workers runtime. Deployment is prepared but not done, since the hosting choice is on hold.",
+        "it": "Una suite di prove con Vitest e Playwright su un Postgres reale e una CI che avvia l'app anche sul runtime di Cloudflare Workers. Il deploy è preparato ma non eseguito, perché la scelta dell'hosting è sospesa.",
+        "es": "Una suite de pruebas con Vitest y Playwright sobre un Postgres real y una CI que arranca también la app en el runtime de Cloudflare Workers. El despliegue está preparado pero no hecho, porque la elección del hosting está en suspenso."
+      },
+      "cloud": {
+        "en": "A Next.js application prepared for Cloudflare Workers, with the CI also starting it on that runtime. It is not in production: the hosting choice is suspended and storage, email and notifications are still to configure. It shows preparation, not operation.",
+        "it": "Un'applicazione Next.js preparata per Cloudflare Workers, con la CI che la avvia anche su quel runtime. Non è in produzione: la scelta dell'hosting è sospesa e restano da configurare storage, email e notifiche. Dimostra preparazione, non esercizio.",
+        "es": "Una aplicación Next.js preparada para Cloudflare Workers, con la CI que también la arranca en ese entorno. No está en producción: la elección del alojamiento está suspendida y quedan por configurar almacenamiento, correo y notificaciones. Muestra preparación, no operación."
+      },
+      "sec-hard": {
+        "en": "As sole developer I added per-IP rate limiting, validation of uploads on their real bytes, authorisation guards, moderation and GDPR account deletion. The platform is not in production yet.",
+        "it": "Da sviluppatore unico ho aggiunto rate limit per IP, validazione degli upload sui byte reali, guardie di autorizzazione, moderazione e cancellazione dell'account secondo il GDPR. La piattaforma non è ancora in produzione.",
+        "es": "Como único desarrollador añadí limitación de frecuencia por IP, validación de las subidas sobre sus bytes reales, guardas de autorización, moderación y borrado de cuenta según el RGPD. La plataforma aún no está en producción."
+      }
+    },
+    "personal/crosswords": {
+      "sw-full": {
+        "en": "A crossword builder that runs entirely in the browser, in TypeScript and Vite, with a constraint solver in a Web Worker and a 350,000-entry Italian dictionary. Written alone, version 1 published and closed.",
+        "it": "Un costruttore di cruciverba che gira interamente nel browser, in TypeScript e Vite, con un risolutore a vincoli in un Web Worker e un dizionario italiano di circa 350.000 voci. Scritto da solo, versione 1 pubblicata e chiusa.",
+        "es": "Un constructor de crucigramas que funciona por completo en el navegador, en TypeScript y Vite, con un solucionador de restricciones en un Web Worker y un diccionario italiano de unas 350.000 entradas. Escrito en solitario, versión 1 publicada y cerrada."
+      },
+      "data": {
+        "en": "A dictionary of about 350,000 entries generated from a public morphological lexicon and weighted by corpus frequency, so the solver prefers common words. A small data task inside a browser app; sole author.",
+        "it": "Un dizionario di circa 350.000 voci generato da un lessico morfologico pubblico e pesato con le frequenze di un corpus, così che il risolutore preferisca le parole comuni. Un compito sui dati piccolo, dentro un'app per browser; autore unico.",
+        "es": "Un diccionario de unas 350.000 entradas generado a partir de un léxico morfológico público y ponderado con frecuencias de corpus, para que el resolvedor prefiera las palabras comunes. Una tarea de datos pequeña dentro de una aplicación de navegador; autor único."
+      }
+    },
+    "personal/diy-2way-monitors-home": {
+      "audio": {
+        "en": "Design of a two-way studio monitor starting from the room: measurement, geometric model, simulation and crossover tools, with the target response declared in advance. The work is at design stage: no measurement taken, no driver bought, physical work suspended. Sole author.",
+        "it": "Progetto di un monitor da studio a due vie a partire dalla stanza: misura, modello geometrico, simulazione e crossover, con la risposta obiettivo dichiarata in anticipo. Lavoro di progetto: nessuna misura fatta, nessun driver acquistato, parte fisica sospesa. Autore unico.",
+        "es": "Diseño de un monitor de estudio de dos vías a partir de la sala: medición, modelo geométrico, simulación y filtro de cruce, con la respuesta objetivo declarada de antemano. Trabajo de diseño: ninguna medición hecha, ningún driver comprado, parte física suspendida. Autor único."
+      },
+      "hw": {
+        "en": "Design of a two-way loudspeaker with simulation and parametric CAD tools. It is design work only: no driver bought, no cabinet built, and the physical stage is suspended. Sole author.",
+        "it": "Progetto di un diffusore a due vie con strumenti di simulazione e CAD parametrico. È solo lavoro di progetto: nessun driver acquistato, nessun cabinet costruito e fase fisica sospesa. Autore unico.",
+        "es": "Diseño de un altavoz de dos vías con herramientas de simulación y CAD paramétrico. Es solo trabajo de diseño: ningún driver comprado, ningún recinto construido y la fase física suspendida. Autor único."
+      },
+      "docs": {
+        "en": "The setup is documented step by step in an operations log with the outcome of each intervention, plus a register of decisions and an 18-page thesis with resolved citations. The documentation is far ahead of the physical work, which has not started.",
+        "it": "L'ambiente è documentato passo per passo in un diario operativo con l'esito di ogni intervento, più un registro delle decisioni e una tesi di 18 pagine con citazioni risolte. La documentazione è molto avanti rispetto al lavoro fisico, che non è iniziato.",
+        "es": "El entorno está documentado paso a paso en un diario operativo con el resultado de cada intervención, más un registro de decisiones y una tesis de 18 páginas con citas resueltas. La documentación va muy por delante del trabajo físico, que no ha empezado."
+      }
+    },
+    "personal/e-scooter-diagnosys": {
+      "sec-data": {
+        "en": "I treated thirteen months of observations as evidence: photos and videos catalogued with hash and capture time, integrity checked by hash at every move, and personal data kept out of a public repository by a commit-blocking check.",
+        "it": "Ho trattato tredici mesi di osservazioni come materiale di prova: foto e filmati catalogati con hash e istante di scatto, integrità verificata per hash a ogni spostamento, dati personali fuori da un repository pubblico grazie a un controllo che blocca i commit.",
+        "es": "Traté trece meses de observaciones como material de prueba: fotos y vídeos catalogados con hash e instante de captura, integridad comprobada por hash en cada traslado, y datos personales fuera de un repositorio público gracias a un control que bloquea los commits."
+      },
+      "data": {
+        "en": "Thirteen months of observations turned into comparable series, reasoned by battery serial number. A local OCR reader reproduced the manual transcription on 834 of 885 values in the fourth window, and one command regenerates charts and tables with eight consistency checks.",
+        "it": "Tredici mesi di osservazioni diventati serie confrontabili, ragionate sul numero di serie delle batterie. Un lettore OCR locale ha riprodotto la trascrizione manuale su 834 valori su 885 nella quarta finestra, e un comando rigenera grafici e tabelle con otto controlli di coerenza.",
+        "es": "Trece meses de observaciones convertidos en series comparables, razonadas por número de serie de las baterías. Un lector OCR local reprodujo la transcripción manual en 834 de 885 valores en la cuarta ventana, y un comando regenera gráficos y tablas con ocho controles de coherencia."
+      },
+      "docs": {
+        "en": "A method and a dataset documented so that charts, tables and documents for the warranty case are regenerated from the data by one command with consistency checks. The repository publishes method and code; photos and personal data stay out. The case is open.",
+        "it": "Un metodo e un dataset documentati in modo che grafici, tabelle e documenti per il caso di garanzia si rigenerino dai dati con un comando e controlli di coerenza. Il repository pubblica metodo e codice; foto e dati personali restano fuori. Il caso è aperto.",
+        "es": "Un método y un conjunto de datos documentados para que gráficos, tablas y documentos del caso de garantía se regeneren desde los datos con un comando y controles de coherencia. El repositorio publica método y código; fotos y datos personales quedan fuera. Caso abierto."
+      }
+    },
+    "personal/feature-based-characterization-loudspeakers": {
+      "data": {
+        "en": "Master's thesis statistics: ratings from fifteen listeners weighted with STATIS, thirteen spectral features per driver, linear, stepwise and support vector regression with ReliefF selection, and ANOVA in MATLAB and Python. I wrote the whole pipeline.",
+        "it": "La statistica della tesi magistrale: valutazioni di quindici ascoltatori pesate con STATIS, tredici descrittori spettrali per driver, regressione lineare, stepwise e a vettori di supporto con selezione ReliefF, e ANOVA in MATLAB e Python. Ho scritto l'intera pipeline.",
+        "es": "La estadística de la tesis de máster: valoraciones de quince oyentes ponderadas con STATIS, trece descriptores espectrales por driver, regresión lineal, stepwise y de vectores de soporte con selección ReliefF, y ANOVA en MATLAB y Python. Escribí toda la pipeline."
+      },
+      "audio": {
+        "en": "Master's thesis: a controlled listening test with fifteen listeners, switching between loudspeakers driven from Reaper over OSC, and thirteen spectral features per driver from anechoic and distortion measurements. I wrote the test interface, the processing and the statistics.",
+        "it": "Tesi magistrale: un test d'ascolto controllato con quindici ascoltatori, con commutazione fra i diffusori pilotata da Reaper via OSC, e tredici descrittori spettrali per driver da misure anecoiche e di distorsione. Ho scritto l'interfaccia di test, l'elaborazione e la statistica.",
+        "es": "Tesis de máster: una prueba de escucha controlada con quince oyentes, con conmutación entre altavoces controlada desde Reaper por OSC, y trece descriptores espectrales por driver a partir de medidas anecoicas y de distorsión. Escribí la interfaz de prueba, el procesamiento y la estadística."
+      }
+    },
+    "personal/fiscal-toolkit": {
+      "data": {
+        "en": "A deterministic gross-to-net calculation where every item carries its parameter and its legal source. Parameters are versioned per tax year and checked against the legislation. The comparison with self-employment is not implemented yet. Sole author.",
+        "it": "Un calcolo deterministico dal lordo al netto in cui ogni voce porta il parametro usato e la norma d'origine. I parametri sono versionati per anno d'imposta e verificati sul testo di legge. Il confronto con la partita IVA non è ancora implementato. Autore unico.",
+        "es": "Un cálculo determinista del bruto al neto en el que cada partida lleva su parámetro y su norma de origen. Los parámetros se versionan por año fiscal y se contrastan con la ley. La comparación con el trabajo autónomo aún no está implementada. Autor único."
+      }
+    },
+    "personal/gesture-glove-harmonizer": {
+      "audio": {
+        "en": "A web app that adds harmonics to a MIDI keyboard, synthesised in the browser with Web Audio oscillators. A MATLAB script analysed real instrument samples to decide how many harmonics each timbre needs. A group project with a co-author; my share is not separated.",
+        "it": "Una web app che aggiunge armoniche a una tastiera MIDI, sintetizzate nel browser con oscillatori Web Audio. Uno script MATLAB ha analizzato campioni di strumenti reali per decidere quante armoniche servono. Progetto di gruppo con un coautore; la mia parte non è separata.",
+        "es": "Una aplicación web que añade armónicos a un teclado MIDI, sintetizados en el navegador con osciladores de Web Audio. Un script de MATLAB analizó muestras de instrumentos reales para decidir cuántos armónicos usar. Proyecto de grupo con un coautor; mi parte no está separada."
+      },
+      "hw": {
+        "en": "A BBC micro:bit worn as a glove sends hand roll and pitch to the browser over Bluetooth Low Energy to choose the harmonic interval. A group project with a co-author; the repository does not separate my share.",
+        "it": "Un BBC micro:bit indossato come guanto invia roll e pitch della mano al browser via Bluetooth Low Energy per scegliere l'intervallo dell'armonica. Progetto di gruppo con un coautore; il repository non separa la mia parte.",
+        "es": "Un BBC micro:bit llevado como guante envía el roll y el pitch de la mano al navegador por Bluetooth Low Energy para elegir el intervalo del armónico. Proyecto de grupo con un coautor; el repositorio no separa mi parte."
+      }
+    },
+    "personal/gps-time-synchronization-arduino-stm32": {
+      "hw": {
+        "en": "Bachelor's thesis: Arduino sketch and STM32 firmware on Contiki OS and HAL reading GPS sentences, plus a Python logger. Over about four hours the Arduino drifted about 5 seconds and the STM32 hardware RTC about 1.6. Sole author.",
+        "it": "Tesi triennale: sketch Arduino e firmware STM32 su Contiki OS e HAL che leggono le frasi GPS, più un logger Python. Su circa quattro ore l'Arduino è derivato di circa 5 secondi e l'RTC hardware dell'STM32 di circa 1,6. Autore unico.",
+        "es": "Trabajo de fin de grado: sketch de Arduino y firmware STM32 sobre Contiki OS y HAL que leen tramas GPS, más un logger en Python. En unas cuatro horas el Arduino derivó unos 5 segundos y el RTC del STM32 unos 1,6. Autor único."
+      }
+    },
+    "personal/harmonic-tension-vst3": {
+      "audio": {
+        "en": "A VST3 plugin in C++ with JUCE that analyses incoming MIDI in real time and computes harmonic tension with the Spiral Array Model, tried live at a festival in 2019. Built by students with another person; the repository does not separate my share.",
+        "it": "Un plugin VST3 in C++ con JUCE che analizza il MIDI in tempo reale e calcola la tensione armonica con lo Spiral Array Model, provato dal vivo a un festival nel 2019. Realizzato da studenti con un'altra persona; la mia parte non è separata.",
+        "es": "Un plugin VST3 en C++ con JUCE que analiza el MIDI en tiempo real y calcula la tensión armónica con el Spiral Array Model, probado en directo en un festival en 2019. Realizado por estudiantes con otra persona; mi parte no está separada."
+      }
+    },
+    "personal/harmony-book": {
+      "docs": {
+        "en": "A publishing toolchain for a harmony book: LuaLaTeX with memoir, LilyPond music examples, biblatex bibliography, a reproducible TeX environment, and Python tools for the theory used. The manuscript is kept out of git. Sole author.",
+        "it": "Una toolchain di pubblicazione per un libro di armonia: LuaLaTeX con memoir, esempi musicali in LilyPond, bibliografia biblatex, un ambiente TeX riproducibile e strumenti Python per la teoria usata. Il manoscritto resta fuori da git. Autore unico.",
+        "es": "Una cadena de publicación para un libro de armonía: LuaLaTeX con memoir, ejemplos musicales en LilyPond, bibliografía con biblatex, un entorno TeX reproducible y herramientas de Python para la teoría utilizada. El manuscrito queda fuera de git. Autor único."
+      }
+    },
+    "personal/holiday-template": {
+      "sw-full": {
+        "en": "A trip-planning template: one static shell in ES modules, one config file per trip, shared Firebase backend with real-time sync, plus four local FastAPI services. Written alone; the services are not published yet.",
+        "it": "Un template per pianificare viaggi: una shell statica in moduli ES, un file di configurazione per viaggio, un backend Firebase condiviso con sincronizzazione in tempo reale e quattro servizi FastAPI locali. Scritto da solo; i servizi non sono ancora pubblicati.",
+        "es": "Una plantilla para planificar viajes: una shell estática en módulos ES, un archivo de configuración por viaje, un backend Firebase compartido con sincronización en tiempo real y cuatro servicios FastAPI locales. Escrito en solitario; los servicios aún no están publicados."
+      },
+      "cloud": {
+        "en": "One shared Firebase project with Firestore and Hosting for several trips, separated by identifier, with a dedicated Hosting site per trip. The Python services are local only and a Render blueprint is prepared; they are not published.",
+        "it": "Un solo progetto Firebase condiviso, con Firestore e Hosting, per più viaggi separati da un identificativo e un sito Hosting dedicato per viaggio. I servizi Python sono solo locali e un blueprint per Render è preparato; non sono pubblicati.",
+        "es": "Un solo proyecto Firebase compartido, con Firestore y Hosting, para varios viajes separados por un identificador y un sitio de Hosting propio por viaje. Los servicios Python son solo locales y hay un blueprint para Render preparado; no están publicados."
+      }
+    },
+    "personal/home-lab-cybersec-networking": {
+      "infra-net": {
+        "en": "Design of a segmented home network with an OPNsense firewall, 802.1Q VLANs and internal DNS, with alternatives compared and decisions recorded. It is design work: the firewall has its OS installed, the network is not configured, and switch and access points are not bought.",
+        "it": "Progetto di una rete domestica segmentata con firewall OPNsense, VLAN 802.1Q e DNS interno, con alternative confrontate e decisioni registrate. È progettazione: il firewall ha il sistema operativo installato, la rete non è configurata e switch e access point non sono acquistati.",
+        "es": "Diseño de una red doméstica segmentada con firewall OPNsense, VLAN 802.1Q y DNS interno, con alternativas comparadas y decisiones registradas. Es diseño: el firewall tiene el sistema operativo instalado, la red no está configurada y el switch y los puntos de acceso no están comprados."
+      },
+      "infra-backup": {
+        "en": "I am assembling a TrueNAS SCALE NAS with a mirrored ZFS pool from four decommissioned desktops, and planned how the pool grows and how the system configuration is exported and recovered. Recovery tests are planned, not yet done.",
+        "it": "Sto assemblando un NAS TrueNAS SCALE con pool ZFS in specchio da quattro desktop dismessi, e ho pianificato la crescita del pool e l'esportazione e il recupero della configurazione di sistema. Le prove di recupero sono pianificate, non ancora eseguite.",
+        "es": "Estoy montando un NAS TrueNAS SCALE con pool ZFS en espejo a partir de cuatro equipos de sobremesa retirados, y planifiqué el crecimiento del pool y la exportación y recuperación de la configuración del sistema. Las pruebas de recuperación están planificadas, aún no hechas."
+      },
+      "sec-gov": {
+        "en": "I designed a segmented home network with a dedicated firewall, VLANs and security monitoring, and recorded 50 architecture decisions. The firewall has its operating system installed but the network is not configured yet: this is design, not operation.",
+        "it": "Ho progettato una rete domestica segmentata con firewall dedicato, VLAN e monitoraggio di sicurezza, e registrato 50 decisioni architetturali. Il firewall ha il sistema operativo installato ma la rete non è ancora configurata: è progettazione, non esercizio.",
+        "es": "Diseñé una red doméstica segmentada con cortafuegos dedicado, VLAN y monitorización de seguridad, y registré 50 decisiones de arquitectura. El cortafuegos tiene el sistema operativo instalado pero la red aún no está configurada: es diseño, no operación."
+      },
+      "sec-hard": {
+        "en": "I designed the segmentation and firewall layout of a home network on OPNsense. The firewall has its operating system installed but the network is not configured, so this page shows design, not applied hardening.",
+        "it": "Ho progettato la segmentazione e l'assetto del firewall di una rete domestica su OPNsense. Il firewall ha il sistema operativo installato ma la rete non è configurata: la pagina dimostra progettazione, non hardening applicato.",
+        "es": "Diseñé la segmentación y la disposición del cortafuegos de una red doméstica sobre OPNsense. El cortafuegos tiene el sistema operativo instalado pero la red no está configurada: la página demuestra diseño, no bastionado aplicado."
+      }
+    },
+    "personal/legal-consultant": {
+      "sw-llm": {
+        "en": "A local MCP server that lets Claude Desktop search Italian law, with BM25 full-text search on SQLite and a one-click installer. I wrote it alone, with Claude Code. The case-law integration was studied but not built, and the tool is informational.",
+        "it": "Un server MCP locale che permette a Claude Desktop di cercare nel diritto italiano, con ricerca full-text BM25 su SQLite e installer a un clic. L'ho scritto da solo, con Claude Code. La giurisprudenza è stata studiata ma non integrata, e lo strumento è informativo.",
+        "es": "Un servidor MCP local que permite a Claude Desktop buscar en el derecho italiano, con búsqueda BM25 en SQLite e instalador de un clic. Lo escribí solo, con Claude Code. La jurisprudencia se estudió pero no se integró, y la herramienta es informativa."
+      },
+      "data": {
+        "en": "A full-text SQLite FTS5 index with BM25 ranking over Italian legislation. A completeness audit showed many missing acts; I filled the gaps from the official open-data API and added a check that flags absent acts. One act remains unavailable at the source.",
+        "it": "Un indice full-text SQLite FTS5 con ranking BM25 sulla normativa italiana. Un audit di completezza ha mostrato molti atti mancanti; ho colmato le lacune dall'API open data ufficiale e aggiunto un controllo che segnala gli atti assenti. Un atto resta non disponibile alla fonte.",
+        "es": "Un índice de texto completo SQLite FTS5 con ranking BM25 sobre la normativa italiana. Una auditoría mostró muchos actos ausentes; completé las lagunas desde la API oficial de datos abiertos y añadí un control de actos ausentes. Uno sigue sin estar en la fuente."
+      }
+    },
+    "personal/lettore-doc": {
+      "sw-llm": {
+        "en": "A pipeline that turns local documents into a private knowledge graph and anonymized evidence for the public skills taxonomy. Deterministic scripts do most of the work; the model step is graph extraction with graphify in Claude Code, followed by human review.",
+        "it": "Una pipeline che trasforma documenti locali in un grafo di conoscenza privato e in evidenze anonimizzate per la tassonomia pubblica. Gli script deterministici fanno quasi tutto; il passo con il modello è l'estrazione del grafo con graphify in Claude Code, con revisione umana.",
+        "es": "Una pipeline que convierte documentos locales en un grafo de conocimiento privado y evidencias anonimizadas para la taxonomía pública. Los scripts deterministas hacen casi todo; el paso con el modelo es la extracción del grafo con graphify en Claude Code, con revisión humana."
+      },
+      "sec-data": {
+        "en": "I built the sanitising gate that strips residual sensitive data before anything reaches the public site, with the anonymisation map applied before the single write point and a human review of the diff. Source documents stay on the machine.",
+        "it": "Ho costruito il gate di sanitizzazione che toglie i residui di dati sensibili prima che qualcosa arrivi al sito pubblico, con la mappa di anonimizzazione applicata prima dell'unico punto di scrittura e la revisione umana del diff. I documenti sorgente restano sulla macchina.",
+        "es": "Construí la compuerta de saneamiento que elimina los restos de datos sensibles antes de que algo llegue al sitio público, con el mapa de anonimización aplicado antes del único punto de escritura y revisión humana del diff. Los documentos de origen permanecen en la máquina."
+      },
+      "data": {
+        "en": "A pipeline of Python scripts for tiered parsing, entity extraction with regex and local spaCy NER, graph building and classification, with a gate that strips sensitive residues before export. It feeds the competence taxonomy of this site. Sole developer.",
+        "it": "Una pipeline di script Python per parsing a livelli, estrazione di entità con regex e NER spaCy locale, costruzione del grafo e classificazione, con un gate che toglie i residui sensibili prima dell'export. Alimenta la tassonomia di competenze di questo sito. Unico sviluppatore.",
+        "es": "Una pipeline de scripts de Python para análisis por niveles, extracción de entidades con regex y NER local de spaCy, grafo y clasificación, con una puerta que retira restos sensibles antes de exportar. Alimenta la taxonomía de competencias de este sitio. Único desarrollador."
+      },
+      "docs": {
+        "en": "A pipeline that turns local technical documents into a private knowledge vault and into anonymised evidence blocks for the public competence pages, without publishing the documents. Output goes through a sanitisation gate and a human review. Sole developer.",
+        "it": "Una pipeline che trasforma documenti tecnici locali in un vault di conoscenza privato e in blocchi di evidenza anonimizzati per le pagine pubbliche di competenza, senza pubblicare i documenti. L'uscita passa da un gate di sanitizzazione e da una revisione umana. Unico sviluppatore.",
+        "es": "Una pipeline que convierte documentos técnicos locales en una bóveda de conocimiento privada y en bloques de evidencia anonimizados para las páginas públicas de competencias, sin publicar los documentos. La salida pasa por una puerta de saneamiento y una revisión humana. Único desarrollador."
+      }
+    },
+    "personal/local-audio-transcriptor": {
+      "sw-llm": {
+        "en": "An offline tool that turns audio and video into searchable text with WhisperX, adds Q&A with citations and summaries through a local model on Ollama, and translates subtitles offline. Semantic retrieval is not built. The project is stopped.",
+        "it": "Uno strumento offline che trasforma audio e video in testo ricercabile con WhisperX, aggiunge domande e risposte con citazioni e sintesi tramite un modello locale su Ollama, e traduce i sottotitoli offline. Il retrieval semantico non è costruito. Il progetto è fermo.",
+        "es": "Una herramienta sin conexión que convierte audio y vídeo en texto buscable con WhisperX, añade preguntas y respuestas con citas y resúmenes mediante un modelo local en Ollama, y traduce subtítulos sin conexión. La recuperación semántica no está construida. El proyecto está parado."
+      },
+      "audio": {
+        "en": "An offline tool that transcribes audio and video with WhisperX, with voice activity detection, optional speaker diarization and bilingual subtitles. It builds on existing speech models: the work is the pipeline around them, not DSP I designed. On hold; sole developer.",
+        "it": "Uno strumento offline che trascrive audio e video con WhisperX, con rilevamento dell'attività vocale, diarizzazione facoltativa e sottotitoli bilingui. Si appoggia a modelli vocali esistenti: il lavoro è la pipeline intorno a essi, non DSP progettato da me. Fermo; unico sviluppatore.",
+        "es": "Una herramienta sin conexión que transcribe audio y vídeo con WhisperX, con detección de actividad de voz, diarización opcional y subtítulos bilingües. Se apoya en modelos de voz existentes: el trabajo es la pipeline que los rodea, no DSP diseñado por mí. Parado; único desarrollador."
+      }
+    },
+    "personal/my-wedding-day": {
+      "sw-full": {
+        "en": "A React and TypeScript single-page app on a Firebase backend, written alone: role-based login through Cloud Functions, Firestore security rules, admin panel and dedicated views for staff. It supports a real wedding and is still in progress.",
+        "it": "Una single page app in React e TypeScript su backend Firebase, scritta da solo: accesso per ruolo con Cloud Functions, regole di sicurezza Firestore, pannello di amministrazione e viste dedicate allo staff. Serve un matrimonio reale ed è ancora in corso.",
+        "es": "Una aplicación de una sola página en React y TypeScript sobre backend Firebase, escrita en solitario: acceso por rol con Cloud Functions, reglas de seguridad de Firestore, panel de administración y vistas dedicadas al personal. Sirve a una boda real y sigue en curso."
+      },
+      "sw-devops": {
+        "en": "A four-job CI pipeline (app, functions, Firestore rules, Playwright end-to-end on emulators), two environments described in Terraform with the plan read before applying, and release and data-migration scripts. All written by me.",
+        "it": "Una pipeline CI a quattro lavori (app, funzioni, regole Firestore, end-to-end Playwright su emulatori), due ambienti descritti in Terraform con il piano letto prima di applicarlo, e script di rilascio e di migrazione dei dati. Tutto scritto da me.",
+        "es": "Una pipeline de CI de cuatro trabajos (app, funciones, reglas de Firestore, extremo a extremo con Playwright sobre emuladores), dos entornos descritos en Terraform con el plan leído antes de aplicarlo y scripts de despliegue y migración de datos. Todo escrito por mí."
+      },
+      "cloud": {
+        "en": "A wedding web app with a Firebase-only backend (Firestore, Authentication, Cloud Functions, Hosting) and no server of my own. The Google services of the two environments are Terraform code, with a plan read before each apply. Built by me with a coding agent.",
+        "it": "Un'app web per un matrimonio con backend solo Firebase (Firestore, Authentication, Cloud Functions, Hosting) e nessun server proprio. I servizi Google dei due ambienti sono codice Terraform, con un piano letto prima di ogni applicazione. Costruita da me con un agente di codifica.",
+        "es": "Una aplicación web para una boda con backend solo Firebase (Firestore, Authentication, Cloud Functions, Hosting) y sin servidor propio. Los servicios de Google de los dos entornos son código Terraform, con plan leído antes de aplicar. La construí con un agente de código."
+      },
+      "sec-data": {
+        "en": "On this app, which holds real guests' data, I wrote the Firestore security rules with tests on the emulator, server-side login with role tokens, rate limiting and App Check, and closed the findings of a security audit I ran in July.",
+        "it": "In questa app, che contiene dati reali di invitati, ho scritto le regole di sicurezza Firestore con prove sull'emulatore, il login lato server con token di ruolo, rate limiting e App Check, e chiuso i rilievi di un audit di sicurezza fatto a luglio.",
+        "es": "En esta aplicación, con datos reales de invitados, escribí las reglas de seguridad de Firestore con pruebas en el emulador, el inicio de sesión del lado servidor con tokens de rol, limitación de frecuencia y App Check, y cerré los hallazgos de una auditoría."
+      },
+      "sec-hard": {
+        "en": "I secured this serverless app after an audit I ran in July: closed an open email relay, added login rate limiting and App Check, stored staff passwords with scrypt, and described both environments as Terraform code.",
+        "it": "Ho messo in sicurezza questa app serverless dopo un audit fatto a luglio: chiuso un open relay email, aggiunto rate limiting dei login e App Check, password dello staff con scrypt, entrambi gli ambienti descritti come codice Terraform.",
+        "es": "Aseguré esta aplicación serverless tras una auditoría hecha en julio: cerré un relé de correo abierto, añadí limitación de frecuencia en el inicio de sesión y App Check, guardé las contraseñas del personal con scrypt y describí ambos entornos como código Terraform."
+      },
+      "docs": {
+        "en": "A web app with a register of design decisions and technical documentation, and a public documentation-only repository planned once personal data is removed. Here documentation accompanies a software project; it is not the point of the project. Sole author.",
+        "it": "Una web app con un registro delle decisioni di progetto e documentazione tecnica, e un repository pubblico con la sola documentazione previsto dopo aver tolto i dati personali. Qui la documentazione accompagna un progetto software, non ne è lo scopo. Autore unico.",
+        "es": "Una aplicación web con un registro de decisiones de diseño y documentación técnica, y un repositorio público solo de documentación previsto una vez retirados los datos personales. Aquí la documentación acompaña a un proyecto de software; no es su objetivo. Autor único."
+      }
+    },
+    "personal/pok-collecting-update-collection": {
+      "data": {
+        "en": "A script that treats an Excel workbook as the source of truth, reads prices from a REST API, keeps an append-only price history in SQLite and matches sheet names to the catalogue by fuzzy matching. On hold; the code was produced with an assistant.",
+        "it": "Uno script che tratta un workbook Excel come fonte di verità, legge i prezzi da un'API REST, conserva in SQLite uno storico dei prezzi in sola aggiunta e associa i fogli al catalogo per fuzzy matching. Fermo; il codice è stato prodotto con un assistente.",
+        "es": "Un script que trata un libro de Excel como fuente de verdad, lee precios de una API REST, guarda en SQLite un histórico de solo adición y asocia las hojas con el catálogo por fuzzy matching. Parado; el código se produjo con un asistente."
+      }
+    },
+    "personal/pok-competitive-teambuilder": {
+      "sw-full": {
+        "en": "A TypeScript team generator with a Fastify server, a command line and a static Vite version that runs in the browser. Written alone; stopped, with the refined damage scoring and the manual mode still to do.",
+        "it": "Un generatore di squadre in TypeScript con server Fastify, riga di comando e una versione statica in Vite che gira nel browser. Scritto da solo; fermo, con lo scoring del danno raffinato e la modalità manuale ancora da fare.",
+        "es": "Un generador de equipos en TypeScript con servidor Fastify, línea de comandos y una versión estática en Vite que funciona en el navegador. Escrito en solitario; parado, con el cálculo de daño refinado y el modo manual aún por hacer."
+      }
+    },
+    "personal/pw-manager": {
+      "infra-backup": {
+        "en": "Database backups of a self-hosted Vaultwarden: consistent SQLite copy, age encryption, upload to cloud object storage with rclone and 30-day retention. I verified the recovery of the SSH key from the encrypted bundle after a VM reboot.",
+        "it": "Backup del database di un Vaultwarden self-hosted: copia coerente di SQLite, cifratura con age, upload su object storage cloud con rclone e retention a 30 giorni. Ho verificato il recupero della chiave SSH dal bundle cifrato dopo un riavvio della VM.",
+        "es": "Copias de la base de datos de un Vaultwarden autoalojado: copia coherente de SQLite, cifrado con age, subida a almacenamiento de objetos con rclone y retención de 30 días. Verifiqué la recuperación de la clave SSH desde el paquete cifrado tras reiniciar la VM."
+      },
+      "cloud": {
+        "en": "A self-hosted Vaultwarden on an Oracle Cloud Always Free VM: automatic TLS with Caddy, dynamic DNS and encrypted backups on object storage via rclone, authenticated by the instance. I sized it after falling back from ARM to x86 for lack of capacity. In real use.",
+        "it": "Un Vaultwarden self-hosted su una VM Oracle Cloud Always Free: TLS automatico con Caddy, DNS dinamico e backup cifrati su object storage con rclone, autenticato dall'istanza. L'ho dimensionata dopo il ripiego da ARM a x86 per mancanza di capacità. In uso reale.",
+        "es": "Un Vaultwarden autoalojado en una VM Oracle Cloud Always Free: TLS automático con Caddy, DNS dinámico y copias cifradas en almacenamiento de objetos con rclone, autenticado por la instancia. La dimensioné tras pasar de ARM a x86 por falta de capacidad. En uso real."
+      },
+      "sec-hard": {
+        "en": "I run a self-hosted Vaultwarden behind Caddy with automatic TLS, database backups encrypted with age, secrets split across three custodians, and a recovery from the encrypted bundle that I tested after a reboot.",
+        "it": "Gestisco un Vaultwarden self-hosted dietro Caddy con TLS automatico, backup del database cifrati con age, segreti ripartiti su tre custodi, e un ripristino dal bundle cifrato che ho provato dopo un riavvio.",
+        "es": "Gestiono un Vaultwarden autoalojado detrás de Caddy con TLS automático, copias de la base de datos cifradas con age, secretos repartidos entre tres custodios y una recuperación desde el paquete cifrado que probé tras un reinicio."
+      }
+    },
+    "personal/real-estate": {
+      "cloud": {
+        "en": "A web application on Cloudflare (a Worker with authorized routes and a React interface) is under development on a separate branch and is not online yet. A minor proof: the project is mainly a local calculation engine.",
+        "it": "Un'applicazione web su Cloudflare (un Worker con rotte autorizzate e un'interfaccia React) è in sviluppo su un ramo separato e non è ancora in rete. Prova minore: il progetto è soprattutto un motore di calcolo locale.",
+        "es": "Una aplicación web en Cloudflare (un Worker con rutas autorizadas y una interfaz React) está en desarrollo en una rama aparte y aún no está en línea. Prueba menor: el proyecto es sobre todo un motor de cálculo local."
+      },
+      "data": {
+        "en": "A Python engine that produces an Excel workbook with live formulas and a risk simulation of 1000 draws with a declared seed, written as fixed values so the result is reproducible. Each tax parameter cites its source and verification date. Sole author.",
+        "it": "Un motore Python che produce un workbook Excel a formule vive e una simulazione del rischio su mille estrazioni con seme dichiarato, scritte come valori fissi perché il risultato sia riproducibile. Ogni parametro fiscale cita fonte e data di verifica. Autore unico.",
+        "es": "Un motor de Python que produce un libro de Excel con fórmulas vivas y una simulación de riesgo de mil extracciones con semilla declarada, escritas como valores fijos para que sea reproducible. Cada parámetro fiscal cita fuente y fecha de verificación. Autor único."
+      }
+    },
+    "personal/retrogame-mod-pok-dev": {
+      "data": {
+        "en": "A byte-level reference of the first three generations of save formats, with checksums and encryption, and a Python library that reads and writes them with round-trip tests. A repaired corrupted save is checked by reading it back. Sole author.",
+        "it": "Una referenza byte per byte dei formati di salvataggio delle prime tre generazioni, con checksum e cifratura, e una libreria Python che li legge e li scrive con prove di simmetria. Un salvataggio corrotto è stato riparato e verificato per rilettura. Autore unico.",
+        "es": "Una referencia byte a byte de los formatos de guardado de las tres primeras generaciones, con checksums y cifrado, y una biblioteca de Python que los lee y escribe con pruebas de simetría. Un guardado corrupto se reparó y se verificó releyéndolo. Autor único."
+      },
+      "hw": {
+        "en": "Research and procedures to read, verify and transform data between consoles and generations: cartridge dumping, battery replacement, link cable protocol, console modding. I run the procedures on my own hardware and decide the scope. Sole author, project still active.",
+        "it": "Ricerca e procedure per leggere, verificare e trasformare dati fra console e generazioni: dump delle cartucce, sostituzione della batteria, protocollo del cavo Link, modding delle console. Eseguo le procedure sul mio hardware e decido il perimetro. Autore unico, progetto ancora attivo.",
+        "es": "Investigación y procedimientos para leer, verificar y transformar datos entre consolas y generaciones: volcado de cartuchos, sustitución de la batería, protocolo del cable Link, modding de consolas. Ejecuto los procedimientos en mi propio hardware y decido el alcance. Autor único, proyecto aún activo."
+      },
+      "docs": {
+        "en": "A byte-level technical reference of save formats, a decision register and a source register that says what each source documents and how reliable it is, and distinguishes sources read from sources only catalogued. Sole author.",
+        "it": "Una referenza tecnica byte per byte dei formati di salvataggio, un registro delle decisioni e un registro delle fonti che dice che cosa documenta ciascuna fonte e con quale affidabilità, distinguendo le fonti lette da quelle soltanto catalogate. Autore unico.",
+        "es": "Una referencia técnica byte a byte de los formatos de guardado, un registro de decisiones y un registro de fuentes que indica qué documenta cada fuente y con qué fiabilidad, distinguiendo las fuentes leídas de las solo catalogadas. Autor único."
+      }
+    },
+    "personal/rodrainaudio-reverse-eng": {
+      "audio": {
+        "en": "A LaTeX report on the signal path of a cheap headphone amplifier with a USB DAC, rebuilt from datasheets, board photos and observed behaviour. It keeps observation apart from hypothesis, corrects four wrong assumptions of an earlier draft and proposes a SPICE model.",
+        "it": "Un report in LaTeX sul percorso del segnale di un economico amplificatore per cuffie con DAC USB, ricostruito da datasheet, foto della scheda e comportamento osservato. Separa osservazione e ipotesi, corregge quattro assunzioni errate di una bozza precedente e propone un modello SPICE.",
+        "es": "Un informe en LaTeX sobre la ruta de señal de un amplificador de auriculares económico con DAC USB, reconstruida con hojas de datos, fotos y comportamiento observado. Separa observación e hipótesis, corrige cuatro suposiciones erróneas de un borrador y propone un modelo SPICE."
+      },
+      "hw": {
+        "en": "Reverse engineering of a headphone amplifier with a USB DAC from datasheets, board inspection and behaviour under Windows, with observed facts kept apart from hypotheses. It corrects four wrong assumptions of an earlier draft and ends with measurement procedures and a SPICE model.",
+        "it": "Reverse engineering di un amplificatore per cuffie con DAC USB da datasheet, ispezione della scheda e comportamento sotto Windows, con i fatti osservati tenuti separati dalle ipotesi. Corregge quattro assunzioni errate di una bozza precedente e chiude con procedure di misura e un modello SPICE.",
+        "es": "Ingeniería inversa de un amplificador de auriculares con DAC USB a partir de hojas de datos, inspección de la placa y comportamiento bajo Windows, separando hechos e hipótesis. Corrige cuatro suposiciones erróneas de un borrador y termina con procedimientos de medición y un modelo SPICE."
+      }
+    },
+    "personal/sony-xperia-1-iii-customization": {
+      "audio": {
+        "en": "Three Python scripts for the audio path of a phone: spectral audit of high-resolution files, benchmark calculation and comparison of tracks against a reference master. A small part of a documentation project; there is no audio runbook yet.",
+        "it": "Tre script Python per il percorso audio di un telefono: audit spettrale di file ad alta risoluzione, calcolo di benchmark e confronto di tracce con un master di riferimento. È una parte piccola di un progetto di documentazione; il runbook per l'audio non esiste ancora.",
+        "es": "Tres scripts de Python para la ruta de audio de un teléfono: auditoría espectral de archivos de alta resolución, cálculo de benchmarks y comparación de pistas con un máster. Parte pequeña de un proyecto de documentación; el runbook de audio aún no existe."
+      },
+      "hw": {
+        "en": "Runbooks and scripts for customizing a phone with an alternative operating system: preflight checks, batch APK installation over ADB and the skeleton of a Magisk module. It is device configuration and documentation, not firmware development. On hold; sole author.",
+        "it": "Runbook e script per personalizzare un telefono con un sistema operativo alternativo: controlli preliminari, installazione di APK in blocco via ADB e lo scheletro di un modulo Magisk. È configurazione di dispositivo e documentazione, non sviluppo di firmware. Fermo; autore unico.",
+        "es": "Runbooks y scripts para personalizar un teléfono con un sistema operativo alternativo: comprobaciones previas, instalación de APK por lotes mediante ADB y el esqueleto de un módulo Magisk. Es configuración de dispositivo y documentación, no desarrollo de firmware. Parado; autor único."
+      }
+    },
+    "personal/spanish-learning": {
+      "sw-agent": {
+        "en": "A Spanish tutoring system built on Claude Code with three subagents (tutor, retriever, examiner), slash commands and a local knowledge base. One lesson was delivered; the live Anki link is not active. The project is stopped.",
+        "it": "Un sistema di tutoraggio di spagnolo su Claude Code con tre subagent (tutor, retriever, examiner), comandi slash e una knowledge base locale. Una lezione è stata erogata; il collegamento live ad Anki non è attivo. Il progetto è fermo.",
+        "es": "Un sistema de tutoría de español sobre Claude Code con tres subagentes (tutor, recuperador, examinador), comandos slash y una base de conocimiento local. Se impartió una lección; el enlace en vivo con Anki no está activo. El proyecto está parado."
+      }
+    },
+    "personal/sync-dev": {
+      "infra-backup": {
+        "en": "A local backup of my development projects with only Windows native tools: dated snapshots with robocopy, window retention, and checks on disk model, health and free space before and after each copy. I wrote regression tests and distinct exit codes for each failure.",
+        "it": "Backup locale dei miei progetti con soli strumenti nativi di Windows: snapshot datati con robocopy, retention a finestra, controlli su modello, salute e spazio del disco prima e dopo ogni copia. Ho scritto test di regressione e un codice di uscita per ogni guasto.",
+        "es": "Copia local de mis proyectos de desarrollo solo con herramientas nativas de Windows: instantáneas con fecha mediante robocopy, retención por ventana y comprobaciones de modelo, salud y espacio del disco en cada copia. Escribí pruebas de regresión y un código de salida por fallo."
+      },
+      "ops-sys": {
+        "en": "A personal Windows backup built only with native tools: robocopy, Task Scheduler and PowerShell. It checks the destination disk, volume health and free space before copying, caps disk queries with a timeout, and I hardened it after real disk failures.",
+        "it": "Un backup personale per Windows costruito con soli strumenti nativi: robocopy, Utilità di pianificazione e PowerShell. Controlla disco di destinazione, salute del volume e spazio prima di copiare, limita nel tempo le interrogazioni dei dischi, e l'ho rinforzato dopo guasti reali dei dischi.",
+        "es": "Una copia de seguridad personal para Windows hecha solo con herramientas nativas: robocopy, el Programador de tareas y PowerShell. Comprueba el disco de destino, la salud del volumen y el espacio antes de copiar y la reforcé tras fallos reales de disco."
+      }
+    },
+    "personal/telegram-bot": {
+      "sw-auto": {
+        "en": "A Telegram bot in Python with inline buttons, templates and per-user settings, with SQLite locally and PostgreSQL in the cloud, Docker files and a GitHub Actions workflow. Scheduled messages are still in development. The project is stopped.",
+        "it": "Un bot Telegram in Python con bottoni inline, template e impostazioni per utente, con SQLite in locale e PostgreSQL in cloud, file Docker e un workflow GitHub Actions. La programmazione dei messaggi è ancora in sviluppo. Il progetto è fermo.",
+        "es": "Un bot de Telegram en Python con botones inline, plantillas y ajustes por usuario, con SQLite en local y PostgreSQL en la nube, archivos Docker y un workflow de GitHub Actions. La programación de mensajes sigue en desarrollo. El proyecto está parado."
+      }
+    },
+    "personal/telegram-drive-secure": {
+      "sec-data": {
+        "en": "I designed the end-to-end client-side encryption module (Argon2id key derivation, chunked AEAD) but wrote none of it: the project is stopped for lack of a Rust toolchain. This page shows design only.",
+        "it": "Ho progettato il modulo di cifratura end-to-end lato client (derivazione della chiave con Argon2id, AEAD a chunk) ma non ne ho scritto codice: il progetto è fermo per mancanza del toolchain Rust. Questa pagina dimostra solo progettazione.",
+        "es": "Diseñé el módulo de cifrado de extremo a extremo del lado cliente (derivación de clave con Argon2id, AEAD por bloques) pero no escribí código: el proyecto está parado por falta de la cadena de herramientas Rust. Esta página demuestra solo diseño."
+      }
+    },
+    "personal/template-claude-developing": {
+      "sw-llm": {
+        "en": "I use Claude Code and Codex daily across about thirty repositories, and this template is where I recorded what works: instruction budgets, model routing by task, local models on machines without a GPU. It is about working with models, not building them.",
+        "it": "Uso Claude Code e Codex ogni giorno su una trentina di repository, e questo template è dove ho registrato ciò che funziona: budget delle istruzioni, instradamento dei modelli per compito, modelli locali su macchine senza GPU. Riguarda l'uso dei modelli, non la loro costruzione.",
+        "es": "Uso Claude Code y Codex cada día en unos treinta repositorios, y esta plantilla es donde he registrado lo que funciona: presupuestos de instrucciones, enrutamiento de modelos por tarea, modelos locales en máquinas sin GPU. Trata del uso de los modelos, no de su construcción."
+      },
+      "sw-agent": {
+        "en": "A portable system I wrote alone: memory and decisions versioned in the repository, always-on rules under a measured size budget, 21 system skills, hooks, a Claude Code to Codex parity matrix, manual commits. About thirty repositories use it. 365 commits since June 2026.",
+        "it": "Un sistema portabile scritto da solo: memoria e decisioni versionate nel repository, regole sempre attive con budget di dimensione misurato, 21 skill, hook, matrice di parità fra Claude Code e Codex, commit manuali. Lo usano una trentina di repository. 365 commit da giugno 2026.",
+        "es": "Un sistema portable escrito en solitario: memoria y decisiones versionadas en el repositorio, reglas siempre activas con presupuesto de tamaño medido, 21 skills, hooks, matriz de paridad entre Claude Code y Codex, commits manuales. Lo usan unos treinta repositorios. 365 commits desde junio de 2026."
+      },
+      "sec-data": {
+        "en": "The template I maintain carries a rule and a checking tool for anonymisation of publishable files, and a rule that keeps personal documents from being read without an express request. I use it on about thirty personal repositories.",
+        "it": "Il template che mantengo porta una regola e uno strumento di controllo per l'anonimizzazione dei file pubblicabili, e una regola che impedisce di leggere documenti personali senza richiesta espressa. Lo uso su una trentina di repository personali.",
+        "es": "La plantilla que mantengo incluye una regla y una herramienta de control para la anonimización de los archivos publicables, y una regla que impide leer documentos personales sin petición expresa. La uso en unos treinta repositorios personales."
+      },
+      "docs": {
+        "en": "A portable system of project memory, technical sheets anchored to commits and decision records, with a skill that updates the sheets that drift from the code. Used on about thirty of my repositories. Sole maintainer, built with Claude Code and Codex.",
+        "it": "Un sistema portabile di memoria di progetto, schede tecniche ancorate ai commit e registri delle decisioni, con una skill che aggiorna le schede che si discostano dal codice. Usato su una trentina dei miei repository. Unico manutentore, costruito con Claude Code e Codex.",
+        "es": "Un sistema portátil de memoria de proyecto, fichas técnicas ancladas a commits y registros de decisiones, con una skill que actualiza las fichas que se desvían del código. Usado en unos treinta de mis repositorios. Único mantenedor, construido con Claude Code y Codex."
+      }
+    },
+    "personal/trader-bot": {
+      "sw-devops": {
+        "en": "A Docker stack with IB Gateway, PostgreSQL, Prometheus and Grafana, health checks and an SSH deploy workflow, with unit tests. Stopped: the bot never went into operation, so the deployment path was never exercised in production.",
+        "it": "Uno stack Docker con IB Gateway, PostgreSQL, Prometheus e Grafana, controlli di salute e un workflow di deploy via SSH, con prove unitarie. Fermo: il bot non è mai entrato in esercizio, quindi il percorso di rilascio non è mai stato usato in produzione.",
+        "es": "Un stack Docker con IB Gateway, PostgreSQL, Prometheus y Grafana, comprobaciones de salud y un workflow de despliegue por SSH, con pruebas unitarias. Parado: el bot nunca entró en operación, así que la ruta de despliegue nunca se usó en producción."
+      },
+      "data": {
+        "en": "A trading bot with PostgreSQL persistence, migrations and Prometheus metrics, and backtesting kept outside the production container. It was never put into operation, so there are no trading results; this page shows data plumbing, not analysis.",
+        "it": "Un bot di trading con persistenza PostgreSQL, migrazioni e metriche Prometheus, con il backtesting tenuto fuori dal container di produzione. Non è mai stato messo in esercizio, quindi non ci sono risultati di trading: la pagina mostra l'impianto dei dati, non un'analisi.",
+        "es": "Un bot de trading con persistencia en PostgreSQL, migraciones y métricas de Prometheus, con el backtesting fuera del contenedor de producción. Nunca se puso en funcionamiento, así que no hay resultados de trading: la página muestra la infraestructura de datos, no un análisis."
+      }
+    },
+    "company/erp-integration-impact-analysis": {
+      "sw-erp": {
+        "en": "Impact analysis of the company ERP code before changes: where a field, a rule or a view is used, with links to the exact lines, plus customizations and a prototype integration between a web portal and the ERP.",
+        "it": "Analisi d'impatto sul codice del gestionale aziendale prima di cambiarlo: dove sono usati un campo, una regola o una vista, con i link alle righe esatte, più personalizzazioni e un prototipo di integrazione fra un portale web e il gestionale.",
+        "es": "Análisis de impacto sobre el código del ERP de la empresa antes de cambiarlo: dónde se usan un campo, una regla o una vista, con enlaces a las líneas exactas, además de personalizaciones y un prototipo de integración entre un portal web y el ERP."
+      },
+      "sw-auto": {
+        "en": "The portal-to-ERP integration creates records automatically instead of by hand; it is a prototype, documented as not yet fit for production.",
+        "it": "L'integrazione fra portale e gestionale crea i record in automatico invece che a mano; è un prototipo, documentato come non ancora adatto alla produzione.",
+        "es": "La integración entre el portal y el ERP crea los registros automáticamente en lugar de a mano; es un prototipo, documentado como aún no apto para producción."
+      },
+      "lead": {
+        "en": "I am the technical contact for the external development supplier: I scope requests, review what is delivered and decide what reaches production.",
+        "it": "Sono il referente tecnico verso il fornitore esterno di sviluppo: definisco le richieste, rivedo ciò che viene consegnato e decido che cosa va in produzione.",
+        "es": "Soy el referente técnico ante el proveedor externo de desarrollo: defino las peticiones, reviso lo que se entrega y decido qué llega a producción."
+      }
+    },
+    "company/rmm-alert-relay": {
+      "ops-mon": {
+        "en": "A service that polls the alerts of the endpoint management platform through its API and forwards them to Telegram, with deduplication and a per-organization filter that blocks by default.",
+        "it": "Un servizio che interroga via API gli avvisi della piattaforma di gestione degli endpoint e li inoltra su Telegram, con deduplica e un filtro per organizzazione che blocca per impostazione predefinita.",
+        "es": "Un servicio que consulta por API las alertas de la plataforma de gestión de endpoints y las reenvía a Telegram, con deduplicación y un filtro por organización que bloquea por defecto."
+      },
+      "sw-auto": {
+        "en": "Runs as a scheduled task and is covered by tests against simulated services, so that it can change without touching the real platform.",
+        "it": "Gira come attività pianificata ed è coperto da prove contro servizi simulati, così si può cambiare senza toccare la piattaforma reale.",
+        "es": "Se ejecuta como tarea programada y está cubierto por pruebas contra servicios simulados, así que se puede cambiar sin tocar la plataforma real."
+      }
+    },
+    "personal/windows-status": {
+      "ops-sys": {
+        "it": "Ho scritto l'impianto che porta un Windows 11 vergine a uno stato alleggerito e documentato: un menu unico guida immagine iniziale, profilo, verifica degli strumenti e debloat in due tempi, con script generici versionati e i dati di ogni macchina fuori dal repository.",
+        "en": "I wrote the setup that brings a fresh Windows 11 machine to a debloated, documented state: a single menu drives the initial image, the profile, tool verification and a two-stage debloat, with generic versioned scripts and each machine's data kept out of the repository.",
+        "es": "Escribí el sistema que lleva un Windows 11 recién instalado a un estado aligerado y documentado: un único menú guía la imagen inicial, el perfil, la verificación de las herramientas y un debloat en dos fases, con scripts genéricos versionados y los datos de cada máquina fuera del repositorio."
+      },
+      "sec-hard": {
+        "it": "Baseline di 15 controlli di sicurezza su Windows (RDP, SMB, logging di PowerShell, LSA, ASR, Secure Boot, BitLocker e altri) con report di sola lettura, applicazione una categoria alla volta e rollback; gli strumenti di terze parti sono appuntati a un commit e verificati con SHA-256 prima di eseguirli.",
+        "en": "A baseline of 15 Windows security checks (RDP, SMB, PowerShell logging, LSA, ASR, Secure Boot, BitLocker and others) with a read-only report, one-category-at-a-time application and rollback; third-party tools are pinned to a commit and verified with SHA-256 before they run.",
+        "es": "Una línea base de 15 controles de seguridad en Windows (RDP, SMB, registro de PowerShell, LSA, ASR, Secure Boot, BitLocker y otros) con informe de solo lectura, aplicación de una categoría cada vez y vuelta atrás; las herramientas de terceros están fijadas a un commit y verificadas con SHA-256 antes de ejecutarlas."
+      },
+      "ops-mon": {
+        "it": "Lo stato della macchina si rigenera con script di sola lettura e due fotografie si confrontano per vedere che cosa è cambiato; il monitoraggio continuo usa windows_exporter, Prometheus e Grafana.",
+        "en": "The machine's state is regenerated by read-only scripts and two snapshots are compared to see what changed; continuous monitoring uses windows_exporter, Prometheus and Grafana.",
+        "es": "El estado de la máquina se regenera con scripts de solo lectura y dos fotografías se comparan para ver qué ha cambiado; la monitorización continua usa windows_exporter, Prometheus y Grafana."
+      }
+    }
+  },
+  "ignorate": [
+    "personal/totocalcio"
+  ],
+  "esperienze": [
+    {
+      "competenza": "ops-sys",
+      "periodo": "2025-2026",
+      "testo": {
+        "en": "I wrote and applied procedures to reimage laptops with Windows 11 or an Ubuntu live session, clone disks, and remove manufacturer software, with PowerShell checks before and after the reinstall.",
+        "it": "Ho scritto e applicato procedure per reinstallare portatili con Windows 11 o con una sessione live di Ubuntu, clonare dischi e rimuovere il software del produttore, con controlli in PowerShell prima e dopo.",
+        "es": "Escribí y apliqué procedimientos para reinstalar portátiles con Windows 11 o con una sesión live de Ubuntu, clonar discos y quitar el software del fabricante, con comprobaciones en PowerShell antes y después."
+      }
+    },
+    {
+      "competenza": "ops-sys",
+      "periodo": "2024-2026",
+      "testo": {
+        "en": "I handled first-line support for the team: corrupted taskbar icons, missing file previews, remote desktop access, locked mailboxes, with a short written procedure for each case solved.",
+        "it": "Ho gestito l'assistenza di primo livello al team: icone corrotte nella barra, anteprime dei file scomparse, accesso desktop remoto, caselle bloccate, con una breve procedura scritta per ogni caso risolto.",
+        "es": "Atendí el soporte de primer nivel al equipo: iconos dañados en la barra, vistas previas de archivos perdidas, acceso a escritorio remoto, buzones bloqueados, con un breve procedimiento escrito por cada caso resuelto."
+      }
+    },
+    {
+      "competenza": "ops-sys",
+      "periodo": "2024-2026",
+      "testo": {
+        "en": "I administered the shared translation-memory server used by the linguists: user permissions on memories and terminology, export procedures, project set-up, and the integration with the cloud file storage.",
+        "it": "Ho amministrato il server condiviso delle memorie di traduzione usato dai linguisti: permessi su memorie e terminologia, procedure di esportazione, creazione dei progetti, integrazione con l'archiviazione cloud dei file.",
+        "es": "Administré el servidor compartido de memorias de traducción que usan los lingüistas: permisos sobre memorias y terminología, procedimientos de exportación, creación de proyectos e integración con el almacenamiento de archivos en la nube."
+      }
+    },
+    {
+      "competenza": "infra-net",
+      "periodo": "2026",
+      "testo": {
+        "en": "I reviewed the office network and firewall configuration and designed the segmentation for the virtualization server, keeping the firewall at layer 3 and moving VLAN tagging to the switch and the hypervisor.",
+        "it": "Ho rivisto la configurazione della rete d'ufficio e del firewall e progettato la segmentazione per il server di virtualizzazione, lasciando il firewall al livello 3 e spostando il tagging delle VLAN su switch e hypervisor.",
+        "es": "Revisé la configuración de la red de la oficina y del firewall y diseñé la segmentación para el servidor de virtualización, dejando el firewall en la capa 3 y llevando el etiquetado de VLAN al switch y al hipervisor."
+      }
+    },
+    {
+      "competenza": "infra-net",
+      "periodo": "2025-2026",
+      "testo": {
+        "en": "I maintained the remote-access setup for staff (VPN client guide, remote desktop on workstations) and the procedures for the office telephone system, including group call forwarding and outbound traffic checks.",
+        "it": "Ho mantenuto l'accesso remoto per il personale (guida al client VPN, desktop remoto sulle postazioni) e le procedure del centralino telefonico, tra cui la deviazione di gruppo e le verifiche sul traffico in uscita.",
+        "es": "Mantuve el acceso remoto del personal (guía del cliente VPN, escritorio remoto en los puestos) y los procedimientos de la centralita telefónica, incluidos el desvío de grupo y las comprobaciones del tráfico saliente."
+      }
+    },
+    {
+      "competenza": "plan",
+      "periodo": "2026",
+      "testo": {
+        "en": "I wrote the operating plan for the network migration: sequence of changes ordered by risk, rollback points, backups and a maintenance window, starting with the changes that have no impact on production traffic.",
+        "it": "Ho scritto il piano operativo della migrazione di rete: sequenza degli interventi ordinata per rischio, punti di ritorno, backup e finestra di manutenzione, partendo dalle modifiche senza impatto sul traffico di produzione.",
+        "es": "Redacté el plan operativo de la migración de red: secuencia de cambios ordenada por riesgo, puntos de retorno, copias de seguridad y ventana de mantenimiento, empezando por los cambios sin impacto en el tráfico de producción."
+      }
+    },
+    {
+      "competenza": "infra-virt",
+      "periodo": "2025-2026",
+      "testo": {
+        "en": "I worked on a Proxmox VE server: connecting to virtual machines, reusing a disk image as a VM, and reorganizing the virtual network into separate segments.",
+        "it": "Ho lavorato su un server Proxmox VE: connessione alle macchine virtuali, riuso di un'immagine disco come VM e riorganizzazione della rete virtuale in segmenti separati.",
+        "es": "Trabajé con un servidor Proxmox VE: conexión a las máquinas virtuales, reutilización de una imagen de disco como VM y reorganización de la red virtual en segmentos separados."
+      }
+    },
+    {
+      "competenza": "infra-backup",
+      "periodo": "2025",
+      "testo": {
+        "en": "I documented and tested the restore of a workstation from an encrypted backup taken with the endpoint management platform, and the creation of Exchange Online mailbox archives with a quota check.",
+        "it": "Ho documentato e provato il ripristino di una postazione da un backup cifrato della piattaforma di gestione degli endpoint e la creazione di archivi delle caselle Exchange Online con verifica della quota.",
+        "es": "Documenté y probé la restauración de un puesto desde una copia cifrada de la plataforma de gestión de endpoints y la creación de archivos de buzones de Exchange Online con comprobación de cuota."
+      }
+    },
+    {
+      "competenza": "infra-backup",
+      "periodo": "2025-2026",
+      "testo": {
+        "en": "I studied business continuity and disaster recovery: the role of the security officer, continuity management standards and the related certification paths.",
+        "it": "Ho studiato continuità operativa e disaster recovery: il ruolo del responsabile della sicurezza, gli standard di gestione della continuità e i percorsi di certificazione.",
+        "es": "Estudié continuidad de negocio y recuperación ante desastres: el papel del responsable de seguridad, los estándares de gestión de la continuidad y las certificaciones relacionadas."
+      }
+    },
+    {
+      "competenza": "sec-gov",
+      "periodo": "2025",
+      "testo": {
+        "en": "I worked on the company's information security documents: the information security policy under ISO/IEC 27001:2022 and the rules for staff use of workstations, email, internet and passwords.",
+        "it": "Ho lavorato sui documenti di sicurezza delle informazioni dell'azienda: la politica di sicurezza secondo ISO/IEC 27001:2022 e il regolamento sull'uso di postazioni, posta, internet e password.",
+        "es": "Trabajé en los documentos de seguridad de la información de la empresa: la política de seguridad según ISO/IEC 27001:2022 y el reglamento de uso de puestos, correo, internet y contraseñas."
+      }
+    },
+    {
+      "competenza": "sec-gov",
+      "periodo": "2025-2026",
+      "testo": {
+        "en": "I studied for security certifications (CISSP, CompTIA Security+, ISO/IEC 27001 Foundation, and security nanodegrees for analyst, engineer and architect roles). These are study programmes, not work experience.",
+        "it": "Ho studiato per certificazioni di sicurezza (CISSP, CompTIA Security+, ISO/IEC 27001 Foundation e nanodegree di sicurezza per i ruoli di analyst, engineer e architect). Sono percorsi di studio, non esperienza di lavoro.",
+        "es": "Estudié para certificaciones de seguridad (CISSP, CompTIA Security+, ISO/IEC 27001 Foundation y nanodegrees de seguridad para los perfiles de analyst, engineer y architect). Son itinerarios de estudio, no experiencia laboral."
+      }
+    },
+    {
+      "competenza": "ops-m365",
+      "periodo": "2024-2026",
+      "testo": {
+        "en": "I administered the Microsoft 365 tenant: creating accounts for new staff and their cloud folders, mailbox archives, and an action plan for multi-factor authentication.",
+        "it": "Ho amministrato il tenant Microsoft 365: creazione degli account per i nuovi membri del team e delle loro cartelle cloud, archivi delle caselle e un piano d'azione per l'autenticazione a più fattori.",
+        "es": "Administré el tenant de Microsoft 365: creación de cuentas para los nuevos miembros del equipo y de sus carpetas en la nube, archivos de los buzones y un plan de acción para la autenticación multifactor."
+      }
+    },
+    {
+      "competenza": "sec-data",
+      "periodo": "2025-2026",
+      "testo": {
+        "en": "I worked on the procedure for personal data breaches (register, notification to the authority within 72 hours) and on a data protection impact assessment built on the EDPB template for an AI platform.",
+        "it": "Ho lavorato sulla procedura per le violazioni di dati personali (registro, notifica all'autorità entro 72 ore) e su una valutazione d'impatto sulla protezione dei dati costruita sul template EDPB per una piattaforma di IA.",
+        "es": "Trabajé en el procedimiento para las violaciones de datos personales (registro, notificación a la autoridad en 72 horas) y en una evaluación de impacto sobre la protección de datos basada en la plantilla del EDPB para una plataforma de IA."
+      }
+    },
+    {
+      "competenza": "sec-data",
+      "periodo": "2026",
+      "testo": {
+        "en": "I studied the NIS2 directive and mapped its domains onto the ISO/IEC 27001 controls, covering governance, asset management, technical controls and supplier security. This is a reading exercise, not an audit.",
+        "it": "Ho studiato la direttiva NIS2 e ne ho mappato i domini sui controlli ISO/IEC 27001: governance, gestione degli asset, controlli tecnici e sicurezza dei fornitori. È un lavoro di lettura, non un audit.",
+        "es": "Estudié la directiva NIS2 y asigné sus dominios a los controles de ISO/IEC 27001: gobierno, gestión de activos, controles técnicos y seguridad de proveedores. Es un trabajo de lectura, no una auditoría."
+      }
+    },
+    {
+      "competenza": "sw-erp",
+      "periodo": "2024-2026",
+      "testo": {
+        "en": "I administered the company ERP used for orders, purchases and invoicing: year-end sequence changes, mail server set-up, and diagnosis of session errors reported by users, documented as written tickets.",
+        "it": "Ho amministrato il gestionale aziendale usato per ordini, acquisti e fatturazione: cambio anno delle sequenze, configurazione del server di posta e diagnosi degli errori di sessione segnalati dagli utenti, documentati in ticket scritti.",
+        "es": "Administré el ERP de la empresa que se usa para pedidos, compras y facturación: cambio de año de las secuencias, configuración del servidor de correo y diagnóstico de errores de sesión comunicados por los usuarios, documentados en tickets escritos."
+      }
+    },
+    {
+      "competenza": "sw-erp",
+      "periodo": "2025-2026",
+      "testo": {
+        "en": "I developed on the ERP following a controlled flow with the external development partner: local branch, push to the test instance, review, then release to production.",
+        "it": "Ho sviluppato sul gestionale con un flusso controllato con il partner esterno di sviluppo: branch locale, push sull'istanza di test, revisione e poi rilascio in produzione.",
+        "es": "Desarrollé sobre el ERP con un flujo controlado con el socio externo de desarrollo: rama local, push a la instancia de pruebas, revisión y luego despliegue a producción."
+      }
+    },
+    {
+      "competenza": "sw-auto",
+      "periodo": "2024-2026",
+      "testo": {
+        "en": "I automated the entry of service orders from a customer's portal into the ERP: a request wizard that loads the customer's work lists, a wrapper that creates sales orders, and service reports.",
+        "it": "Ho automatizzato l'inserimento degli ordini di servizio da un portale cliente nel gestionale: un wizard di richiesta che carica gli elenchi di lavoro del cliente, un wrapper che crea gli ordini di vendita e report sui servizi.",
+        "es": "Automaticé la entrada de pedidos de servicio desde el portal de un cliente en el ERP: un asistente que carga sus listas de trabajo, un wrapper que crea pedidos de venta e informes de servicios."
+      }
+    },
+    {
+      "competenza": "sw-llm",
+      "periodo": "2025-2026",
+      "testo": {
+        "en": "I designed a reproducible benchmark for a conversational RAG assistant, with quantitative and qualitative metrics, three model and hardware set-ups, and local inference with Ollama so that data stays on our own servers.",
+        "it": "Ho progettato un benchmark riproducibile per un assistente conversazionale RAG, con metriche quantitative e qualitative, tre configurazioni di modello e hardware e inferenza locale con Ollama, così che i dati restino sui nostri server.",
+        "es": "Diseñé un benchmark reproducible para un asistente conversacional RAG, con métricas cuantitativas y cualitativas, tres configuraciones de modelo y hardware e inferencia local con Ollama para que los datos se queden en nuestros servidores."
+      }
+    },
+    {
+      "competenza": "sw-llm",
+      "periodo": "2025",
+      "testo": {
+        "en": "I wrote a procedure to self-host open-source language models on our own hardware, covering installation, quantized models, GPU support, and the privacy and cost reasons against pay-per-use cloud services.",
+        "it": "Ho scritto una procedura per ospitare in proprio modelli linguistici open source su hardware nostro: installazione, modelli quantizzati, supporto GPU e motivi di privacy e di costo rispetto ai servizi cloud a consumo.",
+        "es": "Escribí un procedimiento para alojar por cuenta propia modelos de lenguaje de código abierto en hardware nuestro: instalación, modelos cuantizados, soporte de GPU y motivos de privacidad y coste frente a los servicios en la nube de pago por uso."
+      }
+    },
+    {
+      "competenza": "sw-agent",
+      "periodo": "2026",
+      "testo": {
+        "en": "I studied how to turn the company RAG assistant into a Model Context Protocol client, comparing local models on the reliability of tool calling. This was a study document, with no change applied to the system.",
+        "it": "Ho studiato come trasformare l'assistente RAG aziendale in client del Model Context Protocol, confrontando modelli locali sull'affidabilità del tool calling. È un documento di studio, nessuna modifica applicata al sistema.",
+        "es": "Estudié cómo convertir el asistente RAG de la empresa en cliente del Model Context Protocol, comparando modelos locales por la fiabilidad del tool calling. Es un documento de estudio, sin cambios aplicados al sistema."
+      }
+    },
+    {
+      "competenza": "sw-full",
+      "periodo": "2025-2026",
+      "testo": {
+        "en": "I analysed and documented the architecture of a web platform: why to adopt Next.js with server-side rendering over a separate backend, entity modelling with Prisma, a repository pattern, and server-side authentication.",
+        "it": "Ho analizzato e documentato l'architettura di una piattaforma web: perché adottare Next.js con rendering lato server invece di un backend separato, modellazione delle entità con Prisma, repository pattern e autenticazione lato server.",
+        "es": "Analicé y documenté la arquitectura de una plataforma web: por qué adoptar Next.js con renderizado en servidor frente a un backend separado, modelado de entidades con Prisma, patrón repositorio y autenticación en el servidor."
+      }
+    },
+    {
+      "competenza": "docs",
+      "periodo": "2024-2026",
+      "testo": {
+        "en": "I kept a library of written operating procedures for the IT service: reimaging, backup restore, translation-memory export, year-end ERP changes and recurring user problems, each in a step-by-step format.",
+        "it": "Ho tenuto una raccolta di procedure operative scritte per il servizio IT: reinstallazione dei PC, ripristino dei backup, esportazione delle memorie di traduzione, cambio anno del gestionale e problemi ricorrenti degli utenti, ciascuna passo per passo.",
+        "es": "Mantuve una colección de procedimientos operativos escritos para el servicio de TI: reinstalación de equipos, restauración de copias, exportación de memorias de traducción, cambio de año del ERP y problemas recurrentes de los usuarios, cada uno paso a paso."
+      }
+    },
+    {
+      "competenza": "lead",
+      "periodo": "2025-2026",
+      "testo": {
+        "en": "I coordinated work with the external ERP development partner through its ticketing portal, with separate test and production instances and a review step before each change reaches users.",
+        "it": "Ho coordinato il lavoro con il partner esterno di sviluppo del gestionale attraverso il suo portale di ticket, con istanze separate di test e produzione e un passaggio di revisione prima che ogni modifica arrivi agli utenti.",
+        "es": "Coordiné el trabajo con el socio externo de desarrollo del ERP mediante su portal de tickets, con instancias separadas de pruebas y producción y un paso de revisión antes de que cada cambio llegue a los usuarios."
+      }
+    }
+  ]
+}

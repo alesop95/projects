@@ -1,12 +1,12 @@
 # Benchmark di modelli linguistici locali su GPU, con whitepaper
 
-**Settore**: azienda di servizi linguistici e traduzione professionale
+**Settore**: PMI di servizi alle imprese
 
-**Periodo**: 10/2026 - 11/2026
+**Periodo**: 10/2026 - in pausa dall'inizio di novembre 2026
 
-**Ruolo**: IT Manager, R&D
+**Ruolo**: IT Manager, R&D, responsabile e autore principale della fase corrente
 
-**Tecnologie**: Python, LaTeX, NVIDIA CUDA, Linux, Windows
+**Tecnologie**: Python, LaTeX, Node.js, Ollama, NVIDIA CUDA, Linux, Windows, TLS con autorità di certificazione interna, pytest
 
 ## Contesto
 
@@ -14,8 +14,10 @@ Per decidere se e come servire modelli linguistici in locale invece che via API 
 
 ## Cosa è stato fatto
 
-Un banco di prova per modelli linguistici open source su una GPU NVIDIA da 16 GB, con un disegno sperimentale scritto prima delle misure, prove di carico e prove termiche sorvegliate, e un whitepaper in LaTeX con supplemento e catalogo dei risultati. Ogni prova conserva configurazione, fonti e impronte dei file, così che una misura si possa rifare e verificare; il passaggio della postazione da Windows a una macchina virtuale Linux è avvenuto preservando l'intera storia delle prove.
+Un banco di prova per modelli linguistici open source su una GPU di fascia consumer da 16 GB, con un disegno sperimentale scritto prima delle misure e un whitepaper in LaTeX, con supplemento e catalogo dei risultati. Il benchmark storico precedente l'ho svolto con un collaboratore; gli sviluppi di questa fase sono miei. Ogni prova conserva configurazione, fonti e impronte dei file, così che una misura si possa rifare e verificare.
+
+In questa fase ho costruito la catena documentale locale, il tracciamento dei record con assenze e abbandoni, un pianificatore degli esperimenti, un backend di accesso ai documenti con identità firmata e permessi applicati lato server, il collegamento via TLS con un'autorità di certificazione interna verso un ambiente di prova separato, e un panel di valutatori interni ed esterni con raccolta pseudonima. La policy di test è approvata e collegata al runtime. Il whitepaper è alla versione 4.8, con 61 citazioni e un catalogo di 414 voci. La postazione scientifica è passata da Windows a una macchina virtuale Linux conservando la storia e i materiali, con 3.594 impronte di file verificate.
 
 ## Risultato
 
-Una prova termica di inferenza sequenziale ha completato 22 richieste con picchi di 76 °C sulla GPU e 83 °C sulla CPU, senza rallentamenti termici campionati; la migrazione a Linux ha preservato 3.594 impronte di file, con i 17 controlli del pannello verdi e i tre documenti, di 18, 43 e 47 pagine, ricompilati senza riferimenti irrisolti. Il progetto è fermo dopo questa fase.
+Le misure di carico sono poche e vanno lette per quello che sono. C'è una prova termica di inferenza sequenziale, che ha completato 22 richieste senza rallentamenti termici campionati, e ci sono 90 sonde di stress eseguite a metà ottobre. Una campagna di misure con carico concorrente non è stata avviata e quel carico non è qualificato. Sono verdi i 17 test del panel su Linux, e i tre documenti, di 18, 43 e 47 pagine, si ricompilano senza riferimenti irrisolti. Il progetto è in pausa, non concluso: l'ultimo commit è del 2 novembre e il passo successivo documentato è un backend di prova riproducibile.

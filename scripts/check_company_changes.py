@@ -29,6 +29,17 @@ EXCLUDE_NAMES = {
 SCRIPT_DIR = Path(__file__).resolve().parent
 REPO_ROOT = SCRIPT_DIR.parent
 MANIFEST_PATH = REPO_ROOT / "data" / "company_manifest.json"
+# Cartelle escluse per decisione del proprietario (progetti che non vanno nel portfolio):
+# l'elenco sta nel livello privato, un nome per riga, perché i nomi delle cartelle aziendali
+# non entrano nel codice pubblico.
+PRIVATE_EXCLUDE_PATH = REPO_ROOT / "_notes" / "cartelle-escluse.txt"
+
+
+def private_excluded():
+    if not PRIVATE_EXCLUDE_PATH.exists():
+        return set()
+    lines = PRIVATE_EXCLUDE_PATH.read_text(encoding="utf-8").splitlines()
+    return {l.split("#", 1)[0].strip() for l in lines if l.split("#", 1)[0].strip()}
 
 
 def git_head_hash(folder):
@@ -100,9 +111,10 @@ def main():
 
     previous = load_manifest()
     current = {}
+    excluded = private_excluded()
 
     for entry in sorted(source_dir.iterdir()):
-        if not entry.is_dir() or entry.name in EXCLUDE_NAMES or entry.name.startswith("[TBC]"):
+        if not entry.is_dir() or entry.name in EXCLUDE_NAMES or entry.name in excluded or entry.name.startswith("[TBC]"):
             continue
         fingerprint = fingerprint_folder(entry)
         if fingerprint is None:

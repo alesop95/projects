@@ -1,6 +1,6 @@
 # Despliegue en contenedores de una plataforma de gestión de proyectos de código abierto
 
-**Sector**: empresa de servicios lingüísticos y traducción profesional
+**Sector**: pyme de servicios a empresas
 
 **Periodo**: 10/2025, instalada y sin uso
 
@@ -14,7 +14,7 @@ Para planificar actividades con dependencias y plazos había que evaluar una her
 
 ## Qué se hizo
 
-Despliegue en contenedores de OpenProject con el Docker Compose oficial en una máquina virtual interna, con la configuración de red necesaria para acceder desde los puestos de trabajo y el correo saliente para las notificaciones. Tras agotarse el espacio en disco, la máquina se redimensionó.
+Despliegue en contenedores de OpenProject con el Docker Compose oficial en una máquina virtual interna, con la configuración de red necesaria para acceder desde los puestos de trabajo y el correo saliente para las notificaciones. El disco se redimensionó.
 
 ## Resultado
 

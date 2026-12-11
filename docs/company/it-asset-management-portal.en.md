@@ -1,6 +1,6 @@
 # IT asset management portal and ISO/IEC 27001 compliance
 
-**Sector**: language services and professional translation company
+**Sector**: SME providing business services
 
 **Period**: 06/2026 - ongoing
 

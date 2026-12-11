@@ -1,6 +1,6 @@
 # Time and attendance software migration
 
-**Sector**: language services and professional translation company
+**Sector**: SME providing business services
 
 **Period**: 02/2025, completed
 

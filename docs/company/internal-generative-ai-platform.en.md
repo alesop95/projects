@@ -1,6 +1,6 @@
 # Internal generative artificial intelligence platform
 
-**Sector**: language services and professional translation company
+**Sector**: SME providing business services
 
 **Period**: 03/2025 - ongoing
 

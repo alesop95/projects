@@ -1,21 +1,23 @@
 # Collettore centrale degli accessi degli amministratori di sistema
 
-**Settore**: azienda di servizi linguistici e traduzione professionale
+**Settore**: PMI di servizi alle imprese
 
 **Periodo**: 09/2026 - in corso
 
 **Ruolo**: IT Manager, progettista e sviluppatore
 
-**Tecnologie**: Debian 13, Proxmox VE, Python, pytest, systemd, RFC 3161 timestamps, SHA-256
+**Tecnologie**: Debian 13, Proxmox VE, Python, Bash, PowerShell, pytest, systemd, rsyslog, SQLite, nginx, Microsoft Graph, OpenSSL, RFC 3161 timestamps, SHA-256
 
 ## Contesto
 
-La normativa italiana sugli amministratori di sistema chiede di registrarne gli accessi e di conservarli integri e inalterabili, e un requisito di sicurezza di un cliente chiedeva di dimostrarlo. I log erano sparsi sugli apparati e nessuno li custodiva separatamente da chi amministra.
+Serviva un punto di raccolta centrale, separato dagli amministratori, per i log di accesso, con prova di integrità.
 
 ## Cosa è stato fatto
 
-Un collettore open source su una macchina virtuale Debian 13 in Proxmox, progettato a partire da un modello di custodia: chi è amministratore di sistema non custodisce la prova dei propri accessi, e il sistema è diviso in tre livelli, raccolta, prova e analisi. Le sorgenti, cioè hypervisor, firewall, NAS, console di gestione dei server e rete, hanno ciascuna un runbook con collaudi reali distinti dalle prove locali, e una matrice verificabile da uno strumento confronta la copertura con l'intero inventario di rete. La catena di integrità collega i lotti di log a una marca temporale RFC 3161, li verifica crittograficamente, li sigilla e li copia su un deposito separato rileggendoli, con lotti riprendibili fino a sette giorni e controlli per un watchdog. La scelta di non adottare un SIEM generalista è documentata con un confronto scritto.
+Ho progettato e sviluppato un collettore open source su una macchina virtuale Debian 13 in Proxmox, a partire da un modello di custodia che ho deciso io: chi è amministratore di sistema non custodisce la prova dei propri accessi, e il sistema è diviso in tre livelli, raccolta, prova e analisi. Ho scritto i moduli di raccolta, prova, catena di integrità e consultazione, i runbook per ogni sorgente e la matrice che confronta la copertura con l'intero inventario di rete, in cui ogni nodo ha un esito motivato. Le sorgenti sono hypervisor, firewall, NAS, console di gestione dei server, rete e, più di recente, le postazioni Windows, con profili per ruolo e un pilota. Per gli switch gestiti dal cloud un poller con diario durevole interroga l'API del fornitore. Gli esiti si consultano in locale attraverso una pagina servita da nginx, e un osservatore invia gli avvisi tramite Microsoft Graph.
+
+La catena di integrità è riprendibile: un audit giornaliero produce un pacchetto verificabile senza gli originali, lo lega a una marca temporale RFC 3161, lo sigilla e lo copia su un deposito separato rileggendolo. La posa dei servizi sulla macchina è vincolata a un piano con impronta, a un backup e a un ritorno manuale che conserva le modifiche estranee. Un pilota di osservabilità Linux con Grafana Loki mi ha portato a subordinare il trasporto dei log alla prova di una coda durevole con limite di spazio. Ho valutato e scartato un SIEM generalista con un confronto scritto. Il progetto ha un secondo co-autore; le configurazioni delle sorgenti appartengono al progetto di documentazione di rete e gli interventi sugli apparati reali li esegue l'operatore.
 
 ## Risultato
 
-La suite conta 810 funzioni di test; nell'ultimo verbale di collaudo 189 prove su Linux sono riuscite senza errori né salti, e quattro mutazioni introdotte apposta sono state rilevate. Il progetto dichiara da sé ciò che non dimostra ancora, come la conservazione non modificabile e la custodia indipendente, finché un collaudo non lo prova.
+Il progetto è in corso; le garanzie che offrirà sono dichiarate una per una e verificate per collaudo. La suite di prove comprende mutazioni introdotte apposta per verificare che le prove le rilevino, e i profili Windows sono stati collaudati in dicembre.

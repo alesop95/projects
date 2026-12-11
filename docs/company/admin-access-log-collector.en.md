@@ -1,21 +1,23 @@
 # Central collector for system administrator access logs
 
-**Sector**: language services and professional translation company
+**Sector**: SME providing business services
 
 **Period**: 09/2026 - ongoing
 
 **Role**: IT Manager, designer and developer
 
-**Technologies**: Debian 13, Proxmox VE, Python, pytest, systemd, RFC 3161 timestamps, SHA-256
+**Technologies**: Debian 13, Proxmox VE, Python, Bash, PowerShell, pytest, systemd, rsyslog, SQLite, nginx, Microsoft Graph, OpenSSL, RFC 3161 timestamps, SHA-256
 
 ## Context
 
-Italian regulation on system administrators requires their access to be logged and kept intact and unalterable, and a client's security requirement asked for proof of it. Logs were scattered across devices and nobody kept them separately from the people who administer.
+A central collection point was needed, separate from the administrators, for access logs, with proof of integrity.
 
 ## What was done
 
-An open-source collector on a Debian 13 virtual machine in Proxmox, designed from a custody model: whoever is a system administrator does not hold the evidence of their own access, and the system is split into three tiers, collection, evidence and analysis. Each source, namely hypervisor, firewall, NAS, server management console and network, has a runbook with real acceptance tests kept apart from local tests, and a matrix checked by a tool compares coverage with the whole network inventory. The integrity chain links log batches to an RFC 3161 timestamp, verifies them cryptographically, seals them and copies them to a separate store, reading them back, with batches resumable for up to seven days and checks for a watchdog. The choice not to adopt a general-purpose SIEM is documented with a written comparison.
+I designed and developed an open-source collector on a Debian 13 virtual machine in Proxmox, starting from a custody model that I decided: whoever is a system administrator does not hold the evidence of their own access, and the system is split into three tiers, collection, evidence and analysis. I wrote the modules for collection, evidence, the integrity chain and consultation, the runbooks for each source, and the matrix that compares coverage with the whole network inventory, in which every node has a reasoned outcome. The sources are hypervisor, firewall, NAS, server management console, network and, more recently, Windows workstations, with role-based profiles and a pilot. For cloud-managed switches a poller with a durable journal queries the vendor's API. Results are consulted locally through a page served by nginx, and an observer sends alerts through Microsoft Graph.
+
+The integrity chain can be resumed: a daily audit produces a package that can be verified without the originals, binds it to an RFC 3161 timestamp, seals it and copies it to a separate store, reading it back. Deploying the services onto the machine is bound to a plan with a fingerprint, a backup and a manual rollback that preserves unrelated changes. A Linux observability pilot with Grafana Loki led me to make log transport conditional on proving a durable queue with a space limit. I evaluated and rejected a general-purpose SIEM with a written comparison. The project has a second co-author; the source configurations belong to the network documentation project and interventions on real devices are carried out by the operator.
 
 ## Result
 
-The suite has 810 test functions; in the latest acceptance report 189 Linux tests passed with no errors or skips, and four deliberately introduced mutations were detected. The project itself states what it does not prove yet, such as immutable storage and independent custody, until an acceptance test proves it.
+The project is ongoing; the guarantees it will offer are declared one by one and verified by acceptance test. The test suite includes mutations introduced on purpose to check that the tests detect them, and the Windows profiles were acceptance-tested in December.

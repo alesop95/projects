@@ -1,6 +1,6 @@
 # Deploy containerizzato di una piattaforma open source di project management
 
-**Settore**: azienda di servizi linguistici e traduzione professionale
+**Settore**: PMI di servizi alle imprese
 
 **Periodo**: 10/2025, installata e non in uso
 
@@ -14,7 +14,7 @@ Per pianificare attività con dipendenze e scadenze serviva valutare uno strumen
 
 ## Cosa è stato fatto
 
-Deploy containerizzato di OpenProject con il Docker Compose ufficiale su una macchina virtuale interna, con la configurazione di rete per raggiungerlo dalle postazioni e la posta in uscita per le notifiche. Dopo un esaurimento dello spazio disco la macchina è stata ridimensionata.
+Deploy containerizzato di OpenProject con il Docker Compose ufficiale su una macchina virtuale interna, con la configurazione di rete per raggiungerlo dalle postazioni e la posta in uscita per le notifiche. Il disco è stato ridimensionato.
 
 ## Risultato
 

@@ -1,27 +1,27 @@
 # Corporate network design and documentation
 
-**Sector**: language services and professional translation company
+**Sector**: SME providing business services
 
-**Period**: 10/2024 - ongoing
+**Period**: 10/2024 - ongoing; documentation repository since 06/2026
 
-**Role**: IT Manager, network administrator
+**Role**: IT Manager, technical owner of the network and of IT suppliers
 
-**Technologies**: Proxmox VE, PowerShell, Python, Proxmox REST API for infrastructure snapshots, JSON topology as the source of truth with a generated HTML map, technical documentation aligned with ISO/IEC 27001
+**Technologies**: 802.1Q VLANs, site firewall, site-to-site IPsec VPN, cloud-managed Wi-Fi 7, Proxmox VE and its REST API, RMM and EDR platforms, Microsoft 365 with SPF, DKIM and DMARC, internal certificate authority, central log collection, Netdata, PowerShell, Python, JSON topology as the source of truth with a generated map, ISO/IEC 27001:2022
 
 ## Context
 
-The history of interventions on the corporate network (topology, firewall, virtualization) had no centralized, reconstructible documentation: every intervention risked depending on the memory of whoever carried it out, with no reliable current snapshot of the infrastructure state to build on.
+When I took over IT, the history of the network (topology, firewall, virtualization, links) had no central documentation: every change depended on the memory of whoever had made it, and there was no reliable picture of the current state to start from. Since 2024 I have handled the structural changes, from the new fibre line to the virtualization server, and since June 2026 I have kept them in a repository that reconstructs the network from 2023 and describes it as it is now.
 
-## What was built
+## What was done
 
-A network documentation and design repository with a two-layer structure: a narrative layer for the operational log and extended context, and a versioned technical layer with structured records, a chronological timeline of interventions, and documentation of the firewall and other components, with an approach oriented toward ISO/IEC 27001 compliance for the network security part. A PowerShell script queries the REST API of the Proxmox VE hypervisor and produces a snapshot of the state of the virtualized infrastructure; a second script compares the documented topology with the snapshots and reports the differences. The infrastructure's real IP addresses are kept out of the versioned repository.
+I am the technical owner of the network: I decide the changes, apply them myself on the devices or approve them, deal with the support provider and the other suppliers, and report to management. In the repository I work with AI agents that draft documents, scripts and checks under written rules; every change and every commit goes through me.
 
-The project grew from documentation alone into a structural network intervention: segmentation into VLANs dedicated by device class, an audit of the physical and electrical layer (power, continuity, cabling), a security perimeter hardening campaign, migration of corporate telephony to a cloud system, and an interactive network map generated from the structured source of truth instead of maintained by hand. In 2026 the work also included an investigation into virtual machine backups, carried out through successive measurements, which ruled out the server and located the bottleneck in the network storage.
+The network is segmented into VLANs by device class. Wi-Fi is cloud-managed, email uses SPF, DKIM and DMARC, an IPsec tunnel links the site to the external datacenter and an internal certificate authority signs the certificates of internal services. Telephony moved to a cloud PBX with softphones, and the physical PBX was retired in July 2026.
 
-![Network interventions by area of competence](../assets/network-interventions-overview.en.svg)
+The topology lives in a versioned JSON file that generates the interactive network map and the drift checks: a PowerShell script queries the Proxmox VE REST API, others read the RMM and EDR consoles, and a comparison flags where documentation and real infrastructure diverge. Operational secrets stay out of the repository, with separate least-privilege API tokens for each tool. Around the network there is machine monitoring, central collection of administrators' access logs, which has its own page, supplier qualification including GDPR, and an audit of the physical and electrical layer, from cabling to power continuity.
 
-*Aggregate count by area of competence, with no detail on client, IP address, or the specific date of individual interventions.*
+The path towards ISO/IEC 27001 certification is an operational register: interventions split into phases, each with the clauses and Annex A controls it addresses, an analysis of the Annex A controls, and the scope of the management system agreed with management.
 
 ## Result
 
-A single source of truth for the state of the network, verifiable against the real infrastructure, which reduces dependence on the memory of whoever carried out individual interventions.
+A single source of truth for the state of the network, checked against the real infrastructure by automatic drift checks, and a history of interventions that no longer depends on the memory of whoever made them. The repository holds over a hundred recorded decisions and around sixty scripts, and it is now also the documentary base of the ISO/IEC 27001 path.

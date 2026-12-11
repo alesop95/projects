@@ -1,6 +1,6 @@
 # Migrazione del software di rilevazione presenze
 
-**Settore**: azienda di servizi linguistici e traduzione professionale
+**Settore**: PMI di servizi alle imprese
 
 **Periodo**: 02/2025, concluso
 

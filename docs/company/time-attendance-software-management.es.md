@@ -1,6 +1,6 @@
 # Migración del software de control de presencia
 
-**Sector**: empresa de servicios lingüísticos y traducción profesional
+**Sector**: pyme de servicios a empresas
 
 **Periodo**: 02/2025, concluido
 

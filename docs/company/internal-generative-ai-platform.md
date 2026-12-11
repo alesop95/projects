@@ -1,6 +1,6 @@
 # Piattaforma interna di intelligenza artificiale generativa
 
-**Settore**: azienda di servizi linguistici e traduzione professionale
+**Settore**: PMI di servizi alle imprese
 
 **Periodo**: 03/2025 - in corso
 

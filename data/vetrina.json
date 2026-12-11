@@ -1,0 +1,5 @@
+{
+  "_nota": "Selezione pubblica della vetrina, scritta dalla modalità di modifica del sito (VETRINA_MODIFICA=1 con mkdocs serve) e committata a mano. Identificativi nella forma <sezione>/<slug>, per esempio personal/my-wedding-day o company/translation-service-portal. Un progetto oscurato non viene generato in nessuna lingua e sparisce da indici, menu, ricerca e collegamenti; un preferito porta la stella e compare in testa alla pagina d'ingresso.",
+  "preferiti": [],
+  "oscurati": []
+}

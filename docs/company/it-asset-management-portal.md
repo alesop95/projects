@@ -1,6 +1,6 @@
 # Portale di gestione asset IT e conformità ISO/IEC 27001
 
-**Settore**: azienda di servizi linguistici e traduzione professionale
+**Settore**: PMI di servizi alle imprese
 
 **Periodo**: 06/2026 - in corso
 

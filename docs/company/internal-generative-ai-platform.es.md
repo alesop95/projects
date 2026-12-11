@@ -1,6 +1,6 @@
 # Plataforma interna de inteligencia artificial generativa
 
-**Sector**: empresa de servicios lingüísticos y traducción profesional
+**Sector**: pyme de servicios a empresas
 
 **Periodo**: 03/2025 - en curso
 
