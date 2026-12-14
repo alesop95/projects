@@ -20,4 +20,4 @@ Dopo giugno ho aggiunto strumenti in sola lettura: l'esportazione degli utenti c
 
 ## Risultato
 
-Il toolkit è in esercizio da maggio 2026 e ha accumulato uno storico giornaliero dell'occupazione di tutte le caselle, con i report di trend settimanali. Ho aggiunto un controllo di vivacità esterno al servizio.
+Il toolkit è in esercizio da maggio 2026, con un fermo di 23 giorni in ottobre per una credenziale invalidata da un riavvio della postazione, e ha accumulato uno storico giornaliero, con due interruzioni, dell'occupazione di tutte le caselle, con i report di trend settimanali. Ho aggiunto un controllo di vivacità esterno al servizio.

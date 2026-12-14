@@ -6,7 +6,7 @@
 
 **Ruolo**: IT Manager, sviluppatore full-stack, R&D
 
-**Tecnologie**: Ollama con modelli open source su GPU dedicata, RAG con Qdrant ed embedding bge-m3, n8n per l'orchestrazione dei workflow, backend Node.js, frontend React, Nginx come reverse proxy, Docker Compose, autenticazione con l'identità aziendale (SSO), Model Context Protocol (MCP) nell'ambiente di test
+**Tecnologie**: Ollama con modelli open source su GPU condivisa con altri servizi interni, RAG con Qdrant ed embedding bge-m3, n8n per l'orchestrazione dei workflow, backend Node.js, frontend React, Nginx come reverse proxy, Docker Compose, autenticazione con l'identità aziendale (SSO), Model Context Protocol (MCP) nell'ambiente di test
 
 ## Contesto
 
@@ -14,7 +14,7 @@ L'azienda voleva un assistente interno che rispondesse sulla documentazione azie
 
 ## Cosa è stato fatto
 
-La prima versione, avviata nel 2025, usava n8n, un database vettoriale locale e un modello eseguito su CPU, con latenze alte sui modelli più grandi. Nel 2026 l'applicazione è stata riscritta con un backend Node.js, un frontend React e Qdrant come database vettoriale, in container dietro un reverse proxy, con l'inferenza affidata a Ollama su un host della rete interna con GPU dedicata. Il flusso in produzione è una chat RAG: la domanda viene trasformata in embedding, Qdrant restituisce i passaggi pertinenti e un agente n8n genera la risposta con quel contesto; un secondo flusso indicizza i PDF caricati dagli amministratori. L'accesso passa per l'identità aziendale.
+La prima versione, avviata nel 2025, usava n8n, un database vettoriale locale e un modello eseguito su CPU, con latenze alte sui modelli più grandi. Nel 2026 l'applicazione è stata riscritta con un backend Node.js, un frontend React e Qdrant come database vettoriale, in container dietro un reverse proxy, con l'inferenza affidata a Ollama su un host della rete interna con GPU condivisa con altri servizi interni. Il flusso in produzione è una chat RAG: la domanda viene trasformata in embedding, Qdrant restituisce i passaggi pertinenti e un agente n8n genera la risposta con quel contesto; un secondo flusso indicizza i PDF caricati dagli amministratori. L'accesso passa per l'identità aziendale.
 
 In un ambiente di test separato, oggi non in esercizio, esiste un server MCP che espone strumenti filtrati per reparto, pensato per un primo caso d'uso nella preparazione di bozze di email commerciali; non fa parte dello stack di produzione. In parallelo è stato condotto un benchmark fra CPU e GPU e fra modelli di taglia diversa, su cui è in preparazione un whitepaper.
 

@@ -3,7 +3,7 @@
 Evaluación de la compra de un inmueble en Italia, con un libro Excel de fórmulas vivas.
 
 - **Repositorio**: [alesop95/real-estate](https://github.com/alesop95/real-estate)
-- **Tecnologías**: Python, TypeScript, React, Excel
+- **Tecnologías**: Python, TypeScript, React, Cloudflare Workers, Excel
 - **Periodo**: 08/2026 - en curso
 
 Herramienta local para evaluar la compra de una vivienda en Italia en sus tres destinos posibles: vivienda propia, alquiler e inversión. Produce un libro de Excel de veintiuna hojas con fórmulas vivas, un registro de los inmuebles en evaluación, una ficha de una página para la negociación y un tratado matemático en LaTeX de treinta y dos páginas que deriva cada fórmula del modelo. Cada parámetro fiscal lleva la fuente y la fecha de verificación, y los límites del modelo se declaran en la celda que los produce.

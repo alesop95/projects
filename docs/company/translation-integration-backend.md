@@ -19,4 +19,4 @@ Backend REST in Python/FastAPI che collega il portale clienti al sistema di gest
 Il backend è un lavoro di squadra. Il mio contributo: creazione del repository, revisione di sicurezza e pulizia, correzione del calcolo dei crediti, autenticazione degli endpoint e verifica dei webhook.
 ## Risultato
 
-Il passaggio fra portale, gestione progetti e motore di traduzione è automatico dal preventivo alla consegna della prima bozza, con intervento umano solo dove il servizio lo prevede, cioè la revisione dei progetti con servizi aggiuntivi. La suite di test del servizio contava 164 test verdi al 13 agosto 2026 (21 file di test, chiamate esterne simulate).
+Il passaggio fra portale, gestione progetti e motore di traduzione è automatico dal preventivo alla consegna della prima bozza, con intervento umano solo dove il servizio lo prevede, cioè la revisione dei progetti con servizi aggiuntivi. La suite di test del servizio contava 164 test verdi al 13 agosto 2026 (21 file di test, chiamate esterne simulate); al 2 dicembre 2026, su un ramo di sviluppo, ne contava 1570.

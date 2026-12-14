@@ -550,9 +550,9 @@
         "es": "Diseñé un colector basado en el principio de que quien administra los sistemas no custodia la prueba de sus propios accesos. El proyecto está en curso y cada garantía que ofrecerá se declara una por una y se verifica mediante pruebas de aceptación."
       },
       "sec-data": {
-        "en": "I designed the integrity chain: log batches linked to RFC 3161 timestamps, verified, sealed and copied to a separate store that is read back. Tests include mutations introduced on purpose to check that the controls catch them.",
-        "it": "Ho progettato la catena di integrità: lotti di log legati a marche temporali RFC 3161, verificati, sigillati e copiati su un deposito separato che viene riletto. Le prove includono mutazioni introdotte apposta per controllare che i controlli le rilevino.",
-        "es": "Diseñé la cadena de integridad: lotes de registros vinculados a sellos de tiempo RFC 3161, verificados, sellados y copiados a un depósito separado que se vuelve a leer. Las pruebas incluyen mutaciones introducidas a propósito para comprobar que los controles las detectan."
+        "en": "I designed the integrity chain: log batches linked to RFC 3161 timestamps, verified, sealed and prepared for copying to a separate store that is read back (external custody not active yet). Tests include mutations introduced on purpose to check that the controls catch them.",
+        "it": "Ho progettato la catena di integrità: lotti di log legati a marche temporali RFC 3161, verificati, sigillati e predisposti alla copia su un deposito separato che viene riletto (custodia esterna non ancora attiva). Le prove includono mutazioni introdotte apposta per controllare che i controlli le rilevino.",
+        "es": "Diseñé la cadena de integridad: lotes de registros vinculados a sellos de tiempo RFC 3161, verificados, sellados y preparados para copiarse a un depósito separado que se vuelve a leer (custodia externa aún no activa). Las pruebas incluyen mutaciones introducidas a propósito para comprobar que los controles las detectan."
       },
       "ops-mon": {
         "en": "I wrote a central collector of administrators' access logs, split into collection, evidence and analysis, with RFC 3161 timestamps and sealed batches. Each guarantee is stated one by one.",
@@ -628,14 +628,14 @@
         "es": "En 2026 reescribí el asistente interno con backend Node.js, frontend React y Qdrant, en contenedores detrás de un proxy inverso y con acceso mediante la identidad corporativa. Es un chat RAG sobre documentos internos, en producción."
       },
       "sw-llm": {
-        "en": "I built an internal RAG chat on company documents, with Ollama on a dedicated GPU and Qdrant, so documents stay on the internal network. An MCP server for department tools exists only in a test environment, not in production.",
-        "it": "Ho costruito una chat RAG sui documenti aziendali, con Ollama su GPU dedicata e Qdrant, così che i documenti restino sulla rete interna. Un server MCP con strumenti per reparto esiste solo in un ambiente di test, non in produzione.",
-        "es": "Construí un chat RAG sobre documentos de la empresa, con Ollama en una GPU dedicada y Qdrant, de modo que los documentos no salen de la red interna. Un servidor MCP con herramientas por departamento existe solo en un entorno de prueba, no en producción."
+        "en": "I built an internal RAG chat on company documents, with Ollama on a GPU shared with other internal services and Qdrant, so documents stay on the internal network. An MCP server for department tools exists only in a test environment, not in production.",
+        "it": "Ho costruito una chat RAG sui documenti aziendali, con Ollama su una GPU condivisa con altri servizi interni e Qdrant, così che i documenti restino sulla rete interna. Un server MCP con strumenti per reparto esiste solo in un ambiente di test, non in produzione.",
+        "es": "Construí un chat RAG sobre documentos de la empresa, con Ollama en una GPU compartida con otros servicios internos y Qdrant, de modo que los documentos no salen de la red interna. Un servidor MCP con herramientas por departamento existe solo en un entorno de prueba, no en producción."
       },
       "infra-virt": {
-        "en": "Containers (Node.js backend, React frontend, Qdrant) behind a reverse proxy, with Ollama inference on an internal host with a dedicated GPU. I am developer and owner of the environment; the weight here is on the application and GPU host rather than on virtualization.",
-        "it": "Container (backend Node.js, frontend React, Qdrant) dietro un reverse proxy, con inferenza Ollama su un host interno con GPU dedicata. Sono sviluppatore e responsabile dell'ambiente; qui il peso sta nell'applicazione e nell'host GPU più che nella virtualizzazione.",
-        "es": "Contenedores (backend Node.js, frontend React, Qdrant) detrás de un proxy inverso, con inferencia Ollama en un host interno con GPU dedicada. Soy desarrollador y responsable del entorno; aquí el peso está en la aplicación y el host GPU más que en la virtualización."
+        "en": "Containers (Node.js backend, React frontend, Qdrant) behind a reverse proxy, with Ollama inference on an internal host with a GPU shared with other internal services. I am developer and owner of the environment; the weight here is on the application and GPU host rather than on virtualization.",
+        "it": "Container (backend Node.js, frontend React, Qdrant) dietro un reverse proxy, con inferenza Ollama su un host interno con una GPU condivisa con altri servizi interni. Sono sviluppatore e responsabile dell'ambiente; qui il peso sta nell'applicazione e nell'host GPU più che nella virtualizzazione.",
+        "es": "Contenedores (backend Node.js, frontend React, Qdrant) detrás de un proxy inverso, con inferencia Ollama en un host interno con una GPU compartida con otros servicios internos. Soy desarrollador y responsable del entorno; aquí el peso está en la aplicación y el host GPU más que en la virtualización."
       }
     },
     "company/invoicing-data-integration-app": {
@@ -764,9 +764,9 @@
         "es": "Configuré los trabajos de copia de las VM de Proxmox en un NAS de red y realicé pruebas de restauración aislada: VM restaurada apagada y sin red, contenido verificado con hashes SHA-256. Investigué la velocidad de las copias con mediciones sucesivas."
       },
       "sec-gov": {
-        "en": "I keep the network documentation as a source of truth that can be checked against the real infrastructure, with an ISO/IEC 27001 slant for network security. I decide and apply the VLAN segmentation; AI agents draft much of the text under my control.",
-        "it": "Tengo la documentazione della rete come fonte di verità verificabile contro l'infrastruttura reale, con taglio ISO/IEC 27001 per la sicurezza di rete. Decido e applico la segmentazione in VLAN; gli agenti di IA redigono gran parte del testo sotto il mio controllo.",
-        "es": "Mantengo la documentación de la red como fuente de verdad verificable contra la infraestructura real, con enfoque ISO/IEC 27001 para la seguridad de red. Decido y aplico la segmentación en VLAN; los agentes de IA redactan gran parte del texto bajo mi control."
+        "en": "I keep the network documentation as a source of truth that can be checked against the real infrastructure, with an ISO/IEC 27001 slant for network security. I decide and apply the VLAN segmentation; AI agents draft much of the text under my control. I lead the path towards ISO/IEC 27001:2022 certification: about fifty interventions in four phases, each with its closing evidence and the Annex A controls it satisfies, in a versioned register; the technical part is mine, management approves scope and risks, and certification has not been obtained yet.",
+        "it": "Tengo la documentazione della rete come fonte di verità verificabile contro l'infrastruttura reale, con taglio ISO/IEC 27001 per la sicurezza di rete. Decido e applico la segmentazione in VLAN; gli agenti di IA redigono gran parte del testo sotto il mio controllo. Conduco il percorso verso la certificazione ISO/IEC 27001:2022: una cinquantina di interventi in quattro fasi, ciascuno con la prova di chiusura e i controlli dell'Annex A che soddisfa, in un registro versionato; la parte tecnica è mia, la direzione approva perimetro e rischi, e la certificazione non è ancora ottenuta.",
+        "es": "Mantengo la documentación de la red como fuente de verdad verificable contra la infraestructura real, con enfoque ISO/IEC 27001 para la seguridad de red. Decido y aplico la segmentación en VLAN; los agentes de IA redactan gran parte del texto bajo mi control. Dirijo el camino hacia la certificación ISO/IEC 27001:2022: unas cincuenta intervenciones en cuatro fases, cada una con su prueba de cierre y los controles del Anexo A que cumple, en un registro versionado; la parte técnica es mía, la dirección aprueba el alcance y los riesgos, y la certificación aún no se ha obtenido."
       },
       "sec-hard": {
         "en": "I ran a hardening campaign on the security perimeter and the VLAN segmentation by device class, applying configuration changes myself on the devices with a confirmation before each save.",
@@ -951,19 +951,19 @@
     },
     "personal/civitanext": {
       "sw-full": {
-        "en": "A civic participation platform I built alone on Next.js 16, Prisma and Auth.js, with roles, moderation and account deletion. The features are implemented and tested; it is not in production yet because the hosting choice is on hold.",
-        "it": "Una piattaforma di partecipazione civica che ho costruito da solo su Next.js 16, Prisma e Auth.js, con ruoli, moderazione e cancellazione dell'account. Le funzioni sono implementate e provate; non è ancora in produzione perché la scelta dell'hosting è sospesa.",
-        "es": "Una plataforma de participación cívica que construí en solitario sobre Next.js 16, Prisma y Auth.js, con roles, moderación y eliminación de cuenta. Las funciones están implementadas y probadas; aún no está en producción porque la elección del hosting está en suspenso."
+        "en": "A civic participation platform I built alone on Next.js 16, Prisma and Auth.js, with roles, moderation and account deletion. The features are implemented and tested; it is not in production yet because the first deployment, on the chosen platform (Cloudflare Workers with Neon), has not been done yet.",
+        "it": "Una piattaforma di partecipazione civica che ho costruito da solo su Next.js 16, Prisma e Auth.js, con ruoli, moderazione e cancellazione dell'account. Le funzioni sono implementate e provate; non è ancora in produzione perché il primo deploy, sulla piattaforma scelta (Cloudflare Workers con Neon), non è ancora stato eseguito.",
+        "es": "Una plataforma de participación cívica que construí en solitario sobre Next.js 16, Prisma y Auth.js, con roles, moderación y eliminación de cuenta. Las funciones están implementadas y probadas; aún no está en producción porque el primer despliegue, en la plataforma elegida (Cloudflare Workers con Neon), aún no se ha hecho."
       },
       "sw-devops": {
-        "en": "A test suite with Vitest and Playwright against a real Postgres, and a CI that also starts the app on the Cloudflare Workers runtime. Deployment is prepared but not done, since the hosting choice is on hold.",
-        "it": "Una suite di prove con Vitest e Playwright su un Postgres reale e una CI che avvia l'app anche sul runtime di Cloudflare Workers. Il deploy è preparato ma non eseguito, perché la scelta dell'hosting è sospesa.",
-        "es": "Una suite de pruebas con Vitest y Playwright sobre un Postgres real y una CI que arranca también la app en el runtime de Cloudflare Workers. El despliegue está preparado pero no hecho, porque la elección del hosting está en suspenso."
+        "en": "A test suite with Vitest and Playwright against a real Postgres, and a CI that also starts the app on the Cloudflare Workers runtime. Deployment is prepared but not done, on the chosen platform, Cloudflare Workers with Neon.",
+        "it": "Una suite di prove con Vitest e Playwright su un Postgres reale e una CI che avvia l'app anche sul runtime di Cloudflare Workers. Il deploy è preparato ma non eseguito, sulla piattaforma scelta, Cloudflare Workers con Neon.",
+        "es": "Una suite de pruebas con Vitest y Playwright sobre un Postgres real y una CI que arranca también la app en el runtime de Cloudflare Workers. El despliegue está preparado pero no hecho, en la plataforma elegida, Cloudflare Workers con Neon."
       },
       "cloud": {
-        "en": "A Next.js application prepared for Cloudflare Workers, with the CI also starting it on that runtime. It is not in production: the hosting choice is suspended and storage, email and notifications are still to configure. It shows preparation, not operation.",
-        "it": "Un'applicazione Next.js preparata per Cloudflare Workers, con la CI che la avvia anche su quel runtime. Non è in produzione: la scelta dell'hosting è sospesa e restano da configurare storage, email e notifiche. Dimostra preparazione, non esercizio.",
-        "es": "Una aplicación Next.js preparada para Cloudflare Workers, con la CI que también la arranca en ese entorno. No está en producción: la elección del alojamiento está suspendida y quedan por configurar almacenamiento, correo y notificaciones. Muestra preparación, no operación."
+        "en": "A Next.js application prepared for Cloudflare Workers, with the CI also starting it on that runtime. It is not in production: the platform is chosen (Cloudflare Workers with Neon) but the first deployment has not been done and secrets and external service accounts remain. It shows preparation, not operation.",
+        "it": "Un'applicazione Next.js preparata per Cloudflare Workers, con la CI che la avvia anche su quel runtime. Non è in produzione: la piattaforma è scelta (Cloudflare Workers con Neon) ma il primo deploy non è eseguito e restano segreti e account dei servizi esterni. Dimostra preparazione, non esercizio.",
+        "es": "Una aplicación Next.js preparada para Cloudflare Workers, con la CI que también la arranca en ese entorno. No está en producción: la plataforma está elegida (Cloudflare Workers con Neon) pero el primer despliegue no se ha hecho y quedan secretos y cuentas de servicios externos. Muestra preparación, no operación."
       },
       "sec-hard": {
         "en": "As sole developer I added per-IP rate limiting, validation of uploads on their real bytes, authorisation guards, moderation and GDPR account deletion. The platform is not in production yet.",
@@ -1002,14 +1002,14 @@
     },
     "personal/e-scooter-diagnosys": {
       "sec-data": {
-        "en": "I treated thirteen months of observations as evidence: photos and videos catalogued with hash and capture time, integrity checked by hash at every move, and personal data kept out of a public repository by a commit-blocking check.",
-        "it": "Ho trattato tredici mesi di osservazioni come materiale di prova: foto e filmati catalogati con hash e istante di scatto, integrità verificata per hash a ogni spostamento, dati personali fuori da un repository pubblico grazie a un controllo che blocca i commit.",
-        "es": "Traté trece meses de observaciones como material de prueba: fotos y vídeos catalogados con hash e instante de captura, integridad comprobada por hash en cada traslado, y datos personales fuera de un repositorio público gracias a un control que bloquea los commits."
+        "en": "I treated more than thirteen months of observations as evidence: photos and videos catalogued with hash and capture time, integrity checked by hash at every move, and personal data kept out of a public repository by a commit-blocking check.",
+        "it": "Ho trattato oltre tredici mesi di osservazioni come materiale di prova: foto e filmati catalogati con hash e istante di scatto, integrità verificata per hash a ogni spostamento, dati personali fuori da un repository pubblico grazie a un controllo che blocca i commit.",
+        "es": "Traté más de trece meses de observaciones como material de prueba: fotos y vídeos catalogados con hash e instante de captura, integridad comprobada por hash en cada traslado, y datos personales fuera de un repositorio público gracias a un control que bloquea los commits."
       },
       "data": {
-        "en": "Thirteen months of observations turned into comparable series, reasoned by battery serial number. A local OCR reader reproduced the manual transcription on 834 of 885 values in the fourth window, and one command regenerates charts and tables with eight consistency checks.",
-        "it": "Tredici mesi di osservazioni diventati serie confrontabili, ragionate sul numero di serie delle batterie. Un lettore OCR locale ha riprodotto la trascrizione manuale su 834 valori su 885 nella quarta finestra, e un comando rigenera grafici e tabelle con otto controlli di coerenza.",
-        "es": "Trece meses de observaciones convertidos en series comparables, razonadas por número de serie de las baterías. Un lector OCR local reprodujo la transcripción manual en 834 de 885 valores en la cuarta ventana, y un comando regenera gráficos y tablas con ocho controles de coherencia."
+        "en": "More than thirteen months of observations turned into comparable series, reasoned by battery serial number. A local OCR reader reproduced the manual transcription on 834 of 885 values in the fourth window, and one command regenerates charts and tables with eight consistency checks.",
+        "it": "Oltre tredici mesi di osservazioni diventati serie confrontabili, ragionate sul numero di serie delle batterie. Un lettore OCR locale ha riprodotto la trascrizione manuale su 834 valori su 885 nella quarta finestra, e un comando rigenera grafici e tabelle con otto controlli di coerenza.",
+        "es": "Más de trece meses de observaciones convertidos en series comparables, razonadas por número de serie de las baterías. Un lector OCR local reprodujo la transcripción manual en 834 de 885 valores en la cuarta ventana, y un comando regenera gráficos y tablas con ocho controles de coherencia."
       },
       "docs": {
         "en": "A method and a dataset documented so that charts, tables and documents for the warranty case are regenerated from the data by one command with consistency checks. The repository publishes method and code; photos and personal data stay out. The case is open.",
@@ -1076,9 +1076,9 @@
         "es": "Una plantilla para planificar viajes: una shell estática en módulos ES, un archivo de configuración por viaje, un backend Firebase compartido con sincronización en tiempo real y cuatro servicios FastAPI locales. Escrito en solitario; los servicios aún no están publicados."
       },
       "cloud": {
-        "en": "One shared Firebase project with Firestore and Hosting for several trips, separated by identifier, with a dedicated Hosting site per trip. The Python services are local only and a Render blueprint is prepared; they are not published.",
-        "it": "Un solo progetto Firebase condiviso, con Firestore e Hosting, per più viaggi separati da un identificativo e un sito Hosting dedicato per viaggio. I servizi Python sono solo locali e un blueprint per Render è preparato; non sono pubblicati.",
-        "es": "Un solo proyecto Firebase compartido, con Firestore y Hosting, para varios viajes separados por un identificador y un sitio de Hosting propio por viaje. Los servicios Python son solo locales y hay un blueprint para Render preparado; no están publicados."
+        "en": "One shared Firebase project with Firestore and Hosting for several trips, separated by identifier, with a dedicated Hosting site per trip. The Python services are published on Render, on the free plan, since July 2026.",
+        "it": "Un solo progetto Firebase condiviso, con Firestore e Hosting, per più viaggi separati da un identificativo e un sito Hosting dedicato per viaggio. I servizi Python sono pubblicati su Render, nel piano gratuito, da luglio 2026.",
+        "es": "Un solo proyecto Firebase compartido, con Firestore y Hosting, para varios viajes separados por un identificador y un sitio de Hosting propio por viaje. Los servicios Python están publicados en Render, en el plan gratuito, desde julio de 2026."
       }
     },
     "personal/home-lab-cybersec-networking": {
@@ -1088,9 +1088,9 @@
         "es": "Diseño de una red doméstica segmentada con firewall OPNsense, VLAN 802.1Q y DNS interno, con alternativas comparadas y decisiones registradas. Es diseño: el firewall tiene el sistema operativo instalado, la red no está configurada y el switch y los puntos de acceso no están comprados."
       },
       "infra-backup": {
-        "en": "I am assembling a TrueNAS SCALE NAS with a mirrored ZFS pool from four decommissioned desktops, and planned how the pool grows and how the system configuration is exported and recovered. Recovery tests are planned, not yet done.",
-        "it": "Sto assemblando un NAS TrueNAS SCALE con pool ZFS in specchio da quattro desktop dismessi, e ho pianificato la crescita del pool e l'esportazione e il recupero della configurazione di sistema. Le prove di recupero sono pianificate, non ancora eseguite.",
-        "es": "Estoy montando un NAS TrueNAS SCALE con pool ZFS en espejo a partir de cuatro equipos de sobremesa retirados, y planifiqué el crecimiento del pool y la exportación y recuperación de la configuración del sistema. Las pruebas de recuperación están planificadas, aún no hechas."
+        "en": "I installed a TrueNAS SCALE NAS on decommissioned hardware, with a ZFS pool mirrored on two NVMe drives, and planned how the pool grows and how the system configuration is exported and recovered. Recovery tests are planned, not yet done.",
+        "it": "Ho installato un NAS TrueNAS SCALE, su hardware dismesso, con un pool ZFS in specchio su due NVMe, e ho pianificato la crescita del pool e l'esportazione e il recupero della configurazione di sistema. Le prove di recupero sono pianificate, non ancora eseguite.",
+        "es": "Instalé un NAS TrueNAS SCALE sobre hardware retirado, con un pool ZFS en espejo sobre dos NVMe, y planifiqué el crecimiento del pool y la exportación y recuperación de la configuración del sistema. Las pruebas de recuperación están planificadas, aún no hechas."
       },
       "sec-gov": {
         "en": "I designed a segmented home network with a dedicated firewall, VLANs and security monitoring, and recorded 50 architecture decisions. The firewall has its operating system installed but the network is not configured yet: this is design, not operation.",

@@ -3,7 +3,7 @@
 Valutazione dell'acquisto di un immobile in Italia, con workbook Excel a formule vive.
 
 - **Repository**: [alesop95/real-estate](https://github.com/alesop95/real-estate)
-- **Tecnologie**: Python, TypeScript, React, Excel
+- **Tecnologie**: Python, TypeScript, React, Cloudflare Workers, Excel
 - **Periodo**: 08/2026 - in corso
 
 Strumento locale per valutare l'acquisto di un immobile residenziale in Italia nelle tre destinazioni possibili: abitazione propria, messa a reddito e investimento. Produce un workbook Excel di ventun fogli con formule vive, un registro degli immobili in valutazione, una scheda di una pagina per la trattativa e una trattazione matematica in LaTeX di trentadue pagine che deriva ogni formula del modello. Ogni parametro fiscale porta la fonte e la data di verifica, e i limiti del modello sono dichiarati nella cella che li produce.

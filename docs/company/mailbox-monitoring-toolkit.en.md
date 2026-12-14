@@ -20,4 +20,4 @@ After June I added read-only tools: an export of users with their licences, the 
 
 ## Result
 
-The toolkit has been in operation since May 2026 and has built up a daily history of the usage of every mailbox, with the weekly trend reports. I added a liveness check external to the service.
+The toolkit has been in operation since May 2026, with a 23-day outage in October caused by a credential invalidated by a workstation restart, and has built up a daily history, with two gaps, of the usage of every mailbox, with the weekly trend reports. I added a liveness check external to the service.

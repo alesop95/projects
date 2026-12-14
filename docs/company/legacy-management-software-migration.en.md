@@ -6,7 +6,7 @@
 
 **Role**: IT Manager, systems administrator
 
-**Technologies**: Ubuntu 24.04 LTS, Docker, separate containers for production and testing, relational database, Proxmox VE
+**Technologies**: Ubuntu 24.04 LTS, Docker, separate containers for production and testing, relational database (MariaDB), Proxmox VE
 
 ## Context
 

@@ -10,8 +10,8 @@ I progetti personali, raggruppati per area. Per ciascuno la pagina riporta tecno
 | [harmony-book](harmony-book.md) | Toolchain tipografica e di build di un libro di armonia. | LuaLaTeX (memoir), LilyPond, biblatex e biber, TinyTeX, Python | 06/2026 - in corso |
 | [rodrainaudio-reverse-eng](rodrainaudio-reverse-eng.md) | Report di reverse engineering hardware di un amplificatore per cuffie con DAC USB. | LaTeX, analisi hardware di un DAC ES9023 | 12/2025 - 06/2026, fermo |
 | [feature-based_characterization_loudspeakers](feature-based-characterization-loudspeakers.md) | Tesi magistrale: predire la percezione di un altoparlante dalle sole misure oggettive. | MATLAB (GUIDE, Statistics and Machine Learning Toolbox), Reaper con OSC, Python (SciPy) | 01/2020 - 02/2020, concluso |
+| [gesture_glove_harmonizer](gesture-glove-harmonizer.md) | Web app che armonizza una tastiera MIDI seguendo il movimento della mano. | JavaScript, Web Audio API, Web Bluetooth, Vue.js, Three.js, MATLAB | 03/2019 - 08/2019, concluso |
 | [harmonic-tension-vst3](harmonic-tension-vst3.md) | Plugin VST3 che trasforma la tensione armonica del MIDI in controllo delle luci. | C++, JUCE, VST3 | 03/2019 - 08/2019, concluso |
-| [gesture_glove_harmonizer](gesture-glove-harmonizer.md) | Web app che armonizza una tastiera MIDI seguendo il movimento della mano. | JavaScript, Web Audio API, Web Bluetooth, Vue.js, Three.js, MATLAB | 2019, concluso |
 
 ## Agenti AI e strumenti local-first
 
@@ -19,26 +19,26 @@ I progetti personali, raggruppati per area. Per ciascuno la pagina riporta tecno
 |---|---|---|---|
 | [spanish-learning](spanish-learning.md) | Tutoraggio di spagnolo costruito su Claude Code e su una knowledge base locale. | Claude Code, Anki, base di conoscenza locale | 07/2026, fermo |
 | [legal-consultant](legal-consultant.md) | Server MCP locale per la ricerca sul diritto italiano da Claude Desktop. | Python, server MCP, SQLite FTS5 (BM25), Claude Desktop, API Open Data di Normattiva | 06/2026 - in corso |
-| [local-audio-transcriptor](local-audio-transcriptor.md) | Trascrizione offline di audio e video in testo ricercabile, con WhisperX. | Python, WhisperX (faster-whisper), yt-dlp, ffmpeg, pyannote, Ollama | 06/2026 - 07/2026, fermo |
-| [template-claude-developing](template-claude-developing.md) | Sistema di memoria, documentazione e versionamento per progetti con Claude Code e Codex. | Claude Code, Markdown, Python, PowerShell | 06/2026 - in corso |
-| [lettore-doc](lettore-doc.md) | Pipeline che ricava da documentazione locale un vault privato e una tassonomia di competenze. | Python, PowerShell, graphify, MkDocs | 05/2026 - in corso |
+| [local-audio-transcriptor](local-audio-transcriptor.md) | Trascrizione offline di audio e video in testo ricercabile, con WhisperX. | Python, WhisperX (faster-whisper), yt-dlp, ffmpeg, pyannote, Ollama, endpoint compatibile OpenAI | 06/2026 - 10/2026, fermo |
+| [template-claude-developing](template-claude-developing.md) | Sistema di memoria, documentazione e versionamento per progetti con Claude Code e Codex. | Claude Code, Codex, Markdown, Python, PowerShell, shell POSIX | 06/2026 - in corso |
+| [lettore-doc](lettore-doc.md) | Pipeline che ricava da documentazione locale un vault privato e una tassonomia di competenze. | Python, PowerShell, graphify | 05/2026 - in corso |
 
 ## Sicurezza e infrastruttura self-hosted
 
 | Progetto | Descrizione | Tecnologie | Periodo |
 |---|---|---|---|
 | [telegram-drive-secure](telegram-drive-secure.md) | Personalizzazione di Telegram-Drive, app desktop che archivia file su Telegram. | Tauri, Rust, React (fork) | 07/2026, fermo |
-| [pw-manager](pw-manager.md) | Password manager self-hosted su Vaultwarden, con TLS e DNS dinamico. | Vaultwarden, Caddy, Docker Compose, deSEC (DNS dinamico) | 06/2026 - in corso |
+| [pw-manager](pw-manager.md) | Password manager self-hosted su Vaultwarden, con TLS e DNS dinamico. | Vaultwarden, Caddy, Docker Compose, deSEC (DNS dinamico) | 06/2026, fermo |
 | [sync-dev](sync-dev.md) | Backup dei progetti di sviluppo su Windows con soli strumenti nativi. | PowerShell, robocopy, Utilità di pianificazione di Windows | 06/2026 - in corso |
-| [home-lab-cybersec-networking](home-lab-cybersec-networking.md) | Rete domestica segmentata con firewall OPNsense, VLAN e servizi self-hosted. | OPNsense, VLAN 802.1Q, TrueNAS (previsto) | 01/2026 - in corso |
+| [home-lab-cybersec-networking](home-lab-cybersec-networking.md) | Rete domestica segmentata con firewall OPNsense, VLAN e servizi self-hosted. | OPNsense, VLAN 802.1Q, TrueNAS SCALE, ZFS; previsti: Proxmox, Wazuh, Suricata, Unbound, AdGuard Home, WireGuard | 01/2026 - in corso |
 
 ## Finanza personale e automazione trading
 
 | Progetto | Descrizione | Tecnologie | Periodo |
 |---|---|---|---|
-| [real-estate](real-estate.md) | Valutazione dell'acquisto di un immobile in Italia, con workbook Excel a formule vive. | Python, TypeScript, React, Excel | 08/2026 - in corso |
+| [real-estate](real-estate.md) | Valutazione dell'acquisto di un immobile in Italia, con workbook Excel a formule vive. | Python, TypeScript, React, Cloudflare Workers, Excel | 08/2026 - in corso |
 | [fiscal-toolkit](fiscal-toolkit.md) | Dal lordo al netto di un dipendente in Italia, con ogni voce legata alla sua norma. | Node.js, TypeScript, SQLite (node:sqlite), Vitest | 07/2026 - in corso |
-| [trader-bot](trader-bot.md) | Bot di trading algoritmico per Interactive Brokers, con strategie componibili. | Python, vectorbt, Docker, IB Gateway, PostgreSQL, Prometheus, Grafana | 06/2026, fermo |
+| [trader-bot](trader-bot.md) | Bot di trading algoritmico per Interactive Brokers, con strategie componibili. | Python, Docker, IB Gateway, PostgreSQL, Prometheus, Grafana | 06/2026, fermo |
 
 ## Hardware, embedded e personalizzazione dispositivi
 
@@ -53,7 +53,7 @@ I progetti personali, raggruppati per area. Per ciascuno la pagina riporta tecno
 
 | Progetto | Descrizione | Tecnologie | Periodo |
 |---|---|---|---|
-| [retrogame-mod-pok-dev](retrogame-mod-pok-dev.md) | Ricerca e codice per trasferire dati di gioco fra console e generazioni diverse. | Python, formati di salvataggio delle generazioni 1-3 | 08/2026 - in corso |
+| [retrogame-mod-pok-dev](retrogame-mod-pok-dev.md) | Ricerca e codice per trasferire dati di gioco fra console e generazioni diverse. | Python, C# con PKHeX.Core, formati di salvataggio delle generazioni 1-3 | 08/2026 - in corso |
 | [crosswords](crosswords.md) | Costruttore di cruciverba all'italiana che gira nel browser, senza server. | TypeScript, Vite, Web Worker | 07/2026, concluso |
 | [pok--competitive-teambuilder](pok-competitive-teambuilder.md) | Generatore di squadre competitive con regole deterministiche, in TypeScript. | Node.js 20, TypeScript, Fastify, Vite | 06/2026, fermo |
 | [totocalcio](totocalcio.md) | Brief di ricerca, senza codice, per un dataset storico del Totocalcio. | nessuna ancora: brief di ricerca senza codice | 06/2026, fermo |

@@ -6,7 +6,7 @@
 
 **Ruolo**: IT Manager, referente tecnico verso il fornitore di sviluppo, analista del codice e sviluppatore dell'integrazione
 
-**Tecnologie**: gestionale ERP open source (Python, XML-RPC e JSON-RPC), Node.js, Express, React con Vite, TypeScript, Docker Compose, PostgreSQL, Git, SIP e WebRTC (studio)
+**Tecnologie**: gestionale ERP open source (Python, XML-RPC, JSON-RPC (studio)), Node.js, Express, React con Vite, TypeScript, Docker Compose, PostgreSQL, Git, SIP e WebRTC (studio)
 
 ## Contesto
 
@@ -14,7 +14,7 @@ Il gestionale aziendale è personalizzato da un fornitore esterno di sviluppo e 
 
 ## Cosa è stato fatto
 
-Ho costruito un metodo ripetibile per l'analisi d'impatto del codice dell'istanza: strumenti miei scaricano i sorgenti da fonti versionate, mappano ogni occorrenza di un termine con un link permanente a file, riga e commit introduttivo, e generano pagine con le sezioni per livelli, cioè dati, logica, sicurezza e interfaccia. Gli strumenti lavorano in sola lettura per impostazione, e ogni prova passa prima da un ambiente di test, con il passaggio alla produzione solo su richiesta esplicita. Tra fine novembre e il 10 dicembre 2026 ho condotto una serie di ricerche, fra cui personalizzazioni contabili e di fatturazione, sequenze di fine anno ed effetti del nuovo Testo unico IVA e della fatturazione elettronica sui flussi aziendali. Le pagine non contengono nomi di persone, di clienti o del fornitore, così da poterle condividere con lui.
+Ho costruito un metodo ripetibile per l'analisi d'impatto del codice dell'istanza: strumenti miei scaricano i sorgenti da fonti versionate, mappano ogni occorrenza di un termine con un link permanente a file, riga e commit introduttivo, e generano pagine con le sezioni per livelli, cioè dati, logica, sicurezza e interfaccia. Gli strumenti lavorano in sola lettura per impostazione, e ogni prova passa prima da un ambiente di test, con il passaggio alla produzione solo su richiesta esplicita. Tra fine novembre e l'11 dicembre 2026 ho condotto una serie di ricerche, fra cui personalizzazioni contabili e di fatturazione, sequenze di fine anno ed effetti del nuovo Testo unico IVA e della fatturazione elettronica sui flussi aziendali. Le pagine non contengono nomi di persone, di clienti o del fornitore, così da poterle condividere con lui.
 
 Ho sviluppato l'integrazione di un portale SaaS di traduzione con il gestionale: un piccolo servizio Node.js con Express e un front-end React in TypeScript che legge dal gestionale anagrafiche e prodotti, convalida i dati e crea gli ordini di vendita, con due endpoint, uno per i metadati e uno per la creazione. La scelta, presa in una riunione di marzo 2026, è di usare le API standard con un utente dedicato, senza controller personalizzati, per restare dentro il modello di sicurezza del gestionale. Il codice è un prototipo dichiarato non adatto alla produzione. La raccomandazione è passare a JSON-RPC.
 

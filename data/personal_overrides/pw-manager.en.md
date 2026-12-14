@@ -2,4 +2,4 @@ A self-hosted password manager stack based on Vaultwarden, an open-source server
 
 The public repository contains only the deployment artifacts, namely the compose file, the Caddyfile, the backup and status scripts and the variables template; hostnames, tokens and instance values stay out of git.
 
-The stack is in use and still being developed. The whole workflow runs on free services and leaves no identifying data in the repository, and the vault's protection rests on a high-entropy master password of five or six random words plus the TOTP second factor.
+The stack is in use and its development is currently paused. The whole workflow runs on free services and leaves no identifying data in the repository, and the vault's protection rests on a master password plus the TOTP second factor.

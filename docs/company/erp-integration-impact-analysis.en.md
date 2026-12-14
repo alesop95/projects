@@ -6,7 +6,7 @@
 
 **Role**: IT Manager, technical contact for the development supplier, code analyst and integration developer
 
-**Technologies**: open-source ERP (Python, XML-RPC and JSON-RPC), Node.js, Express, React with Vite, TypeScript, Docker Compose, PostgreSQL, Git, SIP and WebRTC (study)
+**Technologies**: open-source ERP (Python, XML-RPC, JSON-RPC (study)), Node.js, Express, React with Vite, TypeScript, Docker Compose, PostgreSQL, Git, SIP and WebRTC (study)
 
 ## Context
 
@@ -14,7 +14,7 @@ The company ERP is customized by an external development supplier and an update 
 
 ## What was done
 
-I built a repeatable method for the impact analysis of the instance's code: my own tools download the sources from versioned sources, map every occurrence of a term with a permanent link to file, line and introducing commit, and generate pages with sections by layer, that is data, logic, security and interface. The tools are read-only by default, and every trial goes through a test environment first, with the move to production only on explicit request. Between late November and 10 December 2026 I ran a series of searches, including accounting and invoicing customizations, year-end sequences and the effects of the new VAT consolidated act and of electronic invoicing on the company flows. The pages contain no names of people, clients or the supplier, so that they can be shared with the supplier.
+I built a repeatable method for the impact analysis of the instance's code: my own tools download the sources from versioned sources, map every occurrence of a term with a permanent link to file, line and introducing commit, and generate pages with sections by layer, that is data, logic, security and interface. The tools are read-only by default, and every trial goes through a test environment first, with the move to production only on explicit request. Between late November and 11 December 2026 I ran a series of searches, including accounting and invoicing customizations, year-end sequences and the effects of the new VAT consolidated act and of electronic invoicing on the company flows. The pages contain no names of people, clients or the supplier, so that they can be shared with the supplier.
 
 I developed the integration of a SaaS translation portal with the ERP: a small Node.js service with Express and a React front end in TypeScript that reads contacts and products from the ERP, validates the data and creates sales orders, with two endpoints, one for metadata and one for creation. The choice, made in a meeting in March 2026, is to use the standard APIs with a dedicated user, with no custom controllers, to stay within the ERP's security model. The code is a prototype, declared not fit for production. The recommendation is to move to JSON-RPC.
 

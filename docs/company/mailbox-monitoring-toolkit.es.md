@@ -20,4 +20,4 @@ Después de junio añadí herramientas de solo lectura: la exportación de usuar
 
 ## Resultado
 
-El toolkit está en funcionamiento desde mayo de 2026 y ha acumulado un histórico diario de la ocupación de todos los buzones, con los informes semanales de tendencias. Añadí un control de actividad externo al servicio.
+El toolkit está en funcionamiento desde mayo de 2026, con una parada de 23 días en octubre por una credencial invalidada por un reinicio del equipo, y ha acumulado un histórico diario, con dos interrupciones, de la ocupación de todos los buzones, con los informes semanales de tendencias. Añadí un control de actividad externo al servicio.

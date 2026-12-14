@@ -6,7 +6,7 @@
 
 **Ruolo**: IT Manager, sistemista
 
-**Tecnologie**: Ubuntu 24.04 LTS, Docker, contenitori separati per esercizio e collaudo, database relazionale, Proxmox VE
+**Tecnologie**: Ubuntu 24.04 LTS, Docker, contenitori separati per esercizio e collaudo, database relazionale (MariaDB), Proxmox VE
 
 ## Contesto
 

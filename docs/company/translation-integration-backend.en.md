@@ -19,4 +19,4 @@ A REST backend in Python/FastAPI that connects the customer portal to the projec
 The backend is a team effort. My contribution: creation of the repository, security review and cleanup, correction of the credit calculation, endpoint authentication and webhook verification.
 ## Result
 
-The handover between portal, project management and translation engine is automatic from the quote to the delivery of the first draft, with human intervention only where the service foresees it, that is the review of projects with additional services. The service's test suite counted 164 passing tests on 13 August 2026 (21 test files, external calls simulated).
+The handover between portal, project management and translation engine is automatic from the quote to the delivery of the first draft, with human intervention only where the service foresees it, that is the review of projects with additional services. The service's test suite counted 164 passing tests on 13 August 2026 (21 test files, external calls simulated); on 2 December 2026, on a development branch, it counted 1570.

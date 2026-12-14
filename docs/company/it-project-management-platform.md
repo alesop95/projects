@@ -14,7 +14,7 @@ Per pianificare attività con dipendenze e scadenze serviva valutare uno strumen
 
 ## Cosa è stato fatto
 
-Deploy containerizzato di OpenProject con il Docker Compose ufficiale su una macchina virtuale interna, con la configurazione di rete per raggiungerlo dalle postazioni e la posta in uscita per le notifiche. Il disco è stato ridimensionato.
+Deploy containerizzato di OpenProject con il Docker Compose ufficiale su una macchina virtuale interna, con la configurazione di rete per raggiungerlo dalle postazioni e la posta in uscita per le notifiche. Il disco è stato ridimensionato più volte, con estensione del filesystem quando lo spazio si è esaurito.
 
 ## Risultato
 

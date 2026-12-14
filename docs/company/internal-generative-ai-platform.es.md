@@ -6,7 +6,7 @@
 
 **Rol**: IT Manager, desarrollador full-stack, I+D
 
-**Tecnologías**: Ollama con modelos de código abierto en GPU dedicada, RAG con Qdrant y embeddings bge-m3, n8n para la orquestación de los workflows, backend Node.js, frontend React, Nginx como proxy inverso, Docker Compose, autenticación con la identidad corporativa (SSO), Model Context Protocol (MCP) en el entorno de pruebas
+**Tecnologías**: Ollama con modelos de código abierto en GPU compartida con otros servicios internos, RAG con Qdrant y embeddings bge-m3, n8n para la orquestación de los workflows, backend Node.js, frontend React, Nginx como proxy inverso, Docker Compose, autenticación con la identidad corporativa (SSO), Model Context Protocol (MCP) en el entorno de pruebas
 
 ## Contexto
 
@@ -14,7 +14,7 @@ La empresa quería un asistente interno que respondiera sobre la documentación 
 
 ## Qué se hizo
 
-La primera versión, iniciada en 2025, usaba n8n, una base de datos vectorial local y un modelo ejecutado en CPU, con latencias altas en los modelos más grandes. En 2026 la aplicación se reescribió con un backend Node.js, un frontend React y Qdrant como base de datos vectorial, en contenedores detrás de un proxy inverso, con la inferencia a cargo de Ollama en un host de la red interna con GPU dedicada. El flujo en producción es un chat RAG: la pregunta se convierte en embedding, Qdrant devuelve los pasajes pertinentes y un agente de n8n genera la respuesta con ese contexto; un segundo flujo indexa los PDF que suben los administradores. El acceso pasa por la identidad corporativa.
+La primera versión, iniciada en 2025, usaba n8n, una base de datos vectorial local y un modelo ejecutado en CPU, con latencias altas en los modelos más grandes. En 2026 la aplicación se reescribió con un backend Node.js, un frontend React y Qdrant como base de datos vectorial, en contenedores detrás de un proxy inverso, con la inferencia a cargo de Ollama en un host de la red interna con GPU compartida con otros servicios internos. El flujo en producción es un chat RAG: la pregunta se convierte en embedding, Qdrant devuelve los pasajes pertinentes y un agente de n8n genera la respuesta con ese contexto; un segundo flujo indexa los PDF que suben los administradores. El acceso pasa por la identidad corporativa.
 
 En un entorno de pruebas separado, hoy fuera de servicio, existe un servidor MCP que expone herramientas filtradas por departamento, pensado para un primer caso de uso en la redacción de borradores de correos comerciales; no forma parte del stack de producción. En paralelo se realizó un benchmark entre CPU y GPU y entre modelos de distinto tamaño, sobre el que se está preparando un whitepaper.
 

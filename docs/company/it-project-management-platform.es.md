@@ -14,7 +14,7 @@ Para planificar actividades con dependencias y plazos había que evaluar una her
 
 ## Qué se hizo
 
-Despliegue en contenedores de OpenProject con el Docker Compose oficial en una máquina virtual interna, con la configuración de red necesaria para acceder desde los puestos de trabajo y el correo saliente para las notificaciones. El disco se redimensionó.
+Despliegue en contenedores de OpenProject con el Docker Compose oficial en una máquina virtual interna, con la configuración de red necesaria para acceder desde los puestos de trabajo y el correo saliente para las notificaciones. El disco se redimensionó más de una vez, ampliando el sistema de archivos cuando se agotó el espacio.
 
 ## Resultado
 

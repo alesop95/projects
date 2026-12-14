@@ -6,7 +6,7 @@
 
 **Rol**: IT Manager, administrador de sistemas
 
-**Tecnologías**: Ubuntu 24.04 LTS, Docker, contenedores separados para producción y pruebas, base de datos relacional, Proxmox VE
+**Tecnologías**: Ubuntu 24.04 LTS, Docker, contenedores separados para producción y pruebas, base de datos relacional (MariaDB), Proxmox VE
 
 ## Contexto
 

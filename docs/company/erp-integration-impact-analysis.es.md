@@ -6,7 +6,7 @@
 
 **Rol**: IT Manager, referente técnico ante el proveedor de desarrollo, analista de código y desarrollador de la integración
 
-**Tecnologías**: ERP de código abierto (Python, XML-RPC y JSON-RPC), Node.js, Express, React con Vite, TypeScript, Docker Compose, PostgreSQL, Git, SIP y WebRTC (estudio)
+**Tecnologías**: ERP de código abierto (Python, XML-RPC, JSON-RPC (estudio)), Node.js, Express, React con Vite, TypeScript, Docker Compose, PostgreSQL, Git, SIP y WebRTC (estudio)
 
 ## Contexto
 
@@ -14,7 +14,7 @@ El ERP de la empresa está personalizado por un proveedor externo de desarrollo 
 
 ## Qué se hizo
 
-Construí un método repetible para el análisis de impacto del código de la instancia: herramientas propias descargan el código desde fuentes versionadas, cartografían cada aparición de un término con un enlace permanente a archivo, línea y commit que la introdujo, y generan páginas con secciones por niveles, es decir, datos, lógica, seguridad e interfaz. Las herramientas trabajan en solo lectura por defecto, y cada prueba pasa antes por un entorno de test, con el paso a producción solo bajo petición explícita. Entre finales de noviembre y el 10 de diciembre de 2026 llevé a cabo una serie de búsquedas, entre ellas personalizaciones contables y de facturación, secuencias de fin de año y efectos del nuevo texto refundido del IVA y de la facturación electrónica sobre los flujos de la empresa. Las páginas no contienen nombres de personas, de clientes ni del proveedor, de modo que se pueden compartir con él.
+Construí un método repetible para el análisis de impacto del código de la instancia: herramientas propias descargan el código desde fuentes versionadas, cartografían cada aparición de un término con un enlace permanente a archivo, línea y commit que la introdujo, y generan páginas con secciones por niveles, es decir, datos, lógica, seguridad e interfaz. Las herramientas trabajan en solo lectura por defecto, y cada prueba pasa antes por un entorno de test, con el paso a producción solo bajo petición explícita. Entre finales de noviembre y el 11 de diciembre de 2026 llevé a cabo una serie de búsquedas, entre ellas personalizaciones contables y de facturación, secuencias de fin de año y efectos del nuevo texto refundido del IVA y de la facturación electrónica sobre los flujos de la empresa. Las páginas no contienen nombres de personas, de clientes ni del proveedor, de modo que se pueden compartir con él.
 
 Desarrollé la integración de un portal SaaS de traducción con el ERP: un pequeño servicio Node.js con Express y un front-end React en TypeScript que lee del ERP contactos y productos, valida los datos y crea los pedidos de venta, con dos endpoints, uno para los metadatos y otro para la creación. La decisión, tomada en una reunión de marzo de 2026, es usar las API estándar con un usuario dedicado, sin controladores personalizados, para mantenerse dentro del modelo de seguridad del ERP. El código es un prototipo declarado no apto para producción. La recomendación es pasar a JSON-RPC.
 

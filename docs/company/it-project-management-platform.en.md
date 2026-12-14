@@ -14,7 +14,7 @@ Planning activities with dependencies and deadlines called for evaluating a tool
 
 ## What was done
 
-Containerized deployment of OpenProject with the official Docker Compose setup on an internal virtual machine, with the network configuration needed to reach it from workstations and outgoing mail for notifications. The disk was resized.
+Containerized deployment of OpenProject with the official Docker Compose setup on an internal virtual machine, with the network configuration needed to reach it from workstations and outgoing mail for notifications. The disk was resized more than once, with the filesystem extended when space ran out.
 
 ## Result
 

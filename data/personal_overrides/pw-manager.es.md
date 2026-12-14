@@ -2,4 +2,4 @@ Un stack de gestor de contraseñas autoalojado basado en Vaultwarden, servidor d
 
 El repositorio público contiene solo los artefactos de despliegue, es decir el archivo compose, el Caddyfile, los scripts de copia de seguridad y de estado y la plantilla de variables; los nombres de host, los tokens y los valores de la instancia quedan fuera de git.
 
-El stack está en uso y su desarrollo continúa. Todo el flujo se apoya en servicios gratuitos y no deja datos identificativos en el repositorio, y la protección del vault se basa en una contraseña maestra de alta entropía, de cinco o seis palabras aleatorias, y en el segundo factor TOTP.
+El stack está en uso y su desarrollo está detenido. Todo el flujo se apoya en servicios gratuitos y no deja datos identificativos en el repositorio, y la protección del vault se basa en una contraseña maestra y en el segundo factor TOTP.

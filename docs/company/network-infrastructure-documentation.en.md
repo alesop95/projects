@@ -20,7 +20,7 @@ The network is segmented into VLANs by device class. Wi-Fi is cloud-managed, ema
 
 The topology lives in a versioned JSON file that generates the interactive network map and the drift checks: a PowerShell script queries the Proxmox VE REST API, others read the RMM and EDR consoles, and a comparison flags where documentation and real infrastructure diverge. Operational secrets stay out of the repository, with separate least-privilege API tokens for each tool. Around the network there is machine monitoring, central collection of administrators' access logs, which has its own page, supplier qualification including GDPR, and an audit of the physical and electrical layer, from cabling to power continuity.
 
-The path towards ISO/IEC 27001 certification is an operational register: interventions split into phases, each with the clauses and Annex A controls it addresses, an analysis of the Annex A controls, and the scope of the management system agreed with management.
+The path towards ISO/IEC 27001:2022 certification is an operational register in structured form: about fifty interventions in four phases, from exposures to close at once to segmentation, repeatable controls and the management system with internal audit and management review, each with its closing evidence, owner and the Annex A controls it addresses. Readable views are generated from the register, and an intervention is closed only with dated evidence checked on the system. An analysis of the Annex A controls against the interventions shows where the plan does not yet cover the standard. Scope, statement of applicability and risk register are being worked out with management, and certification has not been obtained yet.
 
 ## Result
 
