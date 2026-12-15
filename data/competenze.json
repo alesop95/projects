@@ -209,6 +209,16 @@
       }
     },
     {
+      "id": "fin",
+      "percorso": "technical/data/quantitative-finance-tax-pension",
+      "area": "data",
+      "titolo": {
+        "en": "Quantitative Finance, Taxation & Pension Planning",
+        "it": "Finanza quantitativa, fiscalità e previdenza",
+        "es": "Finanzas cuantitativas, fiscalidad y previsión"
+      }
+    },
+    {
       "id": "audio",
       "percorso": "technical/audio-embedded/audio-acoustics-dsp",
       "area": "audio",
@@ -415,11 +425,13 @@
       "sw-devops"
     ],
     "personal/fiscal-toolkit": [
-      "data"
+      "data",
+      "fin"
     ],
     "personal/real-estate": [
       "data",
-      "cloud"
+      "cloud",
+      "fin"
     ],
     "personal/legal-consultant": [
       "sw-llm",
@@ -1034,6 +1046,11 @@
         "en": "A deterministic gross-to-net calculation where every item carries its parameter and its legal source. Parameters are versioned per tax year and checked against the legislation. The comparison with self-employment is not implemented yet. Sole author.",
         "it": "Un calcolo deterministico dal lordo al netto in cui ogni voce porta il parametro usato e la norma d'origine. I parametri sono versionati per anno d'imposta e verificati sul testo di legge. Il confronto con la partita IVA non è ancora implementato. Autore unico.",
         "es": "Un cálculo determinista del bruto al neto en el que cada partida lleva su parámetro y su norma de origen. Los parámetros se versionan por año fiscal y se contrastan con la ley. La comparación con el trabajo autónomo aún no está implementada. Autor único."
+      },
+      "fin": {
+        "en": "Italian employee taxation modelled as code: IRPEF brackets, employment credit, wedge relief, regional and municipal surtaxes and, since December 2026, supplementary pension contributions with the yearly deduction ceiling and the non-deducted share. Each parameter is cited to its law and checked against the indexed legislation. Sole author.",
+        "it": "La fiscalità del lavoro dipendente italiano scritta come codice: scaglioni IRPEF, detrazione da lavoro dipendente, cuneo, addizionali regionale e comunale e, da dicembre 2026, la previdenza complementare con il tetto annuo di deducibilità e la quota non dedotta. Ogni parametro cita la propria norma ed è verificato sul testo di legge indicizzato. Autore unico.",
+        "es": "La fiscalidad del trabajo por cuenta ajena en Italia escrita como código: tramos del IRPEF, deducción por trabajo, cuña fiscal, recargos regional y municipal y, desde diciembre de 2026, la previsión complementaria con el tope anual de deducción y la parte no deducida. Cada parámetro cita su norma y se contrasta con el texto legal indexado. Autor único."
       }
     },
     "personal/gesture-glove-harmonizer": {
@@ -1222,6 +1239,11 @@
         "en": "A Python engine that produces an Excel workbook with live formulas and a risk simulation of 1000 draws with a declared seed, written as fixed values so the result is reproducible. Each tax parameter cites its source and verification date. Sole author.",
         "it": "Un motore Python che produce un workbook Excel a formule vive e una simulazione del rischio su mille estrazioni con seme dichiarato, scritte come valori fissi perché il risultato sia riproducibile. Ogni parametro fiscale cita fonte e data di verifica. Autore unico.",
         "es": "Un motor de Python que produce un libro de Excel con fórmulas vivas y una simulación de riesgo de mil extracciones con semilla declarada, escritas como valores fijos para que sea reproducible. Cada parámetro fiscal cita fuente y fecha de verificación. Autor único."
+      },
+      "fin": {
+        "en": "Financial mathematics applied to a property purchase: transfer taxes in four cases, French amortisation with prepayments and a stepped rate path, nominal and real net yield, closed-form maximum sustainable price and a Monte Carlo risk simulation with a declared seed, derived formula by formula in a 32-page LaTeX treatise. Sole author.",
+        "it": "Matematica finanziaria applicata all'acquisto di un immobile: imposte di trasferimento nei quattro casi, ammortamento alla francese con rimborsi anticipati e tasso a gradini, rendimento netto nominale e reale, prezzo massimo sostenibile in forma chiusa e una simulazione Monte Carlo del rischio con seme dichiarato, derivati formula per formula in una trattazione LaTeX di trentadue pagine. Autore unico.",
+        "es": "Matemática financiera aplicada a la compra de un inmueble: impuestos de transmisión en los cuatro casos, amortización francesa con amortizaciones anticipadas y tipo escalonado, rentabilidad neta nominal y real, precio máximo sostenible en forma cerrada y una simulación Monte Carlo del riesgo con semilla declarada, derivados fórmula a fórmula en un tratado LaTeX de treinta y dos páginas. Autor único."
       }
     },
     "personal/retrogame-mod-pok-dev": {
