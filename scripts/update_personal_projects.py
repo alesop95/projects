@@ -78,7 +78,6 @@ PROJECT_CATEGORIES = {
     "spanish-learning": "ai_agents",
     # Sicurezza e infrastruttura self-hosted.
     "home-lab-cybersec-networking": "security_infra",
-    "sync-dev": "security_infra",
     "pw-manager": "security_infra",
     "telegram-drive-secure": "security_infra",
     # Finanza personale e automazione trading.
@@ -100,6 +99,7 @@ PROJECT_CATEGORIES = {
     "app-cross-training": "personal_apps",
     "blog": "personal_apps",
     "civitanext": "personal_apps",
+    "frontend-evolution-drum-machine": "personal_apps",
     "holiday-template": "personal_apps",
     "my-wedding-day": "personal_apps",
     "telegram-bot": "personal_apps",

@@ -29,7 +29,6 @@ Personal projects, grouped by area. Each page lists technologies, period and sta
 |---|---|---|---|
 | [telegram-drive-secure](telegram-drive-secure.md) | Customisation of Telegram-Drive, a desktop app that stores files on Telegram. | Tauri, Rust, React (fork) | 07/2026, paused |
 | [pw-manager](pw-manager.md) | Self-hosted password manager on Vaultwarden, with TLS and dynamic DNS. | Vaultwarden, Caddy, Docker Compose, deSEC (DNS dinamico) | 06/2026, paused |
-| [sync-dev](sync-dev.md) | Backup of development projects on Windows using native tools only. | PowerShell, robocopy, Windows Task Scheduler | 06/2026 - ongoing |
 | [home-lab-cybersec-networking](home-lab-cybersec-networking.md) | Segmented home network with an OPNsense firewall, VLANs and self-hosted services. | OPNsense, VLAN 802.1Q, TrueNAS SCALE, ZFS; previsti: Proxmox, Wazuh, Suricata, Unbound, AdGuard Home, WireGuard | 01/2026 - ongoing |
 
 ## Personal finance & trading automation
@@ -63,6 +62,7 @@ Personal projects, grouped by area. Each page lists technologies, period and sta
 
 | Project | Description | Technologies | Period |
 |---|---|---|---|
+| [frontend-evolution-drum-machine](frontend-evolution-drum-machine.md) | Course on the evolution of the frontend: the same drum machine written sixteen times, from a single script to the platform of 2026. | JavaScript, TypeScript, React, Next.js, Svelte, Web Audio API, Webpack, Vite, Node.js, SQLite | 12/2026, completed |
 | [civitanext](civitanext.md) | Civic participation web platform for a city's young people. | Next.js 16, React 19, TypeScript, Prisma 7, PostgreSQL, Auth.js | 07/2026 - ongoing |
 | [app-cross-training](app-cross-training.md) | Flutter mobile app for planning cross-training workouts. | Flutter, Dart | 06/2026, paused |
 | [holiday-template](holiday-template.md) | Web app template for planning a trip for two, synced with Firebase. | JavaScript (ES modules), Firebase Firestore and Hosting, Leaflet, Python, FastAPI | 06/2026 - ongoing |

@@ -29,7 +29,6 @@ Proyectos personales, agrupados por área. Cada página indica tecnologías, per
 |---|---|---|---|
 | [telegram-drive-secure](telegram-drive-secure.md) | Personalización de Telegram-Drive, app de escritorio que guarda archivos en Telegram. | Tauri, Rust, React (fork) | 07/2026, en pausa |
 | [pw-manager](pw-manager.md) | Gestor de contraseñas autoalojado en Vaultwarden, con TLS y DNS dinámico. | Vaultwarden, Caddy, Docker Compose, deSEC (DNS dinamico) | 06/2026, en pausa |
-| [sync-dev](sync-dev.md) | Copia de seguridad de proyectos de desarrollo en Windows solo con herramientas nativas. | PowerShell, robocopy, Programador de tareas de Windows | 06/2026 - en curso |
 | [home-lab-cybersec-networking](home-lab-cybersec-networking.md) | Red doméstica segmentada con firewall OPNsense, VLAN y servicios autoalojados. | OPNsense, VLAN 802.1Q, TrueNAS SCALE, ZFS; previsti: Proxmox, Wazuh, Suricata, Unbound, AdGuard Home, WireGuard | 01/2026 - en curso |
 
 ## Finanzas personales y automatización de trading
@@ -63,6 +62,7 @@ Proyectos personales, agrupados por área. Cada página indica tecnologías, per
 
 | Proyecto | Descripción | Tecnologías | Periodo |
 |---|---|---|---|
+| [frontend-evolution-drum-machine](frontend-evolution-drum-machine.md) | Curso sobre la evolución del frontend: la misma caja de ritmos escrita dieciséis veces, del script único a la plataforma de 2026. | JavaScript, TypeScript, React, Next.js, Svelte, Web Audio API, Webpack, Vite, Node.js, SQLite | 12/2026, finalizado |
 | [civitanext](civitanext.md) | Plataforma web de participación cívica para los jóvenes de una ciudad. | Next.js 16, React 19, TypeScript, Prisma 7, PostgreSQL, Auth.js | 07/2026 - en curso |
 | [app-cross-training](app-cross-training.md) | App móvil Flutter para programar entrenamientos de cross-training. | Flutter, Dart | 06/2026, en pausa |
 | [holiday-template](holiday-template.md) | Plantilla de app web para planificar un viaje en pareja, sincronizada con Firebase. | JavaScript (módulos ES), Firebase Firestore y Hosting, Leaflet, Python, FastAPI | 06/2026 - en curso |

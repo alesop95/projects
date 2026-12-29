@@ -424,6 +424,10 @@
       "sw-full",
       "sw-devops"
     ],
+    "personal/frontend-evolution-drum-machine": [
+      "sw-full",
+      "sw-devops"
+    ],
     "personal/fiscal-toolkit": [
       "data",
       "fin"
@@ -454,10 +458,6 @@
     "personal/pw-manager": [
       "cloud",
       "sec-hard",
-      "infra-backup"
-    ],
-    "personal/sync-dev": [
-      "ops-sys",
       "infra-backup"
     ],
     "personal/trader-bot": [
@@ -1053,6 +1053,18 @@
         "es": "La fiscalidad del trabajo por cuenta ajena en Italia escrita como código: tramos del IRPEF, deducción por trabajo, cuña fiscal, recargos regional y municipal y, desde diciembre de 2026, la previsión complementaria con el tope anual de deducción y la parte no deducida. Cada parámetro cita su norma y se contrasta con el texto legal indexado. Autor único."
       }
     },
+    "personal/frontend-evolution-drum-machine": {
+      "sw-full": {
+        "en": "A course I built around one drum machine written sixteen times, from a plain script to React 19 with TypeScript, a Node.js API and SQLite, through jQuery, Backbone, Redux, Next.js and Svelte 5. The first one comes from a 2018/19 course at Politecnico di Milano, before AI coding assistants. It runs locally and is not online.",
+        "it": "Un corso che ho costruito attorno a una drum machine scritta sedici volte, dallo script semplice a React 19 con TypeScript, un'API Node.js e SQLite, passando per jQuery, Backbone, Redux, Next.js e Svelte 5. La prima nasce da un corso del Politecnico di Milano del 2018/19, prima degli assistenti AI per il codice. Si avvia in locale e non è in rete.",
+        "es": "Un curso que construí en torno a una caja de ritmos escrita dieciséis veces, del script simple a React 19 con TypeScript, una API en Node.js y SQLite, pasando por jQuery, Backbone, Redux, Next.js y Svelte 5. La primera nace de un curso del Politecnico di Milano de 2018/19, antes de los asistentes de IA para programar. Se ejecuta en local y no está en línea."
+      },
+      "sw-devops": {
+        "en": "A GitHub Actions workflow with seven jobs that checks 27 modules against their source code, runs 26 labs with and without the solution, and tests and builds six applications, with every action pinned to a commit. It verifies the course; it does not deploy anything.",
+        "it": "Un flusso GitHub Actions di sette lavori che confronta 27 moduli con il codice da cui prendono gli estratti, esegue 26 laboratori con e senza soluzione, prova e costruisce sei applicazioni, con ogni azione fissata a un commit. Verifica il corso, non pubblica niente.",
+        "es": "Un flujo de GitHub Actions con siete trabajos que contrasta 27 módulos con su código fuente, ejecuta 26 laboratorios con y sin la solución, y prueba y compila seis aplicaciones, con cada acción fijada a un commit. Verifica el curso; no publica nada."
+      }
+    },
     "personal/gesture-glove-harmonizer": {
       "audio": {
         "en": "A web app that adds harmonics to a MIDI keyboard, synthesised in the browser with Web Audio oscillators. A MATLAB script analysed real instrument samples to decide how many harmonics each timbre needs. A group project with a co-author; my share is not separated.",
@@ -1292,18 +1304,6 @@
         "en": "A Spanish tutoring system built on Claude Code with three subagents (tutor, retriever, examiner), slash commands and a local knowledge base. One lesson was delivered; the live Anki link is not active. The project is stopped.",
         "it": "Un sistema di tutoraggio di spagnolo su Claude Code con tre subagent (tutor, retriever, examiner), comandi slash e una knowledge base locale. Una lezione è stata erogata; il collegamento live ad Anki non è attivo. Il progetto è fermo.",
         "es": "Un sistema de tutoría de español sobre Claude Code con tres subagentes (tutor, recuperador, examinador), comandos slash y una base de conocimiento local. Se impartió una lección; el enlace en vivo con Anki no está activo. El proyecto está parado."
-      }
-    },
-    "personal/sync-dev": {
-      "infra-backup": {
-        "en": "A local backup of my development projects with only Windows native tools: dated snapshots with robocopy, window retention, and checks on disk model, health and free space before and after each copy. I wrote regression tests and distinct exit codes for each failure.",
-        "it": "Backup locale dei miei progetti con soli strumenti nativi di Windows: snapshot datati con robocopy, retention a finestra, controlli su modello, salute e spazio del disco prima e dopo ogni copia. Ho scritto test di regressione e un codice di uscita per ogni guasto.",
-        "es": "Copia local de mis proyectos de desarrollo solo con herramientas nativas de Windows: instantáneas con fecha mediante robocopy, retención por ventana y comprobaciones de modelo, salud y espacio del disco en cada copia. Escribí pruebas de regresión y un código de salida por fallo."
-      },
-      "ops-sys": {
-        "en": "A personal Windows backup built only with native tools: robocopy, Task Scheduler and PowerShell. It checks the destination disk, volume health and free space before copying, caps disk queries with a timeout, and I hardened it after real disk failures.",
-        "it": "Un backup personale per Windows costruito con soli strumenti nativi: robocopy, Utilità di pianificazione e PowerShell. Controlla disco di destinazione, salute del volume e spazio prima di copiare, limita nel tempo le interrogazioni dei dischi, e l'ho rinforzato dopo guasti reali dei dischi.",
-        "es": "Una copia de seguridad personal para Windows hecha solo con herramientas nativas: robocopy, el Programador de tareas y PowerShell. Comprueba el disco de destino, la salud del volumen y el espacio antes de copiar y la reforcé tras fallos reales de disco."
       }
     },
     "personal/telegram-bot": {

@@ -29,7 +29,6 @@ I progetti personali, raggruppati per area. Per ciascuno la pagina riporta tecno
 |---|---|---|---|
 | [telegram-drive-secure](telegram-drive-secure.md) | Personalizzazione di Telegram-Drive, app desktop che archivia file su Telegram. | Tauri, Rust, React (fork) | 07/2026, fermo |
 | [pw-manager](pw-manager.md) | Password manager self-hosted su Vaultwarden, con TLS e DNS dinamico. | Vaultwarden, Caddy, Docker Compose, deSEC (DNS dinamico) | 06/2026, fermo |
-| [sync-dev](sync-dev.md) | Backup dei progetti di sviluppo su Windows con soli strumenti nativi. | PowerShell, robocopy, Utilità di pianificazione di Windows | 06/2026 - in corso |
 | [home-lab-cybersec-networking](home-lab-cybersec-networking.md) | Rete domestica segmentata con firewall OPNsense, VLAN e servizi self-hosted. | OPNsense, VLAN 802.1Q, TrueNAS SCALE, ZFS; previsti: Proxmox, Wazuh, Suricata, Unbound, AdGuard Home, WireGuard | 01/2026 - in corso |
 
 ## Finanza personale e automazione trading
@@ -63,6 +62,7 @@ I progetti personali, raggruppati per area. Per ciascuno la pagina riporta tecno
 
 | Progetto | Descrizione | Tecnologie | Periodo |
 |---|---|---|---|
+| [frontend-evolution-drum-machine](frontend-evolution-drum-machine.md) | Corso sull'evoluzione del frontend: la stessa drum machine scritta sedici volte, dallo script unico alla piattaforma del 2026. | JavaScript, TypeScript, React, Next.js, Svelte, Web Audio API, Webpack, Vite, Node.js, SQLite | 12/2026, concluso |
 | [civitanext](civitanext.md) | Piattaforma web di partecipazione civica per i giovani di una città. | Next.js 16, React 19, TypeScript, Prisma 7, PostgreSQL, Auth.js | 07/2026 - in corso |
 | [app-cross-training](app-cross-training.md) | App mobile Flutter per programmare allenamenti di cross-training. | Flutter, Dart | 06/2026, fermo |
 | [holiday-template](holiday-template.md) | Template di web app per pianificare un viaggio in due, sincronizzato con Firebase. | JavaScript (moduli ES), Firebase Firestore e Hosting, Leaflet, Python, FastAPI | 06/2026 - in corso |
