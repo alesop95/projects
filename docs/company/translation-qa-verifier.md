@@ -4,22 +4,58 @@
 
 **Periodo**: 10/2026 - in corso
 
-**Ruolo**: IT Manager, responsabile del progetto per la direzione con modello locale primario, la governance del backup esterno e il banco di prova per lingua
+**Ruolo**: Head of IT, responsabile del progetto per la direzione con modello locale primario, la governance del backup esterno e il banco di prova per lingua
 
 **Tecnologie**: Python, FastAPI, HTMX, Alpine.js, Jinja2, Ollama, Anthropic API, Microsoft Entra ID, SQLite, pytest, Ruff, Mypy, GitHub Actions
 
-## Contesto
+## Il controllo da automatizzare
 
-Il controllo linguistico dei file esportati dal sistema di traduzione assistita si faceva a mano, segmento per segmento, e i project manager non avevano uno strumento comune né un modo di tenere sotto controllo il costo delle verifiche automatiche.
+I file esportati dal sistema di traduzione assistita si controllavano a mano, un segmento dopo l'altro. I project manager non avevano uno strumento in comune, né un modo di tenere sotto controllo il costo delle verifiche automatiche. La webapp gira su un server interno e si usa dal browser: si carica l'export, si riceve un report Excel che per ogni segmento dà esito, gravità, tipo di problema, correzione proposta e nota.
 
-## Cosa è stato fatto
+Le righe del report corrispondono una a una alle righe in ingresso. È un vincolo voluto: un report che elencasse solo gli errori lascerebbe il dubbio se un segmento assente sia corretto o sia andato perso per strada.
 
-Una webapp condivisa su un server interno, usata dal browser dai project manager. Il project manager carica l'export, l'applicazione divide i segmenti in lotti di circa venti, li fa valutare in parallelo da un modello linguistico e ricompone un report Excel con esito, gravità, tipo di problema, correzione proposta e nota per ogni segmento, con copertura uno a uno fra righe in ingresso e righe del report. L'accesso passa dall'account aziendale Microsoft Entra ID, ogni job è visibile solo a chi l'ha lanciato, gli amministratori vedono i costi di tutti ma mai i documenti, la chiave API sta solo sul server e un registro unico ripartisce il costo per persona, modello e coppia di lingue. I job non si salvano su disco: restano in memoria per otto ore.
+```mermaid
+flowchart TD
+    X["Export del sistema CAT"] --> B["Lotti di circa 20 segmenti"]
+    X --> K["Controlli su numeri e unità"]
+    B --> D["Punto unico di decisione"]
+    K -->|"indizi"| D
+    D --> L["Modello locale: Ollama su GPU"]
+    D --> A["Autorizzazione registrata del project manager"]
+    A --> E["Modello via API, di riserva"]
+    L --> R["Report Excel, una riga per segmento"]
+    E --> R
+```
 
-L'applicazione di partenza, con lettura dei file, suddivisione in lotti, client verso il modello, report, interfaccia e multiutente, è stata scritta da altri, e il codice è stato copiato nel repository a metà ottobre. Da lì il lavoro è mio. Ho deciso la direzione con il modello locale come motore primario, servito da Ollama su una macchina con GPU, e ho scritto il livello che rende l'applicazione neutra rispetto al modello: un protocollo comune per il client locale e per quello via API, e una catena di ripiego con un unico punto di decisione. Il modello via API è solo di riserva: non si usa mai per i progetti marcati come riservati, e per gli altri parte soltanto con l'autorizzazione esplicita del project manager, registrata prima della chiamata e conservata con una ricevuta di consegna. Ho aggiunto due limitatori di concorrenza distinti, uno per l'API esterna e uno per la GPU, i controlli deterministici su numeri e unità che entrano come indizi e mai come valutazioni, e la consegna degli eventi tecnici a un collettore di log.
+## Quale modello risponde, e chi lo decide
 
-Ho costruito anche un banco di prova per lingua: un corpus di frasi corrette e difettose per sedici lingue, con difetti iniettati, che decide quali coppie di lingue il motore locale può servire. La prima corsa, con un modello locale da 14 miliardi di parametri, ha riconosciuto 32 difetti su 32 fra numeri e unità e 10 su 32 fra le omissioni. Solo due coppie di lingue su sedici sono state ammesse al motore locale, e le altre quattordici restano al servizio esterno autorizzato. Con undici frasi per lingua il banco non distingue variazioni sotto i quindici punti, e l'ho dichiarato: la modifica del prompt che ho provato resta sotto quella soglia, e la leva successiva è la taglia del modello. Ho inoltre messo in piedi la CI con lint e controllo dei tipi a zero segnalazioni, una fixture sintetica per provare senza documenti dei clienti e i registri di progetto. Da fine novembre ogni sviluppatore lavora su rami propri con pull request verso il ramo di staging, con revisione reciproca.
+La webapp di base, dalla lettura dei file all'interfaccia multiutente, esisteva già quando ho preso in carico il progetto a metà ottobre 2026. La mia parte comincia da lì, con una scelta di direzione: il motore primario è un modello locale servito da Ollama su una macchina con GPU, e quello via API resta di riserva.
 
-## Risultato
+Per farlo ho introdotto un protocollo comune ai due client e una catena di ripiego con un solo punto di decisione. Tutte le condizioni che portano un testo fuori dalla rete stanno quindi in un posto che si può leggere e provare. Un progetto marcato come riservato non arriva mai al servizio esterno. Per gli altri serve l'autorizzazione esplicita del project manager, che viene registrata prima della chiamata e conservata insieme a una ricevuta di consegna. L'ordine è importante: se la registrazione seguisse la chiamata, un errore fra le due lascerebbe un invio senza traccia.
 
-Da quel punto il lavoro è mio. I passi del piano con modello locale primario sono completati, con 470 test verdi nella CI (misura di novembre). Resta l'installazione definitiva: sono previsti due ambienti separati, di prova e di produzione, su contenitori Linux, e al momento non sono ancora stati creati.
+I limitatori di concorrenza sono due, perché le risorse da proteggere si esauriscono in modo diverso. L'API esterna ha limiti di traffico e un costo per richiesta, la GPU ha una memoria finita. Con un limite unico, il valore giusto per l'una sarebbe sbagliato per l'altra.
+
+Numeri e unità di misura passano anche da controlli deterministici. Il loro esito entra nella richiesta al modello come indizio e non diventa mai un verdetto, dato che una cifra diversa fra sorgente e traduzione può essere un errore oppure una conversione corretta.
+
+## Il banco di prova per lingua
+
+Quali coppie di lingue affidare al modello locale lo decide una misura. Ho costruito un corpus di frasi corrette e difettose per sedici lingue, con difetti inseriti apposta, e l'ho fatto valutare a un modello da 14 miliardi di parametri.
+
+| Difetti inseriti | Riconosciuti |
+|---|---|
+| Numeri e unità | 32 su 32 |
+| Omissioni | 10 su 32 |
+
+In questa corsa il modello ha trovato tutti i numeri sbagliati e ha perso circa due omissioni su tre. Solo due coppie di lingue su sedici sono state ammesse al motore locale; le altre quattordici restano al servizio esterno autorizzato.
+
+Il banco ha un limite che va detto accanto ai risultati: con undici frasi per lingua non distingue variazioni sotto i quindici punti. Ho provato una modifica del prompt e l'effetto è rimasto sotto quella soglia, quindi non posso dire se sia servita. La prossima prova riguarda la taglia del modello.
+
+## Dati, accessi, costi
+
+L'accesso passa dall'account aziendale su Microsoft Entra ID. Ogni job è visibile soltanto a chi l'ha lanciato; gli amministratori vedono i costi di tutti e mai i documenti. I job restano in memoria per otto ore e non vengono scritti su disco, con la conseguenza che un riavvio del servizio li cancella. Un registro unico ripartisce la spesa per persona, modello e coppia di lingue. Gli eventi tecnici vanno a un collettore di log.
+
+Le prove usano una fixture sintetica, così nessun documento di clienti entra nel repository. La CI su GitHub Actions esegue pytest, Ruff e Mypy, con lint e tipi a zero segnalazioni. Da fine novembre si lavora su rami separati, con pull request verso il ramo di staging e revisione reciproca.
+
+## Stato a dicembre 2026
+
+I passi del piano con modello locale primario sono completati e la CI contava 470 test verdi a novembre. Manca l'installazione definitiva: i due ambienti previsti, prova e produzione, su contenitori Linux, non sono ancora stati creati.

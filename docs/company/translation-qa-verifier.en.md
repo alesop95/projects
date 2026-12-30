@@ -4,22 +4,58 @@
 
 **Period**: 10/2026 - ongoing
 
-**Role**: IT Manager, project lead for the local-primary direction, the governance of the external backup and the per-language test bench
+**Role**: Head of IT, project lead for the local-primary direction, the governance of the external backup and the per-language test bench
 
 **Technologies**: Python, FastAPI, HTMX, Alpine.js, Jinja2, Ollama, Anthropic API, Microsoft Entra ID, SQLite, pytest, Ruff, Mypy, GitHub Actions
 
-## Context
+## The check to automate
 
-The linguistic check of the files exported from the computer-assisted translation system was done by hand, segment by segment, and the project managers had neither a shared tool nor a way to keep the cost of automatic checks under control.
+Files exported from the computer-assisted translation system used to be checked by hand, one segment after another. Project managers had no shared tool and no way to keep the cost of automatic checks under control. The web app runs on an internal server and is used from the browser: you upload the export and get back an Excel report that gives, for every segment, an outcome, a severity, a problem type, a proposed correction and a note.
 
-## What was done
+Report rows match input rows one to one. The constraint is deliberate: a report listing only the errors would leave you wondering whether a missing segment is correct or got lost along the way.
 
-A web app shared on an internal server, used from the browser by the project managers. The project manager uploads the export, the application splits the segments into batches of about twenty, has a language model evaluate them in parallel and rebuilds an Excel report with outcome, severity, problem type, proposed correction and a note for every segment, with one-to-one coverage between input rows and report rows. Access goes through the company Microsoft Entra ID account, each job is visible only to whoever launched it, administrators see everyone's costs but never the documents, the API key lives only on the server and a single ledger splits the cost by person, model and language pair. Jobs are not saved to disk: they stay in memory for eight hours.
+```mermaid
+flowchart TD
+    X["CAT system export"] --> B["Batches of about 20 segments"]
+    X --> K["Checks on numbers and units"]
+    B --> D["Single decision point"]
+    K -->|"hints"| D
+    D --> L["Local model: Ollama on GPU"]
+    D --> A["Recorded authorisation by the project manager"]
+    A --> E["API model, in reserve"]
+    L --> R["Excel report, one row per segment"]
+    E --> R
+```
 
-The starting application, with file reading, batching, the model client, the report, the interface and the multi-user layer, was written by others, and the code was copied into the repository in mid-October. From there the work is mine. I decided on the direction with the local model as the primary engine, served by Ollama on a machine with a GPU, and I wrote the layer that makes the application neutral with respect to the model: a common protocol for the local client and the API one, and a fallback chain with a single decision point. The API model is only a reserve: it is never used for projects marked as confidential, and for the others it starts only with the explicit authorization of the project manager, recorded before the call and kept with a delivery receipt. I added two separate concurrency limiters, one for the external API and one for the GPU, deterministic checks on numbers and units that enter as hints and never as evaluations, and the delivery of technical events to a log collector.
+## Which model answers, and who decides
 
-I also built a per-language test bench: a corpus of correct and defective sentences for sixteen languages, with injected defects, which decides which language pairs the local engine may serve. The first run, with a local model of 14 billion parameters, caught 32 defects out of 32 among numbers and units and 10 out of 32 among omissions. Only two language pairs out of sixteen were admitted to the local engine, and the other fourteen remain with the authorised external service. With eleven sentences per language the bench cannot tell apart variations below fifteen points, and I stated that: the prompt change I tried stays below that threshold, and the next lever is the model size. I also set up the CI with lint and type checking at zero findings, a synthetic fixture to test without customer documents, and the project registers. Since late November each developer works on their own branches with pull requests towards the staging branch, with mutual review.
+The base web app, from file reading to the multi-user interface, already existed when I took the project on in mid-October 2026. My part starts there, with a choice of direction: the primary engine is a local model served by Ollama on a machine with a GPU, and the API model is kept in reserve.
 
-## Result
+To get there I introduced a protocol shared by the two clients and a fallback chain with a single decision point. Every condition that lets a text leave the network therefore sits in one place that can be read and tested. A project marked as confidential never reaches the external service. The others need the project manager's explicit authorisation, which is recorded before the call and kept together with a delivery receipt. The order matters: if the record came after the call, a failure between the two would leave a transmission with no trace.
 
-From that point the work is mine. The steps of the local-primary plan are complete, with 470 passing tests in the CI (November measurement). The final installation remains: two separate environments, for testing and for production, are planned on Linux containers and have not been created yet.
+There are two concurrency limiters, because the resources they protect run out in different ways. The external API has traffic limits and a cost per request; the GPU has a finite amount of memory. With a single limit, the right value for one would be wrong for the other.
+
+Numbers and units of measurement also go through deterministic checks. The result enters the request to the model as a hint and never becomes a verdict, since a figure that differs between source and translation may be a mistake or a correct conversion.
+
+## The per-language test bench
+
+Which language pairs go to the local model is decided by a measurement. I built a corpus of correct and defective sentences for sixteen languages, with defects planted on purpose, and had a 14-billion-parameter model evaluate it.
+
+| Planted defects | Caught |
+|---|---|
+| Numbers and units | 32 out of 32 |
+| Omissions | 10 out of 32 |
+
+In this run the model found every wrong number and missed about two omissions out of three. Only two language pairs out of sixteen were admitted to the local engine; the other fourteen stay with the authorised external service.
+
+The bench has a limit that belongs next to its results: with eleven sentences per language it cannot tell apart variations below fifteen points. I tried a change to the prompt and the effect stayed under that threshold, so I cannot say whether it helped. The next test concerns the size of the model.
+
+## Data, access, costs
+
+Users sign in with their company account on Microsoft Entra ID. Each job is visible only to the person who launched it; administrators see everyone's costs and never the documents. Jobs stay in memory for eight hours and are not written to disk, which means that restarting the service wipes them. A single ledger splits the spending by person, model and language pair. Technical events go to a log collector.
+
+Tests use a synthetic fixture, so no customer document enters the repository. The CI on GitHub Actions runs pytest, Ruff and Mypy, with lint and types at zero findings. Since late November work has gone through separate branches, with pull requests towards the staging branch and mutual review.
+
+## Status in December 2026
+
+The steps of the local-primary plan are complete, and the CI counted 470 passing tests in November. The final installation is missing: the two planned environments, test and production, on Linux containers, have not been created yet.

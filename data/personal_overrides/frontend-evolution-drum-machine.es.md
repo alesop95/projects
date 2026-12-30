@@ -1,7 +1,56 @@
-El proyecto nace en el Politecnico di Milano en el año académico 2018/19, en el curso Advanced Coding Tools and Methodologies, el mismo del [guante que armoniza un teclado](gesture-glove-harmonizer.md): una caja de ritmos en HTML, CSS y JavaScript puro, escrita años antes de los asistentes de IA para programar. En 2026 se convirtió en un recorrido completo.
+Una caja de ritmos de dieciséis teclas, escrita dieciséis veces: del script único del navegador a una aplicación con servidor y base de datos. El aspecto es siempre el de la primera versión, así que lo único que cambia es el código. Alrededor hay un curso en italiano de 27 módulos y 26 laboratorios, que en cada paso pregunta qué límite se superó y qué coste trajo.
 
-La misma caja de ritmos escrita dieciséis veces, desde un único script del navegador hasta la plataforma web de 2026, para entender qué problema hizo necesaria cada tecnología. El aspecto no cambia nunca: cambia lo que hay detrás. Once etapas siguen la línea principal, del script único a los módulos AMD, CommonJS y ES, y después React en el navegador, en el servidor, con generación estática y con componentes de servidor, hasta una aplicación con API y base de datos. Cinco máquinas puente cubren los pasos intermedios: jQuery, Backbone, React con clases y Redux, las señales con Svelte 5 y la plataforma nativa sin compilación.
+La idea viene de la asignatura Advanced Coding Tools and Methodologies del Politecnico di Milano, curso 2018/19, la misma del [guante que armoniza un teclado](gesture-glove-harmonizer.md): la caja de ritmos de entonces, en HTML, CSS y JavaScript puro, es varios años anterior a los asistentes de IA para programar. La etapa 0 sigue el documento de aquella asignatura. Lo demás es reciente: las etapas 1 a 8 usan también versiones de React y Next.js posteriores, y las etapas 9 y 10 y las cinco máquinas puente son de diciembre de 2026.
 
-Alrededor de las máquinas hay un curso en italiano de 27 módulos y 26 laboratorios. Las etapas de la 0 a la 8 son el material de partida: la primera sigue el curso universitario, y las de React y Next.js usan versiones publicadas después. Se conservan como estaban, defectos incluidos: cada módulo explica qué corregir y por qué, y cuatro etapas tienen al lado una copia reparada. Las etapas 9 y 10 y los puentes se escribieron para el curso. La etapa 9 separa el motor de audio de React y programa los golpes por adelantado sobre el reloj de audio, mientras que las etapas anteriores dependían de `setInterval`; la etapa 10 añade un servidor Node.js con SQLite y un esquema de validación compartido con el cliente. Un escaparate local hace sonar las máquinas y muestra los archivos que las generan. El JavaScript que llega al navegador está medido etapa por etapa: de 2,7 kB comprimidos con los módulos ES a 109,3 kB con la aplicación completa.
+## Qué trajo cada paso
 
-En cada push GitHub Actions ejecuta las pruebas en una máquina limpia: comprueba que los fragmentos de código de los módulos coincidan con los archivos de los que proceden, que cada laboratorio falle sin la solución y pase con ella, y compila las aplicaciones. El curso está completo y se ejecuta en local; no hay una versión en línea. Las comprobaciones en el navegador se hicieron en Chromium: Firefox, Safari y los teléfonos aún no se han probado.
+La tabla recoge seis de las dieciséis máquinas. El peso es el JavaScript comprimido que llega al navegador.
+
+| Máquina | Límite superado | Coste introducido | Peso |
+|---|---|---|---:|
+| Etapa 0, script único | ninguno, es el punto de partida | estado global, vista actualizada a mano | 5,7 kB |
+| Etapa 4, módulos ES | dependencias imposibles de analizar | una configuración que mantener | 2,7 kB |
+| Etapa 5, React en el navegador | vista actualizada a mano | una biblioteca que descargar antes | 49,0 kB |
+| Etapa 7, Next.js estático | página vacía hasta que llega el script | contenido que regenerar | 90,1 kB |
+| Etapa 10, cliente y servidor | ritmos encerrados en un navegador | conflictos, red, seguridad | 109,3 kB |
+| Puente E, sin build | la cadena de herramientas | vista otra vez a mano | 9,0 kB |
+
+Volví a medir los pesos porque el material de partida daba unos 150 KB a la etapa con React y 80 a la de Next.js: comparaba un valor sin comprimir con otro casi comprimido. Con la misma unidad la relación se invierte. También el 2,7 de la etapa 4 hay que leerlo con cuidado, porque está minificada y la etapa 0 no.
+
+## El defecto que ningún framework tocaba
+
+De la etapa 0 a la 8 los golpes salen de `setInterval`, que espera su turno en la página. En una prueba en Chrome con la página ocupada a ratos, tras 80 disparos el retraso era de 1.252 milisegundos. La etapa 0 tenía además un error de aritmética: trataba cada paso como un tiempo entero y sonaba cuatro veces más lenta que el tempo indicado.
+
+La etapa 9 separa la pregunta «qué suena» de la pregunta «cuándo».
+
+```mermaid
+flowchart TD
+  U["Interfaz React"] -->|"acción"| R["Reductor puro"]
+  R -->|"tema"| M["Motor de audio"]
+  T["Temporizador cada 25 ms"] --> M
+  M --> P["Planificador puro"]
+  C["Reloj de audio"] --> P
+  P -->|"golpes de los próximos 120 ms"| S["Síntesis Web Audio"]
+  M -->|"paso que se oye"| U
+```
+
+Un temporizador impreciso se despierta cada 25 milisegundos y programa los golpes de los 120 siguientes en el reloj de audio, que los ejecuta a su hora aunque la página esté ocupada. Una ventana más ancha aguantaría bloqueos más largos, pero un paso apagado en el último momento sonaría igual. El planificador es una función que recibe el tiempo como número: se prueba sin navegador y sin esperas. React queda fuera del motor y se limita a escucharlo.
+
+## Dos personas sobre el mismo ritmo
+
+La etapa 10 añade un servidor Node.js con SQLite. Un solo esquema comprueba los datos que reciben el servidor y el cliente y los que se leen de la memoria del navegador. Cada guardado declara de qué versión parte, y la comparación está en el mismo comando que escribe:
+
+```sql
+UPDATE ritmi SET nome = ?, brano = ?, versione = versione + 1, aggiornato = ?
+WHERE id = ? AND versione = ? RETURNING *
+```
+
+Leer primero y escribir después habría dejado un instante en el que podía colarse otra escritura. Si la versión está superada el servidor la rechaza, y el cliente conserva el trabajo y propone cargar la otra versión. No hay usuarios, así que el servidor escucha solo en la máquina local.
+
+## Cómo sé que funciona
+
+Las etapas originales conservan sus defectos, que son materia de estudio; cuatro tienen al lado una copia reparada. Un control compara cada fragmento de código citado en los módulos con el archivo del que procede, y cada laboratorio debe fallar sin la solución y pasar con ella. GitHub Actions lo repite todo en cada push sobre Linux, donde se notan un archivo olvidado o una mayúscula equivocada.
+
+También puse a prueba las pruebas de la etapa 9. Con 33 en verde rompí el código de 18 maneras: detectaron 9. Con doce pruebas más, detectaron 15. Hoy son 50, más 108 en la etapa 10.
+
+El curso está completo y se ejecuta en local; no hay versión en línea. En el navegador solo lo he verificado en Chromium: faltan Firefox, Safari y un teléfono real.

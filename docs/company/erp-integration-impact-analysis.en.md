@@ -4,22 +4,44 @@
 
 **Period**: 05/2025 - ongoing
 
-**Role**: IT Manager, technical contact for the development supplier, code analyst and integration developer
+**Role**: Head of IT, technical contact for the development supplier, code analyst and integration developer
 
 **Technologies**: open-source ERP (Python, XML-RPC, JSON-RPC (study)), Node.js, Express, React with Vite, TypeScript, Docker Compose, PostgreSQL, Git, SIP and WebRTC (study)
 
-## Context
+## Whose code it is
 
-The company ERP is customized by an external development supplier and an update is under evaluation. The instance and its environment belong to the supplier; my part is to understand what the customization code does before touching it, to connect the company's other systems to the ERP, and to steer the supplier with precise requests.
+The company ERP is customized by an external development supplier, who also runs the instance and its environment. My part is to understand what the customization code does before anyone touches it, to connect the company's other systems to the ERP, and to steer the supplier with precise requests. An update is also being evaluated, and every customization has to be found and assessed before that decision can be made.
 
-## What was done
+## From a term to a line of code
 
-I built a repeatable method for the impact analysis of the instance's code: my own tools download the sources from versioned sources, map every occurrence of a term with a permanent link to file, line and introducing commit, and generate pages with sections by layer, that is data, logic, security and interface. The tools are read-only by default, and every trial goes through a test environment first, with the move to production only on explicit request. Between late November and 11 December 2026 I ran a series of searches, including accounting and invoicing customizations, year-end sequences and the effects of the new VAT consolidated act and of electronic invoicing on the company flows. The pages contain no names of people, clients or the supplier, so that they can be shared with the supplier.
+Questions about the ERP nearly always arrive as a single word: a field, a rule, an entry one user sees and another does not. In a modular ERP that word may appear in the data definition, in a method that recomputes it, in an access rule and in a view, and anyone who stops at the first hit underestimates the change. So the tools I wrote start from the term and look for every occurrence in the source code, downloaded from versioned sources.
 
-I developed the integration of a SaaS translation portal with the ERP: a small Node.js service with Express and a React front end in TypeScript that reads contacts and products from the ERP, validates the data and creates sales orders, with two endpoints, one for metadata and one for creation. The choice, made in a meeting in March 2026, is to use the standard APIs with a dedicated user, with no custom controllers, to stay within the ERP's security model. The code is a prototype, declared not fit for production. The recommendation is to move to JSON-RPC.
+```mermaid
+flowchart TD
+    A["Versioned sources"] --> B["Read-only analysis copy"]
+    Q["Term to look up"] --> C["Map of occurrences"]
+    B --> C
+    C --> D["File, line and introducing commit"]
+    D --> E["Page by layer: data, logic, security, interface"]
+    E --> F["Request to the supplier"]
+    F --> G["Test environment"]
+    G -->|"only on explicit request"| H["Production"]
+```
 
-I also assessed integration with cloud telephony, comparing two scenarios (SIP and WebRTC, and a SIP trunk with the supplier's switchboard), and studied how to bring alerts and inventories from an RMM platform into the ERP's tickets. With the supplier I handled quotes, the breakdown of the work, alignment tickets for the test instance and the flow analysis documents.
+Each occurrence carries a permanent link to the file, the line and the commit that introduced it. A link to the current branch would point at a different line after the first update; pinned to a commit, the reference stays what I actually read. The pages contain no names of people, clients or the supplier, so I can share them with the supplier without rewriting them.
 
-## Result
+Between late November and 11 December 2026 I used the method for a series of searches, among them the accounting and invoicing customizations, the year-end sequences, and the effects of the new Italian VAT consolidated act and of electronic invoicing on the company's flows.
 
-Changes to the instance are assessed against a map of the code with verifiable references instead of from memory, and the supplier receives analyses it can use. The portal integration is a prototype, the work on telephony and on the RMM platform is at study level, and the update of the ERP is still under evaluation.
+## The translation portal prototype
+
+The second strand connects a SaaS translation portal to the ERP. A React front end in TypeScript talks to a small Node.js service built with Express, which exposes two endpoints: one returns the metadata, that is contacts and products read from the ERP, and the other validates the incoming data and creates the sales order.
+
+The alternative was to add custom controllers inside the ERP. A meeting in March 2026 settled on the standard APIs with a dedicated user: the caller stays subject to the permissions the ERP applies to that user, and there is no extra code to carry through each update. The cost sits outside, in one more service to run. The code is a prototype, declared not fit for production. It currently uses XML-RPC. The initial recommendation was to move to JSON-RPC, but the vendor has announced the removal of both protocols: before the prototype is resumed, the interface that replaces them has to be adopted.
+
+## Studies and supplier work
+
+For cloud telephony I compared two scenarios, SIP and WebRTC or a SIP trunk with the provider's switchboard, and I studied how to bring alerts and inventories from an RMM platform into the ERP's tickets. These are studies, with no code behind them. With the development supplier I handled quotes, the breakdown of the work, alignment tickets for the test instance and the flow analysis documents.
+
+## Status as of December 2026
+
+The analysis method is in use. The portal integration has stopped at the prototype, telephony and the RMM platform at study level, and the ERP update is still under evaluation.

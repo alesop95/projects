@@ -1,9 +1,11 @@
-# EOLO tv spot
+# Spot televisivo EOLO
 
 **Periodo**: 09/2019 - 12/2019
 
 **Ruolo**: sound design e post-produzione audio
 
-## Cosa è stato fatto
+**Contesto**: corso di music production del Politecnico di Milano
 
-Progetto accademico del corso di music production del Politecnico di Milano, da settembre a dicembre 2019: sound design e post-produzione audio di uno spot televisivo (EOLO). [Video dello spot](https://drive.proton.me/urls/TYRNWAFCW0#FA9w8CgUMvtG).
+## Che cosa ho fatto
+
+Per il corso ho curato il sound design e la post-produzione audio di uno spot televisivo di EOLO, lungo trenta secondi. È un progetto didattico, non un incarico dell'azienda. Il risultato si ascolta nel [video dello spot](https://drive.proton.me/urls/TYRNWAFCW0#FA9w8CgUMvtG).

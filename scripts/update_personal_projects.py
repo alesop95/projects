@@ -80,6 +80,7 @@ PROJECT_CATEGORIES = {
     "home-lab-cybersec-networking": "security_infra",
     "pw-manager": "security_infra",
     "telegram-drive-secure": "security_infra",
+    "windows-status": "security_infra",
     # Finanza personale e automazione trading.
     "fiscal-toolkit": "finance_trading",
     "real-estate": "finance_trading",

@@ -7,32 +7,51 @@
 
 **Periodo**: 10/2024 - en curso
 
-**Rol**: IT Manager del proyecto; desde 2026 también desarrollo, seguridad, despliegue y decisiones de arquitectura
+**Rol**: Head of IT del proyecto; desde 2026 también desarrollo, seguridad, despliegue y decisiones de arquitectura
 
 **Tecnologías**: Next.js (App Router), React, TypeScript strict, Prisma sobre MariaDB, Zod, JWT en cookies httpOnly, Tailwind CSS, MJML y SMTP para los correos transaccionales, subida de archivos en streaming, Jest, pnpm workspace, Node.js, PM2, Nginx y systemd en VPS; un backend Python FastAPI separado para el análisis y la estimación
 
-## Contexto
+## El recorrido de un encargo
 
-El servicio de traducción para clientes necesitaba un portal SaaS propio: el cliente sube los documentos, recibe una estimación en créditos, inicia el encargo y sigue su estado sin pasar por una solicitud manual. El portal se comunica con el sistema de gestión de proyectos de traducción, con un backend de análisis y estimación y con el ERP de la empresa.
+Antes del portal, el cliente tenía que enviar una solicitud manual. Ahora sube los documentos, recibe una estimación en créditos, inicia el encargo y sigue su estado desde la misma interfaz. Detrás de esa secuencia el portal habla con otros sistemas: el que gestiona los proyectos de traducción y un backend Python que hace el análisis y la estimación. Una tercera conexión, con el ERP de la empresa, se diseñó y después se suspendió.
+
+```mermaid
+flowchart TD
+    C["Cliente en el navegador"] --> R["Rutas: validan y autorizan"]
+    R --> S["Servicios: roles y visibilidad de datos"]
+    A["Composition root, uno por petición"] --> S
+    S --> D["core: dominio sin framework"]
+    S --> I["infra: implementaciones"]
+    I --> M["MariaDB vía Prisma"]
+    I --> T["Gestión de proyectos de traducción"]
+    I --> E["Backend Python de estimación"]
+    I -.-> G["ERP: suspendido"]
+```
 
 ## Cómo está hecho
 
-El portal es un producto de equipo. La estructura de la aplicación es del resto del equipo, que escribe la mayor parte del código: una arquitectura por capas orientada al dominio, con el dominio independiente del framework (`core`), las implementaciones hacia la base de datos y los servicios externos (`infra`) y rutas mínimas que solo validan, autorizan y llaman a un servicio (`app`). Un único composition root monta los servicios en cada petición y crea de forma diferida las integraciones lentas. Las reglas de visibilidad de los datos están en la capa de servicio y no en las rutas, con cinco roles, del cliente al superadministrador. El concepto de "consumer" unifica clientes particulares, empresas y equipos, y la facturación funciona con dos tipos de créditos prepago.
+El portal es un producto de equipo, y la arquitectura por capas que se describe aquí es la del equipo. El dominio vive en `core` y no conoce Next.js; las implementaciones para la base de datos y los servicios externos están en `infra`; las rutas de `app` validan la entrada, autorizan y llaman a un servicio. Un único composition root monta los servicios en cada petición y crea las integraciones lentas solo cuando algo las usa, de modo que una página que lee de la base de datos no espera a que responda un sistema externo.
 
-## Mi contribución
+Hay cinco roles, del cliente al superadministrador, y las reglas sobre quién ve qué están en la capa de servicio. El lugar importa: al mismo dato se llega desde varias rutas, y una regla repetida en cada una acaba divergiendo. Clientes particulares, empresas y equipos se reducen a un solo concepto, el «consumer», que posee créditos prepago de dos tipos. El código de facturación trabaja así con una entidad y no con tres casos.
 
-Sigo el proyecto como IT Manager desde su inicio. Desde 2026 trabajo también en el código y en las decisiones de diseño, en cinco áreas.
+## La integración con el ERP, diseñada y suspendida
 
-**Integración con el ERP (2026-05 - 2026-07).** Amplié el esquema de puertos y adaptadores introducido para el ERP y tomé las decisiones de dominio que lo sostienen, cada una registrada como ADR: el cargo de los créditos al usuario con la factura a la empresa, el pedido de venta solo para los servicios premium y como borrador, la protección contra el doble inicio de un encargo y la anulación con reembolso, y la referencia del pedido registrada en las transacciones de crédito sin entidades nuevas. La integración nunca llegó a producción: tras retirarla del entorno de pruebas la suspendí con una decisión explícita, porque antes había que consolidar el modelo de facturación.
+Entre mayo y julio de 2026 extendí al ERP el esquema de puertos y adaptadores que ya existía y fijé las reglas de dominio, cada una registrada en un ADR. Los créditos se descuentan al usuario que inicia el encargo, mientras que la factura va a su empresa. El pedido de venta se crea solo para los servicios premium, y se crea como borrador. Una protección impide iniciar dos veces el mismo encargo, y la anulación devuelve los créditos. La referencia del pedido se guarda en las transacciones de crédito que ya existían, sin una entidad nueva que mantener alineada.
 
-**Backend de estimación.** Fijé la regla de que el análisis preliminar de un proyecto se hace una sola vez sobre el original y no por cada idioma, con pruebas que comparan el cálculo con la hoja de lógica de la empresa. En el backend Python diseñé el control de acceso como un middleware global, para que cada petición entrante pase por un único punto, y separé los tokens de las llamadas, los callbacks y el avance, cada uno con su propio ámbito.
+Ese código nunca llegó a producción. Se retiró del entorno de pruebas y decidí mantenerlo suspendido hasta que se consolide el modelo de facturación: conectar un ERP a unas reglas que todavía cambian obliga a reescribir la integración con cada cambio.
 
-**Seguridad y mantenimiento en producción (2026-10 - hoy).** Trabajo sobre la seguridad y el mantenimiento en producción: controles de acceso, límites de frecuencia, actualización de las dependencias, despliegue repetible.
+## La estimación y el acceso al backend
 
-**Despliegue.** Un despliegue repetible, con sondas de solo lectura que comprueban el estado del servidor antes y después.
+El análisis preliminar de un proyecto trabaja sobre el documento original, que es el mismo para todos los idiomas de destino. Por eso fijé la regla de hacerlo una sola vez por proyecto y la vinculé a pruebas que comparan el resultado con la hoja de lógica que se usa en la empresa. La hoja es la referencia; el código tiene que dar los mismos números.
 
-**Gobierno del proyecto.** Introduje el sistema de documentación con ADR, fichas técnicas y memoria versionada, adoptado luego por el equipo, y la ficha de obligaciones externas que relaciona el producto con el AI Act, ISO/IEC 42001 y NIS2.
+En el backend Python diseñé el control de acceso como un middleware global. Una ruta que se añada mañana queda cubierta sin que su autor tenga que acordarse, algo que un control declarado ruta por ruta no ofrece. Los tokens son distintos para las llamadas del portal, para los callbacks y para las actualizaciones de avance, cada uno con su propio ámbito.
 
-## Resultado
+## Operación, despliegue y documentación
 
-Un portal de autoservicio en producción en [scenia.it](https://scenia.it/), con el que los clientes empresariales suben los documentos, reciben una estimación en créditos e inician el encargo. Hoy mi trabajo en el producto es sobre todo de seguridad, mantenimiento y despliegue; la integración con el ERP sigue suspendida.
+El portal funciona en un VPS con Nginx, PM2 y systemd. Desde octubre de 2026 me ocupo de su mantenimiento en producción: controles de acceso, límites de frecuencia, actualización de dependencias. El despliegue sigue un procedimiento repetible, con sondas de solo lectura que registran el estado del servidor antes y después; como no escriben nada, también se pueden lanzar sin un despliegue en curso.
+
+Introduje en el proyecto un sistema de documentación versionado junto al código, formado por ADR, fichas técnicas y memoria de trabajo. Incluye una ficha de obligaciones externas que relaciona partes del producto con el AI Act, ISO/IEC 42001 y NIS2.
+
+## Estado en diciembre de 2026
+
+El portal está en producción en [scenia.it](https://scenia.it/). Mi trabajo se centra sobre todo en seguridad, mantenimiento y despliegue. La integración con el ERP sigue suspendida, sin fecha para retomarla.

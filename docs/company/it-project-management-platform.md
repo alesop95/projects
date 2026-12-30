@@ -4,18 +4,18 @@
 
 **Periodo**: 10/2025, installata e non in uso
 
-**Ruolo**: IT Manager, sistemista
+**Ruolo**: Head of IT, sistemista
 
 **Tecnologie**: OpenProject self-hosted con Docker Compose, Ubuntu 24.04 su Proxmox VE, PostgreSQL
 
-## Contesto
+## La scelta
 
-Per pianificare attività con dipendenze e scadenze serviva valutare uno strumento con diagrammi di Gantt. Un confronto fra quattro alternative, fra cui soluzioni desktop, strumenti testuali e un componente aggiuntivo per fogli di calcolo, ha portato a provare OpenProject, progetto open source di project management.
+Per pianificare attività con dipendenze e scadenze serviva uno strumento con diagrammi di Gantt. Ho confrontato quattro alternative, fra cui soluzioni desktop, strumenti testuali e un componente aggiuntivo per fogli di calcolo, e il confronto ha portato a provare OpenProject. Un Gantt fatto con un programma desktop o con un file di testo è un documento da passarsi; OpenProject è un'applicazione web, e il piano sta in un posto solo.
 
-## Cosa è stato fatto
+## L'installazione
 
-Deploy containerizzato di OpenProject con il Docker Compose ufficiale su una macchina virtuale interna, con la configurazione di rete per raggiungerlo dalle postazioni e la posta in uscita per le notifiche. Il disco è stato ridimensionato più volte, con estensione del filesystem quando lo spazio si è esaurito.
+OpenProject gira con il Docker Compose ufficiale e PostgreSQL su una macchina virtuale interna Ubuntu 24.04, ospitata da Proxmox. Ho configurato la rete per raggiungerlo dalle postazioni e la posta in uscita per le notifiche. Il disco l'ho ridimensionato più volte, estendendo il filesystem quando lo spazio si è esaurito: una dimensione iniziale pensata per l'applicazione non basta, perché ci stanno anche le immagini dei contenitori e i volumi dei dati.
 
-## Risultato
+## Installata e non in uso
 
-Un'istanza funzionante della piattaforma sulla rete interna. Per ora non è in uso: il lavoro documentato qui è l'installazione, non l'adozione dello strumento.
+L'istanza funziona sulla rete interna, ma alla data di dicembre 2026 nessuno la usa per lavorare. Questa pagina documenta la valutazione e l'installazione, non l'adozione dello strumento.

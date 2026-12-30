@@ -4,22 +4,50 @@
 
 **Periodo**: 08/2026 - in corso
 
-**Ruolo**: IT Manager, ideatore e sviluppatore unico
+**Ruolo**: Head of IT, ideatore e sviluppatore unico
 
 **Tecnologie**: Python, openpyxl, python-docx, pypdf, pytest, TF-IDF in Python puro, modello di embedding bge-m3 e modello linguistico locale su GPU, JSON e JSONL, PowerShell e Bash
 
-## Contesto
+## Le stesse domande, scritte ogni volta in modo diverso
 
-Nella qualifica fornitori i clienti inviano questionari di sicurezza e privacy e documenti contrattuali da compilare: questionari in Excel, checklist in Word sul trattamento dei dati per conto del cliente, nomine, moduli per la notifica delle violazioni. Le domande si ripetono da un cliente all'altro con formulazioni diverse, e ogni risposta va data in modo coerente con quelle già fornite e con la postura di sicurezza reale dell'azienda.
+Nella qualifica fornitori arrivano questionari in Excel, checklist in Word sul trattamento dei dati, nomine, moduli per la notifica delle violazioni. Le domande si somigliano da un documento all'altro ma la formulazione cambia, e due risposte diverse alla stessa domanda sono peggio di una risposta lenta. Ogni risposta deve essere coerente con quelle già date e con quello che l'azienda fa davvero.
 
-## Cosa è stato fatto
+## Dal documento ricevuto alla bozza
 
-Una pipeline in Python che riconosce da sola la struttura del documento ricevuto, Excel o Word, cerca le risposte in una base di conoscenza di coppie domanda-risposta e produce una bozza compilata che conserva formattazione, stili e celle del file originale; le risposte validate tornano poi nella base di conoscenza. Il motore di corrispondenza fra domande è scritto in Python puro, e le dipendenze di esecuzione sono ridotte alle tre librerie per leggere e scrivere i formati d'ufficio. Nel ramo Word la risposta si associa alla posizione nella tabella e non al numero visibile della domanda, perché dopo un salto di numerazione le risposte scivolerebbero tutte di un posto senza alcun errore visibile.
+```mermaid
+flowchart TD
+    A["Documento ricevuto, Excel o Word"] --> B["Riconoscimento della struttura"]
+    B --> C["Ricerca nella base di risposte"]
+    K["Coppie domanda-risposta"] --> C
+    C --> D["Bozza nel file originale"]
+    P["Corpus dei documenti aziendali"] --> Q["Filtro di riservatezza"]
+    Q --> R["Lettura locale e indice semantico"]
+    R --> S["Prove con citazione alla lettera"]
+    D --> V["Revisione umana"]
+    S --> V
+    V --> K
+```
 
-Da novembre il progetto è diventato un impianto documentale più ampio del compilatore. Ho aggiunto un corpus dei documenti tecnici e organizzativi dell'azienda, circa 5.600 documenti al 19 novembre 2026, letto in locale con un modello su GPU (lettura ancora in corso al 20 novembre) e indicizzato con una ricerca semantica: accanto a ogni risposta il revisore trova le prove tratte dal corpus, con la citazione che si deve ritrovare alla lettera nel documento da cui proviene, perché un'affermazione dichiarata a un cliente deve risalire a ciò che la sostiene. Il corpus passa prima da un filtro di riservatezza che oscura i dati sensibili. Ho aggiunto un generatore che porta un contenuto a un documento impaginato con lo stile aziendale, esportabile in Word e in PDF.
+La pipeline riconosce da sola la struttura del file, cerca le risposte in una base di coppie domanda-risposta e scrive una bozza dentro il documento originale, di cui restano formattazione, stili e celle. Le risposte validate da chi rivede tornano nella base, che cresce solo con testo approvato.
 
-Codice e dati sono separati per costruzione: il repository contiene solo l'impianto, mentre la base di conoscenza e i documenti dei clienti stanno fuori, in una radice dichiarata nella configurazione locale, e controlli automatici verificano che nessun contenuto di un cliente e nessun dato del perimetro aziendale entri nei file versionati. Le prove girano su documenti inventati.
+La corrispondenza fra domande è un TF-IDF scritto in Python puro: pesa di più le parole rare, quindi «subresponsabile» conta e «azienda» quasi niente. A differenza di un modello linguistico, a parità di domanda dà sempre lo stesso risultato, e quando propone una risposta sbagliata si vede quali parole l'hanno portato lì. Le dipendenze di esecuzione sono tre, le librerie che leggono e scrivono i formati d'ufficio.
 
-## Risultato
+## Il numero della domanda non è un indirizzo
 
-La compilazione di un questionario parte da una bozza coerente con le risposte già date e corredata di prove, invece che da un foglio vuoto. Il ramo Excel è in uso. Una checklist Word reale è stata trattata con la struttura riconosciuta e 29 risposte consegnate; la revisione umana completa di quel risultato è la verifica ancora da fare prima di considerare chiuso il ramo Word. Il progetto è mio dall'ideazione.
+Nelle checklist Word le domande sono numerate, e il numero sembra la chiave naturale a cui agganciare la risposta. Se però la numerazione fa un salto, da 11 a 13, tutte le risposte successive scivolano di un posto. Il documento resta ordinato e plausibile, nessun errore compare, e ogni risposta sta sotto la domanda sbagliata. Per questo la risposta si associa alla posizione nella tabella, e il numero visibile non lo guarda nessuno.
+
+## Le prove accanto alle risposte
+
+Da novembre il progetto è diventato un impianto documentale più ampio. Un'affermazione dichiarata a un cliente deve risalire a ciò che la sostiene, quindi ho aggiunto un corpus dei documenti tecnici e organizzativi, circa 5.600 al 19 novembre 2026. Un filtro di riservatezza oscura prima i dati sensibili, poi il corpus viene letto da un modello linguistico in locale, su GPU, e indicizzato per significato con bge-m3.
+
+Accanto a ogni risposta il revisore trova le prove tratte dal corpus. Ciascuna porta una citazione, che si deve ritrovare alla lettera nel documento di provenienza. È un controllo che un programma sa fare con un confronto di stringhe, e intercetta il difetto tipico di un modello linguistico, la citazione verosimile che nessuno ha mai scritto. I due motori restano così al loro posto: quello lessicale propone le risposte già approvate, quello semantico trova i documenti, e la decisione è di chi rivede.
+
+Un generatore, infine, porta un contenuto in un documento impaginato con lo stile aziendale, esportabile in Word e in PDF.
+
+## Codice da una parte, dati dall'altra
+
+Il repository contiene soltanto l'impianto. La base di conoscenza e i documenti ricevuti stanno fuori, in una radice dichiarata nella configurazione locale, e controlli automatici verificano che nessun contenuto altrui e nessun dato aziendale entri nei file versionati. Ne discende che le prove in pytest girano su documenti inventati. Costa un po' di lavoro costruirli, ma un caso difficile, come il salto di numerazione, si scrive apposta invece di aspettare che capiti.
+
+## Stato
+
+Il ramo Excel è in uso. Il ramo Word è stato provato su una checklist reale, e lo considererò chiuso quando la revisione umana di quel risultato sarà completa. Quello che lo strumento consegna è una bozza, e il passo successivo è la revisione di una persona.

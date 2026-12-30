@@ -7,32 +7,51 @@
 
 **Periodo**: 10/2024 - in corso
 
-**Ruolo**: IT Manager del progetto; dal 2026 anche sviluppo, sicurezza, rilascio e decisioni architetturali
+**Ruolo**: Head of IT del progetto; dal 2026 anche sviluppo, sicurezza, rilascio e decisioni architetturali
 
 **Tecnologie**: Next.js (App Router), React, TypeScript strict, Prisma su MariaDB, Zod, JWT su cookie httpOnly, Tailwind CSS, MJML e SMTP per le email transazionali, upload in streaming, Jest, pnpm workspace, Node.js, PM2, Nginx e systemd su VPS; backend Python FastAPI separato per analisi e stima
 
-## Contesto
+## Il percorso di un incarico
 
-Il servizio di traduzione rivolto ai clienti aveva bisogno di un portale SaaS proprio: il cliente carica i documenti, riceve una stima in crediti, avvia l'incarico e ne segue lo stato, senza passare da una richiesta manuale. Il portale dialoga con il sistema di gestione dei progetti di traduzione, con un backend di analisi e stima e con il gestionale aziendale.
+Prima del portale il cliente passava da una richiesta manuale. Oggi carica i documenti, riceve una stima in crediti, avvia l'incarico e ne segue lo stato dalla stessa interfaccia. Dietro quella sequenza il portale dialoga con altri sistemi: la gestione dei progetti di traduzione e un backend Python che fa analisi e stima. Un terzo collegamento, quello con il gestionale aziendale, è stato progettato e poi sospeso.
+
+```mermaid
+flowchart TD
+    C["Cliente nel browser"] --> R["Rotte: validano e autorizzano"]
+    R --> S["Servizi: ruoli e visibilità dei dati"]
+    A["Composition root, uno per richiesta"] --> S
+    S --> D["core: dominio senza framework"]
+    S --> I["infra: implementazioni"]
+    I --> M["MariaDB via Prisma"]
+    I --> T["Gestione progetti di traduzione"]
+    I --> E["Backend Python di stima"]
+    I -.-> G["Gestionale: sospeso"]
+```
 
 ## Come è fatto
 
-Il portale è un prodotto di squadra. L'impianto applicativo è del resto del team, che scrive la maggior parte del codice: un'architettura a livelli orientata al dominio, con il dominio indipendente dal framework (`core`), le implementazioni verso database e servizi esterni (`infra`) e rotte sottili che si limitano a validare, autorizzare e chiamare un servizio (`app`). Un composition root unico assembla i servizi per ogni richiesta e istanzia in modo lazy le integrazioni lente. Le regole di visibilità dei dati stanno nel livello di servizio e non nelle rotte, con cinque ruoli, dal cliente al super-amministratore. Il concetto di "consumer" unifica clienti privati, aziende e team, e la fatturazione funziona a crediti prepagati di due tipi.
+Il portale è un prodotto di squadra, e l'architettura a livelli descritta qui è quella del team. Il dominio sta in `core` e non conosce Next.js; le implementazioni verso il database e i servizi esterni stanno in `infra`; le rotte in `app` validano l'ingresso, autorizzano e chiamano un servizio. Un solo composition root assembla i servizi a ogni richiesta e crea le integrazioni lente soltanto quando qualcuno le usa, così una pagina che legge dal database non aspetta il collegamento con un sistema esterno.
 
-## Il mio contributo
+I ruoli sono cinque, dal cliente al super-amministratore, e le regole su chi vede che cosa stanno nel livello di servizio. La posizione conta: lo stesso dato si raggiunge da più rotte, e una regola ripetuta in ciascuna prima o poi diverge. Clienti privati, aziende e team sono ricondotti a un unico concetto, il «consumer», che possiede crediti prepagati di due tipi. Chi scrive la fatturazione lavora quindi su una sola entità e non su tre casi.
 
-Seguo il progetto come IT Manager dal suo avvio. Dal 2026 lavoro anche sul codice e sulle scelte di progetto, in cinque aree.
+## L'integrazione con il gestionale, progettata e sospesa
 
-**Integrazione con il gestionale (2026-05 - 2026-07).** Ho esteso lo schema a porte e adattatori introdotto per il gestionale e ho preso le decisioni di dominio che lo reggono, ciascuna registrata come ADR: l'addebito dei crediti sull'utente con la fatturazione sull'azienda, l'ordine di vendita solo per i servizi premium e in bozza, la guardia contro il doppio avvio di un incarico e l'annullo con rimborso, il tracciamento del riferimento d'ordine sulle transazioni di credito senza entità nuove. L'integrazione non è mai andata in produzione: dopo il ritiro dall'ambiente di collaudo l'ho sospesa con una decisione esplicita, perché il modello di fatturazione andava prima consolidato.
+Fra maggio e luglio 2026 ho esteso al gestionale lo schema a porte e adattatori già presente e ho deciso le regole di dominio, ciascuna registrata in un ADR. I crediti si scalano all'utente che avvia l'incarico, mentre la fattura va alla sua azienda. L'ordine di vendita nasce solo per i servizi premium, e nasce in bozza. Una guardia impedisce di avviare due volte lo stesso incarico, e l'annullo restituisce i crediti. Il riferimento dell'ordine sta sulle transazioni di credito già esistenti, senza un'entità nuova da tenere allineata.
 
-**Calcolo e integrazione con il backend di stima.** Ho fissato la regola per cui l'analisi preliminare di un progetto si fa una volta sola sul sorgente e non a ogni lingua, con le prove che confrontano il calcolo con il foglio di logica aziendale. Sul backend Python ho progettato il controllo d'accesso come middleware globale, così che ogni richiesta in ingresso passi da un unico punto, e ho separato i token per chiamate, callback e avanzamento, ognuno con il proprio ambito.
+Quel codice non è mai andato in produzione. È stato ritirato dall'ambiente di collaudo e ho scelto di tenerlo sospeso finché il modello di fatturazione non è consolidato: collegare un gestionale a regole che stanno ancora cambiando significa riscrivere l'integrazione a ogni cambiamento.
 
-**Sicurezza e manutenzione in produzione (2026-10 - oggi).** Lavoro sulla sicurezza e sulla manutenzione in produzione: controlli d'accesso, limiti di frequenza, aggiornamento delle dipendenze, rilascio ripetibile.
+## La stima e l'accesso al backend
 
-**Rilascio.** Un rilascio ripetibile, con sonde in sola lettura che verificano lo stato del server prima e dopo.
+L'analisi preliminare di un progetto lavora sul documento sorgente, che è lo stesso per tutte le lingue di arrivo. Ho quindi fissato la regola che si faccia una volta sola per progetto, e l'ho legata a prove che confrontano il risultato del calcolo con il foglio di logica usato in azienda. Il foglio resta il riferimento, il codice deve dare gli stessi numeri.
 
-**Governo del progetto.** Ho introdotto il sistema di documentazione con ADR, schede tecniche e memoria versionata, poi adottato dal team, e la scheda degli obblighi esterni che collega il prodotto all'AI Act, a ISO/IEC 42001 e a NIS2.
+Sul backend Python ho progettato il controllo d'accesso come middleware globale. Una rotta aggiunta domani è coperta senza che chi la scrive debba ricordarsene, cosa che un controllo dichiarato rotta per rotta non dà. I token sono separati per le chiamate del portale, per le callback e per gli aggiornamenti di avanzamento, ognuno con il proprio ambito.
 
-## Risultato
+## Esercizio, rilascio e documentazione
 
-Un portale self-service in produzione su [scenia.it](https://scenia.it/), con cui i clienti aziendali caricano i documenti, ricevono una stima in crediti e avviano l'incarico. Oggi il mio lavoro sul prodotto è soprattutto di sicurezza, manutenzione e rilascio; l'integrazione con il gestionale resta sospesa.
+Il portale gira su una VPS con Nginx, PM2 e systemd. Da ottobre 2026 mi occupo della sua manutenzione in produzione: controlli d'accesso, limiti di frequenza, aggiornamento delle dipendenze. Il rilascio segue una procedura ripetibile, con sonde in sola lettura che fotografano lo stato del server prima e dopo; siccome non scrivono nulla, si possono lanciare anche senza un rilascio in corso.
+
+Ho introdotto nel progetto un sistema di documentazione versionato insieme al codice, fatto di ADR, schede tecniche e memoria di lavoro. Ne fa parte una scheda degli obblighi esterni, che collega le parti del prodotto all'AI Act, a ISO/IEC 42001 e a NIS2.
+
+## Stato a dicembre 2026
+
+Il portale è in produzione su [scenia.it](https://scenia.it/). Il mio lavoro riguarda soprattutto sicurezza, manutenzione e rilascio. L'integrazione con il gestionale resta sospesa e non ha una data di ripresa.

@@ -4,22 +4,43 @@
 
 **Period**: 10/2024 - ongoing
 
-**Role**: IT Manager, script developer, client of the new backup destination on a NAS
+**Role**: Head of IT, script developer, client of the new backup destination on a NAS
 
 **Technologies**: PowerShell, AutoHotkey, Windows Task Scheduler, Python, spaCy, NLTK, openpyxl, network share
 
-## Context
+## Before and after translation
 
-The work of project managers and translators goes through tools that do not always expose a programmable interface, and through material that has to be prepared before translation: downloaded websites, PDFs, XML files, Word and Excel documents. Part of these operations was repeated by hand for every project, and the backup of translation memories has been automated.
+A downloaded website, a PDF, an XML file exported from some other program: material sent for translation is rarely ready for the translation tool, and the tools of the trade do not always accept orders from a program. These automations work at both ends. One group of Python scripts prepares the texts and puts them back together after translation; a second group, in PowerShell and AutoHotkey, exports the translation memories for backup.
 
-## What was done
+```mermaid
+flowchart TD
+    A["Windows scheduled task"] --> P["PowerShell script"]
+    P --> D["Dated folder"]
+    P --> X["Configuration file: new path"]
+    P --> K["AutoHotkey"]
+    P --> R["Log and retention in days"]
+    K --> E["Vendor's export tool"]
+    X --> E
+    E --> D
+    D -.-> N["Company NAS: planned"]
+```
 
-Two groups of tools. The first, from October 2024 to September 2025, is a collection of about twenty Python scripts to prepare material for translation: text extraction from HTML, PDF, XML, Word and Excel, splitting of large Excel files, sampling down a translation memory, n-gram extraction with spaCy and NLTK to spot recurring terminology, detection of overlong lines, and flows that extract the text into a skeleton with numbered placeholders and put it back after translation, with check counts before and after. The extraction and conversion scripts and the skeleton flow are mine; one folder of scripts and part of the documentation come from other team members.
+## The skeleton with placeholders
 
-The second, from November 2025, is the daily backup of translation memories from the CAT tool's sharing server: a PowerShell script creates the dated folder, rewrites the destination path in the job configuration file, drives the vendor's export tool with AutoHotkey, since it has no programmable interface, writes a rotating log, applies a retention policy in days and runs as a scheduled task; a configuration test checks the prerequisites before scheduling. It is four files of about thirteen hundred lines, and I had to adapt them to the real structure of the tool's configuration file, which differed from what I had assumed at first.
+The collection holds about twenty scripts, written between October 2024 and September 2025 for actual projects, and it is a team effort. My share includes text extraction from HTML, PDF, XML, Word and Excel, the conversions, and the skeleton flow, which is the most interesting piece.
 
-The automatic daily backup of translation memories was built, and the flow is now being moved to a new network destination: a company NAS with restricted access and encrypted transport. The code for the new export is a contractor's and has not been integrated yet.
+The problem is to hand back a file identical to the original in everything but its sentences. The script pulls out the text and leaves a numbered placeholder where it was: the result is a skeleton, which nobody touches, and a list of sentences to translate. Once the translation is done, each sentence goes back to its number. The risk is that a line gets lost or split along the way, because from that point on every sentence would land in the wrong place, in a file that opens without errors. That is why the flow counts the items before and after, and the two numbers have to match.
 
-## Outcome
+The other scripts deal with smaller nuisances: splitting an Excel file that is too large, sampling down a translation memory, finding lines over the allowed length. One extracts n-grams with spaCy and NLTK, to see which expressions recur in a text and agree on terminology before starting.
 
-Translation memories have an automatic daily backup with controlled retention; moving that flow to a new destination is the open work. The material preparation scripts were used in the 2024 and 2025 projects and are no longer being developed.
+## Driving a program that was not meant to be driven
+
+Translation memories live on the CAT tool's sharing server, and the vendor's program for exporting them has a graphical interface only. In November 2025 I built the automation around that program. The PowerShell script creates the dated folder, rewrites the destination path in the job configuration file and then hands over to AutoHotkey, which presses the buttons in place of a person. The script also keeps a log, which rotates as it grows, and deletes the copies older than the set number of retention days.
+
+Driving a window is the least solid of the conceivable solutions: one update that moves a button is enough to break it. I chose it because the export tool offers no programmable interface, and I tried to shrink the fragile part. Everything that can be done outside the window, meaning folders, paths, log and cleanup, is done by PowerShell; AutoHotkey is left with launching the export. A separate test checks the prerequisites before the job is scheduled.
+
+The real snag was the configuration file. I had written the first version from an assumption about its structure, and the actual one was different: the part that rewrites the path was adapted after opening the file and reading it. In all there are four files, about thirteen hundred lines.
+
+## Status in December 2026
+
+The export flow was built and now has to move to a new destination, a company NAS with restricted access and encrypted transport, for which I am the internal client. The code for the new export has not been integrated yet. The preparation scripts served the projects of 2024 and 2025 and are no longer being developed.

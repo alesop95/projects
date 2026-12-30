@@ -4,20 +4,39 @@
 
 **Period**: 11/2024 - ongoing
 
-**Role**: IT Manager: takeover of an application already in place, deployment on a virtual machine, rewrite of the conversion, test and production environments, hardening of the machine
+**Role**: Head of IT: takeover of an application already in place, deployment on a virtual machine, rewrite of the conversion, test and production environments, hardening of the machine
 
 **Technologies**: React with Material UI, Python with Flask, XML-RPC to an open-source ERP, openpyxl, nginx, systemd, Ubuntu on Proxmox VE
 
-## Context
+## The report the ERP does not produce
 
-A monthly invoicing report was needed that the ERP does not produce on its own: the data required, namely quantities and rates for each order, sit on the order lines rather than on the order header, and rebuilding them by hand every month was slow and error-prone.
+A monthly invoicing report was needed, with quantities and rates for every order. In the ERP those figures sit on the order lines rather than on the order header, so no standard list returns them in the required form, and rebuilding them by hand each month was slow and error-prone. An application already existed, but it ran on a single workstation. I took it over, moved it to an internal virtual machine and later rewrote its conversion.
 
-## What was done
+## How it works today
 
-The starting application already existed; I took it over and put it into service on an internal virtual machine, whereas it previously ran on a single workstation. The React frontend and the Python Flask backend take the reference period, read the matching order lines from the ERP over XML-RPC and return the file to be delivered.
+```mermaid
+flowchart TD
+    U["Operator's browser"] --> N["nginx"]
+    N --> R["Static React build"]
+    N --> F["Flask API"]
+    F --> S["Session cache"]
+    S -->|"XML-RPC"| G["ERP"]
+    F --> X["Client's sheet, filled in"]
+    X --> C["Control sheet"]
+```
 
-I set up the release with nginx as a reverse proxy: it serves the static frontend build and forwards the application routes to the backend, which is now API-only. The environments are separate: production starts from the main branch, staging from a development branch with a dedicated backend, and the code reaches the machine through a Git pull. I added a cache on the ERP connection session, which cut conversion times by more than half.
+The operator enters the reference period, the backend reads the matching order lines from the ERP and returns the file to be delivered. With nginx in front, Flask no longer deals with pages: nginx serves the frontend build and forwards only the application routes to the backend, and each part can be updated without touching the other.
 
-I then rewrote the conversion. Before, the operator rebuilt the final file by hand from an intermediate export; now the application writes the values in place on the client's summary sheet, preserving formulas and structure, and directly produces the deliverable file with a control sheet that lists every value changed. I worked out the logic by comparing real pairs of starting and delivered files.
+The slow part was the connection to the ERP. Caching the session, instead of opening a new one on each request, cut conversion times by more than half.
 
-I cleaned up the repository and reduced the dependencies. I hardened the machine with documented, reversible interventions.
+Production starts from the main branch, staging from a development branch with its own backend, so a trial never goes through the process the operators are using. The code reaches the machine through a Git pull.
+
+## The rewritten conversion
+
+The operator used to rebuild the final file by hand from an intermediate export. The application now writes the values in place, inside the client's summary sheet. Generating a new sheet would have been easier to code, but it would have lost the formulas and the structure the client expects to find.
+
+I worked out the filling rules by comparing real pairs of starting and delivered files. Logic inferred from examples can go wrong on a case the examples did not contain. So the file comes out with a control sheet listing every value changed, so that whoever delivers it can check it without redoing the work.
+
+## Status as of December 2026
+
+The application is in service and directly produces the deliverable file. I cleaned up the repository, reduced the dependencies and hardened the machine with documented, reversible interventions.

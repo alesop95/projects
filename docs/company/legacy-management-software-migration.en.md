@@ -4,18 +4,32 @@
 
 **Period**: 02/2026 - ongoing
 
-**Role**: IT Manager, systems administrator
+**Role**: Head of IT, systems administrator
 
 **Technologies**: Ubuntu 24.04 LTS, Docker, separate containers for production and testing, relational database (MariaDB), Proxmox VE
 
-## Context
+## An archive that has to stay readable
 
-A historical management system, now used as a consultation archive: it is consulted internally for historical data. It was hosted inside the company's virtualized infrastructure.
+A legacy management system now serves internally as a consultation archive. The application lived in the company's virtualized infrastructure and had to move to a supported operating system.
 
-## What was done
+## Two instances on one machine
 
-The software was rebuilt on a supported system, a new Ubuntu 24.04 LTS virtual machine on the Proxmox infrastructure, with the application and its database in containers. The same machine runs two independent instances, one for production and one for testing, each with its own database, so that changes can be tried out before touching the archive users consult. The migration was led as IT Manager, with contributions from the team.
+```mermaid
+flowchart TD
+    V["Ubuntu 24.04 LTS VM on Proxmox"] --> E["Production instance"]
+    V --> C["Test instance"]
+    E --> A1["Application container"]
+    A1 --> D1["MariaDB container"]
+    C --> A2["Application container"]
+    A2 --> D2["MariaDB container"]
+```
 
-## Result
+The software was rebuilt on a new virtual machine, with the application and its MariaDB database in containers. The container keeps the old application together with the versions it depends on, while the system underneath can be updated without inheriting those constraints.
 
-The historical data can be consulted from an instance running on a supported operating system, with a testing environment separate from production.
+Production and testing each have their own database. With a shared one, a trial could have altered the archive users consult; this way a change is tried first on separate data. The two instances do share the machine, though, and a reboot stops both.
+
+I led the migration as Head of IT, with contributions from the team.
+
+## Status as of December 2026
+
+The historical data are consulted from an instance running on a supported operating system. The project is still ongoing.

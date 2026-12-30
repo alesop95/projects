@@ -4,8 +4,16 @@
 
 **Rol**: apoyo y estudio bibliográfico, no autor del examen
 
-**Contexto**: proyecto de la asignatura universitaria de la UNIVPM [Multirate DSP and Adaptive Filterbanks](https://guide.univpm.it/af.php?af=113475) (curso académico 2020/2021).
+**Contexto**: proyecto para la asignatura [Multirate Digital Signal Processing and Adaptive Filter Banks](https://guide.univpm.it/af.php?af=113475) de la Università Politecnica delle Marche, curso académico 2020/2021
 
-## Qué se hizo
+**Tecnologías**: MATLAB, C++
 
-El proyecto analiza dispositivos no lineales (distorsión, overdrive) aplicados a altavoces de guitarra, con algoritmos en MATLAB/C++ basados en series de Volterra y en técnicas de barrido exponencial (exponential sweep) para la caracterización del sistema. La investigación final y la memoria del examen las realizó un compañero de curso, que fue quien se presentó al examen; la contribución documentada aquí fue de apoyo, en el estudio bibliográfico y en la ayuda con la implementación, no la conducción autónoma del proyecto.
+## De qué trataba
+
+En un dispositivo no lineal la salida no crece en proporción a la entrada. En un altavoz de guitarra, donde la distorsión y el overdrive forman parte del sonido, una respuesta en frecuencia normal cuenta solo una parte del comportamiento, y el proyecto buscaba una descripción más completa.
+
+El método combinaba una medida y un modelo. La medida usa un barrido exponencial, una señal que recorre las frecuencias de graves a agudos y con la que se puede separar la respuesta lineal de los armónicos que crea la distorsión. El modelo es la serie de Volterra, que añade a la respuesta al impulso un término por cada orden de no linealidad. Los algoritmos estaban escritos en MATLAB y C++.
+
+## Qué hice yo
+
+La investigación final y la memoria son de un compañero de curso, que fue quien se presentó al examen. Yo trabajé en el estudio bibliográfico y ayudé con la implementación, sin dirigir el proyecto. Por eso esta página describe el método y no recoge resultados.

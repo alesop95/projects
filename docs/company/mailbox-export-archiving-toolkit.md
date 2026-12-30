@@ -4,20 +4,47 @@
 
 **Periodo**: 06/2026, concluso
 
-**Ruolo**: IT Manager, sistemista
+**Ruolo**: Head of IT, sistemista
 
-**Tecnologie**: PowerShell 5.1 e 7, Exchange Online PowerShell, Microsoft Graph (verifica della licenza in sola lettura), Outlook classico (automazione COM), file PST, SHA-256, percorsi di rete UNC
+**Tecnologie**: PowerShell, Exchange Online PowerShell, Microsoft Graph (verifica della licenza in sola lettura), Outlook classico (automazione COM), file PST, SHA-256, percorsi di rete UNC
 
-## Contesto
+## Che cosa serviva
 
-Due caselle di posta condivise avevano l'archivio online pieno. Prima di liberare spazio serviva una copia statica e verificata dell'intero contenuto, casella primaria e archivio, su un archivio di rete.
+Due caselle di posta condivise avevano l'archivio online pieno. Per liberare spazio bisogna cancellare, e prima di cancellare serve una copia statica dell'intero contenuto, casella primaria e archivio, di cui si possa dire con certezza che è completa. Il lavoro sta quasi tutto in quella certezza.
 
-## Cosa è stato fatto
+## La strada prevista e quella percorsa
 
-Ho verificato lo stato delle caselle in sola lettura e ho scelto il metodo. Quello previsto era l'export lato server tramite eDiscovery, ma il metodo lato server non era praticabile con la licenza disponibile, quindi ho esportato dal client: lo ha confermato una verifica della licenza in sola lettura. Ho eseguito l'export da Outlook classico, spezzando per intervallo di date le cartelle più grandi, perché i flussi lunghi dall'archivio online si interrompevano, e gestendo gli errori dell'automazione COM e i file temporanei. La completezza l'ho provata contando gli elementi di ogni file esportato cartella per cartella e confrontandoli con i conteggi lato server, al netto degli elementi non esportabili, dato che il peso di un file fermo non prova che l'export sia finito. I file sono stati copiati sull'archivio di rete con verifica SHA-256.
+Il metodo previsto era l'export lato server tramite eDiscovery: si lancia la richiesta e il servizio prepara i file, senza passare dal computer di nessuno. Una verifica in sola lettura della licenza ha confermato che con quella disponibile non era praticabile. Ho quindi esportato dal client, con Outlook classico pilotato via COM, che è più lento e più fragile ma produce gli stessi file PST.
 
-Gli script PowerShell sono idempotenti, parametrici e separati per responsabilità, e si limitano a leggere ed esportare: nessuno cancella o svuota caselle. La cancellazione è una fase separata, descritta in una guida a parte da autorizzare. In seguito ho documentato la conformità al GDPR dell'operazione e ho ricavato dalla procedura una skill riusabile, con la relativa verifica di conformità.
+La fragilità si è vista sulle cartelle grandi. I flussi lunghi dall'archivio online si interrompevano, e ho spezzato quelle cartelle per intervallo di date: se cade una tranche si rifà quella, non l'intera cartella. L'automazione COM ha portato i suoi problemi, errori di avvio e file temporanei da ripulire, che gli script gestiscono.
 
-## Risultato
+```mermaid
+flowchart TD
+    A["Stato delle caselle in sola lettura"] --> B{"Export lato server praticabile?"}
+    B -->|"no, per la licenza"| C["Export da Outlook classico"]
+    C --> D["Cartelle grandi divise per date"]
+    D --> E["File PST"]
+    E --> F{"Conteggi uguali per cartella?"}
+    G["Conteggi lato server"] --> F
+    F -->|"no"| C
+    F -->|"sì"| H["Copia in rete con SHA-256"]
+    H --> I["Svuotamento: fase separata e manuale"]
+```
 
-Il contenuto delle due caselle è archiviato su rete con conteggi coincidenti per cartella e checksum verificati, e il runbook e gli script sono riusabili su altre caselle. Lo svuotamento è una fase separata, manuale.
+## Come si sa che è finito
+
+Un file PST che ha smesso di crescere sembra completo. Può esserlo, oppure l'export si è fermato a metà e ha lasciato un file stabile e apribile, a cui manca una parte della posta. Il peso quindi non prova niente.
+
+La prova l'ho cercata nei conteggi. Per ogni file ho contato gli elementi cartella per cartella e li ho confrontati con quelli dichiarati dal server, togliendo gli elementi che non si possono esportare. Il confronto per cartella dice anche dove manca qualcosa, mentre un totale unico direbbe soltanto che manca, e basterebbe qualche elemento non esportabile per farlo sembrare sbagliato quando è giusto.
+
+La copia verso l'archivio di rete ha una verifica diversa, perché diverso è il rischio: lì il file è già completo e può soltanto rovinarsi nel trasferimento. Basta confrontare l'impronta SHA-256 prima e dopo.
+
+## Gli script non cancellano
+
+Gli script PowerShell sono parametrici, separati per responsabilità e idempotenti, cioè si possono rilanciare dopo un'interruzione senza fare danni. Leggono ed esportano, e nessuno di loro sa svuotare una casella. La cancellazione è una fase a parte, manuale, descritta in una guida che richiede un'autorizzazione propria. Tenerla fuori dal codice toglie di mezzo l'errore peggiore, cioè un parametro sbagliato che cancella invece di copiare.
+
+Una casella di posta contiene dati personali di chi ci ha scritto, quindi dopo l'export ho documentato anche la conformità dell'operazione al GDPR. Dalla procedura ho ricavato una skill riusabile, con la relativa verifica di conformità.
+
+## Esito
+
+L'export si è concluso a giugno 2026 con i conteggi coincidenti per cartella e le impronte verificate dopo la copia. Il runbook e gli script si possono usare su altre caselle cambiando i parametri.

@@ -1,9 +1,11 @@
-# EOLO tv spot
+# EOLO TV commercial
 
 **Period**: 09/2019 - 12/2019
 
 **Role**: sound design and audio post-production
 
-## What was done
+**Context**: music production course at Politecnico di Milano
 
-Academic project for the music production course at Politecnico di Milano, from September to December 2019: sound design and audio post-production of a TV commercial (EOLO). [Video of the commercial](https://drive.proton.me/urls/TYRNWAFCW0#FA9w8CgUMvtG).
+## What I did
+
+For the course I handled the sound design and audio post-production of a thirty-second TV commercial for the Italian internet provider EOLO. It was coursework, not a job commissioned by the company. You can hear the result in the [video of the commercial](https://drive.proton.me/urls/TYRNWAFCW0#FA9w8CgUMvtG).

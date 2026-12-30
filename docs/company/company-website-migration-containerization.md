@@ -4,28 +4,48 @@
 
 **Periodo**: 07/2026 - in corso
 
-**Ruolo**: IT Manager e co-autore: infrastruttura, ambienti, rilascio e sicurezza; traduzione del sito in sviluppo
+**Ruolo**: Head of IT e co-autore: infrastruttura, ambienti, rilascio e sicurezza; traduzione del sito in sviluppo
 
 **Tecnologie**: Next.js, Payload CMS, PostgreSQL, TypeScript, Docker, Caddy, Proxmox VE, Microsoft Graph, Vitest, Playwright, WordPress (sito di partenza)
 
-## Contesto
+## Da un hosting esterno a uno stack proprio
 
-Il sito aziendale, [intrawelt.com](https://intrawelt.com/), girava su WordPress presso un hosting esterno. L'azienda ha deciso di riportarlo sotto il proprio controllo e poi di ricostruirlo su uno stack proprio. È un lavoro a più mani: il codice applicativo è in gran parte del team di sviluppo, io sono co-autore e conduco tutto ciò che sta fra il codice e la produzione.
+Il sito aziendale, [intrawelt.com](https://intrawelt.com/), girava su WordPress presso un hosting esterno. L'azienda ha deciso di riportarlo sotto il proprio controllo e poi di ricostruirlo. Il lavoro è a più mani: il codice applicativo, Next.js con Payload CMS, è in gran parte del team di sviluppo; io sono co-autore e conduco ciò che sta fra il codice e la produzione.
 
-## Cosa ho fatto
+Il primo passo è stato portare il sito WordPress com'era su una macchina virtuale interna, in contenitori separati per web server, database e reverse proxy. Quella copia è servita da riferimento per migrare i contenuti: si poteva confrontare pagina per pagina senza dipendere dall'hosting che si stava lasciando.
 
-**Migrazione.** Ho portato il sito WordPress 1:1 dall'hosting esterno a una macchina virtuale interna, containerizzato con web server, database e reverse proxy separati. Quella copia resta in sola lettura come riferimento per migrare i contenuti.
+## Tre rami, tre macchine
 
-**Ambienti e rilascio.** Tre rami legati a tre macchine: rami di sviluppo per tema, staging come vetrina raggiungibile solo dalla LAN, produzione su un server cloud con Caddy davanti e l'immagine costruita sulla macchina di produzione. Ho aperto e unito le pull request di rilascio, compresa quella della messa in produzione, e dopo il lancio ho fissato la regola per cui ogni correzione si sviluppa e si prova su staging e va in produzione con una sola pull request.
+```mermaid
+flowchart TD
+    S["Rami di sviluppo per tema"] --> T["Staging, solo LAN"]
+    T -->|"una sola pull request"| M["Ramo di produzione"]
+    M --> I["Immagine costruita in produzione"]
+    I --> N["Next.js e Payload CMS"]
+    C["Caddy"] --> N
+    N --> D["PostgreSQL, solo interfaccia locale"]
+    N --> G["Microsoft Graph, posta dei moduli"]
+    N --> B["Salvataggio notturno"]
+```
 
-**Sicurezza.** Ho misurato che il firewall di sistema non protegge le porte pubblicate da Docker e ho legato il database alla sola interfaccia locale, con la verifica prima e dopo. Ho portato gli aggiornamenti di sicurezza dello stack (Next.js, React, sharp, Node) e ho reso l'immagine riproducibile fuori dalla macchina di sviluppo, con utente non privilegiato e nessun file di ambiente dentro.
+Lo staging è una vetrina raggiungibile solo dalla rete locale; la produzione sta su un server cloud, con Caddy davanti. L'immagine si costruisce direttamente sulla macchina di produzione. Ho aperto e unito le pull request di rilascio, compresa quella della messa in produzione. Dopo il lancio ho fissato una regola: ogni correzione si sviluppa e si prova su staging e va in produzione con una sola pull request. Il ramo di produzione racconta così che cosa è uscito e quando, senza commit intermedi da interpretare.
 
-**Posta, dati e salvataggi.** La posta dei moduli passa da Microsoft Graph con un permesso limitato a una sola casella e un certificato. La misura del traffico non riconosce il visitatore fra una visita e l'altra, i dati raccolti si conservano dodici mesi (la newsletter fino alla disiscrizione) e un salvataggio notturno gira in un contenitore dedicato verso lo storage di rete.
+## Quello che Docker fa al firewall
 
-**Traduzione del sito, in sviluppo.** Sto costruendo lo strumento che esporta e reimporta i testi in XLIFF, tiene lo stato di traduzione nel CMS e protegge i segnaposto dei testi fissi del codice.
+Docker scrive da sé le regole di rete per le porte che pubblica, e quelle regole vengono valutate prima del firewall di sistema. Una porta che il firewall dichiara chiusa può quindi rispondere. L'ho misurato invece di fidarmi della configurazione, e ho legato il database alla sola interfaccia locale, con la stessa verifica prima e dopo.
 
-**Metodo.** Il repository lavora con memoria versionata, registro delle decisioni, prove automatiche (Vitest e Playwright, su un database di prova separato) e agenti di IA sotto regole scritte, con commit e push sempre manuali. Le decisioni di infrastruttura del sito stanno nel progetto di rete che conduco.
+L'immagine si costruisce anche fuori dalla macchina di sviluppo, gira con un utente non privilegiato e non contiene file di ambiente. Ho portato anche aggiornamenti di sicurezza dello stack: Next.js, React, sharp e Node.
 
-## Risultato
+## Posta, dati e salvataggi
 
-Il nuovo sito è in produzione su intrawelt.com dal 16/11/2026, con rilasci successivi fino all'aggiornamento di sicurezza dell'11/12/2026. Oggi è servito in italiano; le altre lingue e lo strumento di traduzione arriveranno dopo.
+La posta dei moduli passa da Microsoft Graph, autenticata con un certificato e con un permesso limitato a una sola casella. Il permesso predefinito a livello di applicazione varrebbe per tutte le caselle dell'organizzazione, troppo per un modulo di contatto. Oggi la misura del traffico non riconosce il visitatore fra una visita e l'altra. I dati raccolti si conservano dodici mesi, quelli della newsletter fino alla disiscrizione, e il salvataggio notturno gira in un contenitore dedicato verso lo storage di rete.
+
+## La traduzione, in sviluppo
+
+Sto costruendo lo strumento che esporta i testi del sito in XLIFF, il formato di scambio dei programmi di traduzione, e li reimporta. Lo stato di traduzione resta nel CMS. La parte delicata sono i testi fissi del codice, che contengono segnaposto: se una traduzione ne altera uno la pagina si rompe, e lo strumento li protegge.
+
+## Metodo e stato a dicembre 2026
+
+Il repository ha memoria versionata, registro delle decisioni e prove automatiche con Vitest e Playwright su un database di prova separato. Gli agenti di IA lavorano sotto regole scritte, con commit e push sempre manuali. Le decisioni di infrastruttura stanno nel progetto di rete che conduco.
+
+Il nuovo sito è in produzione dal 16/11/2026, con altri rilasci fino a dicembre. È servito in italiano; le altre lingue e lo strumento di traduzione arriveranno dopo.

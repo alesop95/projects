@@ -4,18 +4,35 @@
 
 **Periodo**: 02/2025, concluido
 
-**Rol**: IT Manager, administrador de sistemas
+**Rol**: Head of IT, administrador de sistemas
 
-**Tecnologías**: Windows Server 2012 → Windows Server 2022, VMware vSphere → Proxmox VE, IIS, MariaDB, lectores biométricos de red, diagnóstico de red entre VLAN
+**Tecnologías**: Windows Server 2012 → Windows Server 2022, VMware vSphere → Proxmox VE, IIS, MariaDB, lectores de red, diagnóstico de red entre VLAN
 
-## Contexto
+## Dos problemas en el mismo mes
 
-El sistema de control de presencia y de accesos, dos lectores biométricos con su software de gestión en una máquina virtual Windows Server 2012, tenía que salir del antiguo host de virtualización, que se estaba sustituyendo por un nuevo servidor con Proxmox. Ese mismo mes el lector de entrada dejó de sincronizar los fichajes, mientras que el de salida, conectado al primero por una línea serie RS-485 en configuración maestro y esclavo, seguía funcionando.
+El sistema de control de presencia y de accesos, dos lectores con su software de gestión en una máquina virtual Windows Server 2012, tenía que salir del antiguo host de virtualización, sustituido por un servidor con Proxmox. Ese mismo mes el lector de entrada dejó de sincronizar los fichajes. El de salida, conectado al primero por una línea serie RS-485 en configuración maestro y esclavo, seguía funcionando.
 
-## Qué se hizo
+## El lector que no respondía
 
-El trabajo, desde el software y su configuración hasta la red y la migración de la máquina virtual y de los servicios, lo realizó el IT Manager; quedan fuera la actualización del firmware del nuevo lector, gestionada aparte, y el montaje en la pared, que hizo el electricista. El diagnóstico del lector descartó cables y switches y mostró un síntoma de segmentación: las respuestas llegaban desde la puerta de enlace de otra VLAN y no desde el dispositivo, porque el puesto de pruebas estaba en una red distinta de la del lector, sin enrutamiento entre ambas. Un restablecimiento de la configuración de red lo devolvió al funcionamiento durante un día; después la avería volvió de una forma que no se podía resolver por software y el lector se sustituyó por un equipo nuevo. Al trasladar directamente la máquina virtual al nuevo hipervisor, esta quedaba atrapada en un ciclo de reinicios, así que los servicios, es decir, la aplicación web en IIS y las bases de datos en MariaDB, se migraron a una nueva máquina Windows Server 2022 en lugar de recuperar la antigua.
+El diagnóstico descartó cables y switches. El dato importante era otro: a las pruebas respondía la puerta de enlace de otra VLAN y no el dispositivo, porque el puesto desde el que probaba estaba en una red distinta de la del lector, sin enrutamiento entre ambas. Respuesta había, pero llegaba de la dirección equivocada, y quien solo mira si el ping vuelve la habría dado por buena.
 
-## Resultado
+Un restablecimiento de la configuración de red devolvió el lector al funcionamiento durante un día. Después la avería volvió de una forma que no se podía resolver por software, y el lector se sustituyó.
 
-El control de presencia y de accesos funciona en Windows Server 2022 sobre la nueva infraestructura virtualizada, y el antiguo host se ha retirado del inventario. La migración se completó antes de que terminara febrero de 2025.
+## La máquina que no arrancaba
+
+```mermaid
+flowchart TD
+    A["VM Windows Server 2012 en vSphere"] --> B["Traslado directo a Proxmox"]
+    B --> C["Ciclo de reinicios"]
+    C --> D["Nueva VM Windows Server 2022"]
+    D --> E["Aplicación web en IIS"]
+    D --> F["Bases de datos en MariaDB"]
+```
+
+Trasladada tal cual al nuevo hipervisor, la máquina virtual se quedaba atrapada en un ciclo de reinicios. Recuperarla habría devuelto al servicio un sistema operativo de 2012. Preferí migrar los servicios, es decir, la aplicación web en IIS y las bases de datos en MariaDB, a una máquina nueva con Windows Server 2022.
+
+Me encargué del trabajo desde el software hasta la red y la migración. Quedan fuera la actualización del firmware del nuevo lector, gestionada aparte, y su montaje en la pared.
+
+## Cómo terminó
+
+La migración se completó antes de que terminara febrero de 2025. Presencia y accesos funcionan en Windows Server 2022 sobre la nueva infraestructura, y el antiguo host se ha retirado del inventario.

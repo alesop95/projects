@@ -562,9 +562,9 @@
         "es": "Diseñé un colector basado en el principio de que quien administra los sistemas no custodia la prueba de sus propios accesos. El proyecto está en curso y cada garantía que ofrecerá se declara una por una y se verifica mediante pruebas de aceptación."
       },
       "sec-data": {
-        "en": "I designed the integrity chain: log batches linked to RFC 3161 timestamps, verified, sealed and prepared for copying to a separate store that is read back (external custody not active yet). Tests include mutations introduced on purpose to check that the controls catch them.",
-        "it": "Ho progettato la catena di integrità: lotti di log legati a marche temporali RFC 3161, verificati, sigillati e predisposti alla copia su un deposito separato che viene riletto (custodia esterna non ancora attiva). Le prove includono mutazioni introdotte apposta per controllare che i controlli le rilevino.",
-        "es": "Diseñé la cadena de integridad: lotes de registros vinculados a sellos de tiempo RFC 3161, verificados, sellados y preparados para copiarse a un depósito separado que se vuelve a leer (custodia externa aún no activa). Las pruebas incluyen mutaciones introducidas a propósito para comprobar que los controles las detectan."
+        "en": "I designed the integrity chain: log batches linked to RFC 3161 timestamps, verified, sealed and prepared for copying to a separate store that is read back. Tests include mutations introduced on purpose to check that the controls catch them.",
+        "it": "Ho progettato la catena di integrità: lotti di log legati a marche temporali RFC 3161, verificati, sigillati e predisposti alla copia su un deposito separato che viene riletto. Le prove includono mutazioni introdotte apposta per controllare che i controlli le rilevino.",
+        "es": "Diseñé la cadena de integridad: lotes de registros vinculados a sellos de tiempo RFC 3161, verificados, sellados y preparados para copiarse a un depósito separado que se vuelve a leer. Las pruebas incluyen mutaciones introducidas a propósito para comprobar que los controles las detectan."
       },
       "ops-mon": {
         "en": "I wrote a central collector of administrators' access logs, split into collection, evidence and analysis, with RFC 3161 timestamps and sealed batches. Each guarantee is stated one by one.",
@@ -674,14 +674,14 @@
     },
     "company/it-asset-management-portal": {
       "sw-full": {
-        "en": "I designed and built it as product owner and sole full-stack developer: Fastify backend with runtime validation, React frontend, typed PostgreSQL schema, Keycloak sign-in and an append-only audit log. It is an internal pilot, not exposed outside.",
-        "it": "L'ho progettato e sviluppato come product owner e unico sviluppatore full-stack: backend Fastify con validazione a runtime, frontend React, schema PostgreSQL tipizzato, accesso con Keycloak e registro di audit append-only. È un pilota interno, non esposto all'esterno.",
-        "es": "Lo diseñé y desarrollé como product owner y único desarrollador full-stack: backend Fastify con validación en tiempo de ejecución, frontend React, esquema PostgreSQL tipado, acceso con Keycloak y registro de auditoría de solo añadir. Es un piloto interno, no expuesto al exterior."
+        "en": "I designed and built it as product owner and full-stack developer: Fastify backend with runtime validation, React frontend, typed PostgreSQL schema, Keycloak sign-in and an append-only audit log. It is an internal pilot, not exposed outside.",
+        "it": "L'ho progettato e sviluppato come product owner e sviluppatore full-stack: backend Fastify con validazione a runtime, frontend React, schema PostgreSQL tipizzato, accesso con Keycloak e registro di audit append-only. È un pilota interno, non esposto all'esterno.",
+        "es": "Lo diseñé y desarrollé como product owner y desarrollador full-stack: backend Fastify con validación en tiempo de ejecución, frontend React, esquema PostgreSQL tipado, acceso con Keycloak y registro de auditoría de solo añadir. Es un piloto interno, no expuesto al exterior."
       },
       "sec-gov": {
-        "en": "I designed and built, as sole developer, the portal that holds the IT asset inventory, incidents, reviews and the mapping to the 93 Annex A controls, with an append-only audit log. It is an internal pilot and its effect on audits is not measured yet.",
-        "it": "Ho progettato e sviluppato da solo il portale che tiene inventario degli asset IT, incidenti, revisioni e mapping ai 93 controlli dell'Annex A, con registro di audit append-only. È un pilota interno e l'effetto sugli audit non è ancora misurato.",
-        "es": "Diseñé y desarrollé yo solo el portal con el inventario de activos de TI, incidentes, revisiones y la correspondencia con los 93 controles del Anexo A, con registro de auditoría append-only. Es un piloto interno; su efecto en las auditorías aún no está medido."
+        "en": "I designed and built the portal that holds the IT asset inventory, incidents, reviews and the mapping to the 93 Annex A controls, with an append-only audit log. It is an internal pilot and its effect on audits is not measured yet.",
+        "it": "Ho progettato e sviluppato il portale che tiene inventario degli asset IT, incidenti, revisioni e mapping ai 93 controlli dell'Annex A, con registro di audit append-only. È un pilota interno e l'effetto sugli audit non è ancora misurato.",
+        "es": "Diseñé y desarrollé el portal con el inventario de activos de TI, incidentes, revisiones y la correspondencia con los 93 controles del Anexo A, con registro de auditoría append-only. Es un piloto interno; su efecto en las auditorías aún no está medido."
       },
       "plan": {
         "en": "I designed this portal, as product owner and developer, to support the operational side of an ISO/IEC 27001:2022 certification: asset lifecycle, incidents, vulnerabilities, scheduled reviews and mapping to the Annex A controls. It is an internal pilot with no measured effect yet.",
@@ -761,9 +761,9 @@
     },
     "company/network-infrastructure-documentation": {
       "infra-net": {
-        "en": "VLANs for staff, guests and telephony, cloud-managed Wi-Fi 7 access points, the site firewall and the IPsec tunnel to an external datacenter. I decide and apply the changes with the support provider; the topology is a JSON file that generates the map.",
-        "it": "VLAN per staff, ospiti e fonia, access point Wi-Fi 7 gestiti da cloud, firewall di sede e tunnel IPsec verso un datacenter esterno. Decido e applico le modifiche con il fornitore di assistenza; la topologia è un JSON da cui si genera la mappa.",
-        "es": "VLAN para personal, invitados y telefonía, puntos de acceso Wi-Fi 7 gestionados desde la nube, firewall de la sede y túnel IPsec a un centro de datos externo. Decido y aplico los cambios con el proveedor; la topología es un JSON que genera el mapa."
+        "en": "VLANs for staff, guests and telephony, cloud-managed Wi-Fi 7 access points, the site firewall and an IPsec VPN. I decide and apply the changes with the support provider; the topology is a JSON file that generates the map.",
+        "it": "VLAN per staff, ospiti e fonia, access point Wi-Fi 7 gestiti da cloud, firewall di sede e VPN IPsec. Decido e applico le modifiche con il fornitore di assistenza; la topologia è un JSON da cui si genera la mappa.",
+        "es": "VLAN para personal, invitados y telefonía, puntos de acceso Wi-Fi 7 gestionados desde la nube, firewall de la sede y VPN IPsec. Decido y aplico los cambios con el proveedor; la topología es un JSON que genera el mapa."
       },
       "infra-virt": {
         "en": "I document the Proxmox node (bridges, physical ports, reboot runbook) and a PowerShell script reads its REST API to produce infrastructure snapshots; a second script compares documented topology and snapshots. Documentation is written with AI agents under my control.",
@@ -835,9 +835,9 @@
         "es": "Pasé el gestor de licencias OCR de Windows Server 2012 R2 en el host antiguo a una VM Windows Server 2022 en Proxmox, eligiendo los pasos y resolviendo problemas de activación y de número de serie duplicado. El primer puesto reinstalado lee bien la licencia."
       },
       "ops-sys": {
-        "en": "I moved a network license manager from Windows Server 2012 R2 to 2022 during a hypervisor replacement, as the person deciding the steps. I discarded an incompatible installer, activated online and reinstalled the workstations from an administrative install point to avoid exceeding the licenses.",
-        "it": "Ho spostato un gestore di licenze di rete da Windows Server 2012 R2 a 2022 durante la sostituzione dell'hypervisor, decidendo io i passi. Ho scartato un pacchetto incompatibile, attivato online e reinstallato le postazioni da un punto di installazione amministrativa per non superare le licenze.",
-        "es": "Trasladé un gestor de licencias de red de Windows Server 2012 R2 a 2022 durante la sustitución del hipervisor, decidiendo yo los pasos. Descarté un instalador incompatible, activé en línea y reinstalé los puestos desde un punto de instalación administrativa para no superar las licencias."
+        "en": "I moved a network license manager from Windows Server 2012 R2 to 2022 during a hypervisor replacement, as the person deciding the steps. I discarded an incompatible installer, activated online and reinstalled the workstations from an administrative install point.",
+        "it": "Ho spostato un gestore di licenze di rete da Windows Server 2012 R2 a 2022 durante la sostituzione dell'hypervisor, decidendo io i passi. Ho scartato un pacchetto incompatibile, attivato online e reinstallato le postazioni da un punto di installazione amministrativa.",
+        "es": "Trasladé un gestor de licencias de red de Windows Server 2012 R2 a 2022 durante la sustitución del hipervisor, decidiendo yo los pasos. Descarté un instalador incompatible, activé en línea y reinstalé los puestos desde un punto de instalación administrativa."
       },
       "lead": {
         "en": "I led a license manager migration with the team. I decided the order of steps, the checks and the license scope; the provider was involved only for activations.",
@@ -852,9 +852,9 @@
         "es": "Migré el software de control de asistencia del antiguo host vSphere a Proxmox: la VM Windows entraba en bucle de reinicios tras el traslado directo, así que reconstruí IIS y MariaDB sobre Windows Server 2022. También diagnostiqué una avería del lector ligada a las VLAN."
       },
       "ops-sys": {
-        "en": "I diagnosed a biometric reader that stopped syncing, ruling out cables and switches and tracing the symptom to VLAN segmentation, then replaced the reader. When the virtual machine looped on reboot, I migrated its IIS and MariaDB services to a new Windows Server 2022 machine.",
-        "it": "Ho diagnosticato un lettore biometrico che non sincronizzava ricondotto alla segmentazione in VLAN, poi ho sostituito il lettore. Quando la macchina virtuale è finita in un ciclo di riavvii, ho migrato i servizi IIS e MariaDB su un nuovo Windows Server 2022.",
-        "es": "Diagnostiqué un lector biométrico que dejó de sincronizar atribuido a la segmentación en VLAN, y luego lo sustituí. Cuando la máquina virtual entró en un bucle de reinicios, migré sus servicios IIS y MariaDB a un nuevo Windows Server 2022."
+        "en": "I diagnosed a networked reader that stopped syncing, ruling out cables and switches and tracing the symptom to VLAN segmentation, then replaced the reader. When the virtual machine looped on reboot, I migrated its IIS and MariaDB services to a new Windows Server 2022 machine.",
+        "it": "Ho diagnosticato un lettore di rete che non sincronizzava ricondotto alla segmentazione in VLAN, poi ho sostituito il lettore. Quando la macchina virtuale è finita in un ciclo di riavvii, ho migrato i servizi IIS e MariaDB su un nuovo Windows Server 2022.",
+        "es": "Diagnostiqué un lector de red que dejó de sincronizar atribuido a la segmentación en VLAN, y luego lo sustituí. Cuando la máquina virtual entró en un bucle de reinicios, migré sus servicios IIS y MariaDB a un nuevo Windows Server 2022."
       }
     },
     "company/translation-integration-backend": {
@@ -925,9 +925,9 @@
         "es": "En el portal de clientes, en gran parte obra del equipo, me ocupo de la seguridad en producción: controles de acceso, límites de frecuencia, actualización de dependencias. En el backend Python elegí un middleware global de acceso con tokens separados."
       },
       "lead": {
-        "en": "I follow this team product as its IT Manager. The architecture and most of the code are by the team, and my focus is security, release and project governance.",
-        "it": "Seguo questo prodotto di squadra come IT Manager. L'impianto e la maggior parte del codice sono del team, e il mio ruolo è sicurezza, rilascio e governo del progetto.",
-        "es": "Sigo este producto de equipo como IT Manager. La arquitectura y la mayor parte del código son del equipo, y mi papel es seguridad, despliegue y gobierno del proyecto."
+        "en": "I follow this team product as its Head of IT. The architecture and most of the code are by the team, and my focus is security, release and project governance.",
+        "it": "Seguo questo prodotto di squadra come Head of IT. L'impianto e la maggior parte del codice sono del team, e il mio ruolo è sicurezza, rilascio e governo del progetto.",
+        "es": "Sigo este producto de equipo como Head of IT. La arquitectura y la mayor parte del código son del equipo, y mi papel es seguridad, despliegue y gobierno del proyecto."
       },
       "docs": {
         "en": "In a product team that is mostly the team's code, I introduced the documentation system with decision records, technical sheets and versioned memory, later adopted by the team, and a sheet linking the product to external regulatory obligations. Used in a product in production.",
@@ -1100,9 +1100,9 @@
     },
     "personal/holiday-template": {
       "sw-full": {
-        "en": "A trip-planning template: one static shell in ES modules, one config file per trip, shared Firebase backend with real-time sync, plus four local FastAPI services. Written alone; the services are not published yet.",
-        "it": "Un template per pianificare viaggi: una shell statica in moduli ES, un file di configurazione per viaggio, un backend Firebase condiviso con sincronizzazione in tempo reale e quattro servizi FastAPI locali. Scritto da solo; i servizi non sono ancora pubblicati.",
-        "es": "Una plantilla para planificar viajes: una shell estática en módulos ES, un archivo de configuración por viaje, un backend Firebase compartido con sincronización en tiempo real y cuatro servicios FastAPI locales. Escrito en solitario; los servicios aún no están publicados."
+        "en": "A trip-planning template: one static shell in ES modules, one config file per trip, shared Firebase backend with real-time sync, plus four local FastAPI services. Sole author; the services have been on Render since July 2026.",
+        "it": "Un template per pianificare viaggi: una shell statica in moduli ES, un file di configurazione per viaggio, un backend Firebase condiviso con sincronizzazione in tempo reale e quattro servizi FastAPI locali. Autore unico; i servizi sono su Render da luglio 2026.",
+        "es": "Una plantilla para planificar viajes: una shell estática en módulos ES, un archivo de configuración por viaje, un backend Firebase compartido con sincronización en tiempo real y cuatro servicios FastAPI locales. Autor único; los servicios están en Render desde julio de 2026."
       },
       "cloud": {
         "en": "One shared Firebase project with Firestore and Hosting for several trips, separated by identifier, with a dedicated Hosting site per trip. The Python services are published on Render, on the free plan, since July 2026.",
@@ -1117,14 +1117,14 @@
         "es": "Diseño de una red doméstica segmentada con firewall OPNsense, VLAN 802.1Q y DNS interno, con alternativas comparadas y decisiones registradas. Es diseño: el firewall tiene el sistema operativo instalado, la red no está configurada y el switch y los puntos de acceso no están comprados."
       },
       "infra-backup": {
-        "en": "I installed a TrueNAS SCALE NAS on decommissioned hardware, with a ZFS pool mirrored on two NVMe drives, and planned how the pool grows and how the system configuration is exported and recovered. Recovery tests are planned, not yet done.",
-        "it": "Ho installato un NAS TrueNAS SCALE, su hardware dismesso, con un pool ZFS in specchio su due NVMe, e ho pianificato la crescita del pool e l'esportazione e il recupero della configurazione di sistema. Le prove di recupero sono pianificate, non ancora eseguite.",
-        "es": "Instalé un NAS TrueNAS SCALE sobre hardware retirado, con un pool ZFS en espejo sobre dos NVMe, y planifiqué el crecimiento del pool y la exportación y recuperación de la configuración del sistema. Las pruebas de recuperación están planificadas, aún no hechas."
+        "en": "I installed a TrueNAS SCALE NAS on decommissioned hardware, with a ZFS pool mirrored on two SATA SSDs, and planned how the pool grows and how the system configuration is exported and recovered. Recovery tests are planned, not yet done.",
+        "it": "Ho installato un NAS TrueNAS SCALE, su hardware dismesso, con un pool ZFS in specchio su due SSD SATA, e ho pianificato la crescita del pool e l'esportazione e il recupero della configurazione di sistema. Le prove di recupero sono pianificate, non ancora eseguite.",
+        "es": "Instalé un NAS TrueNAS SCALE sobre hardware retirado, con un pool ZFS en espejo sobre dos SSD SATA, y planifiqué el crecimiento del pool y la exportación y recuperación de la configuración del sistema. Las pruebas de recuperación están planificadas, aún no hechas."
       },
       "sec-gov": {
-        "en": "I designed a segmented home network with a dedicated firewall, VLANs and security monitoring, and recorded 50 architecture decisions. The firewall has its operating system installed but the network is not configured yet: this is design, not operation.",
-        "it": "Ho progettato una rete domestica segmentata con firewall dedicato, VLAN e monitoraggio di sicurezza, e registrato 50 decisioni architetturali. Il firewall ha il sistema operativo installato ma la rete non è ancora configurata: è progettazione, non esercizio.",
-        "es": "Diseñé una red doméstica segmentada con cortafuegos dedicado, VLAN y monitorización de seguridad, y registré 50 decisiones de arquitectura. El cortafuegos tiene el sistema operativo instalado pero la red aún no está configurada: es diseño, no operación."
+        "en": "I designed a segmented home network with a dedicated firewall, VLANs and security monitoring, and recorded 52 architecture decisions. The firewall has its operating system installed but the network is not configured yet: this is design, not operation.",
+        "it": "Ho progettato una rete domestica segmentata con firewall dedicato, VLAN e monitoraggio di sicurezza, e registrato 52 decisioni architetturali. Il firewall ha il sistema operativo installato ma la rete non è ancora configurata: è progettazione, non esercizio.",
+        "es": "Diseñé una red doméstica segmentada con cortafuegos dedicado, VLAN y monitorización de seguridad, y registré 52 decisiones de arquitectura. El cortafuegos tiene el sistema operativo instalado pero la red aún no está configurada: es diseño, no operación."
       },
       "sec-hard": {
         "en": "I designed the segmentation and firewall layout of a home network on OPNsense. The firewall has its operating system installed but the network is not configured, so this page shows design, not applied hardening.",
@@ -1231,9 +1231,9 @@
         "es": "Copias de la base de datos de un Vaultwarden autoalojado: copia coherente de SQLite, cifrado con age, subida a almacenamiento de objetos con rclone y retención de 30 días. Verifiqué la recuperación de la clave SSH desde el paquete cifrado tras reiniciar la VM."
       },
       "cloud": {
-        "en": "A self-hosted Vaultwarden on an Oracle Cloud Always Free VM: automatic TLS with Caddy, dynamic DNS and encrypted backups on object storage via rclone, authenticated by the instance. I sized it after falling back from ARM to x86 for lack of capacity. In real use.",
-        "it": "Un Vaultwarden self-hosted su una VM Oracle Cloud Always Free: TLS automatico con Caddy, DNS dinamico e backup cifrati su object storage con rclone, autenticato dall'istanza. L'ho dimensionata dopo il ripiego da ARM a x86 per mancanza di capacità. In uso reale.",
-        "es": "Un Vaultwarden autoalojado en una VM Oracle Cloud Always Free: TLS automático con Caddy, DNS dinámico y copias cifradas en almacenamiento de objetos con rclone, autenticado por la instancia. La dimensioné tras pasar de ARM a x86 por falta de capacidad. En uso real."
+        "en": "A self-hosted Vaultwarden on an Oracle Cloud Always Free VM: automatic TLS with Caddy, dynamic DNS and encrypted backups on object storage via rclone, authenticated by the instance. I sized it after falling back from ARM to x86 for lack of capacity. In service since June 2026.",
+        "it": "Un Vaultwarden self-hosted su una VM Oracle Cloud Always Free: TLS automatico con Caddy, DNS dinamico e backup cifrati su object storage con rclone, autenticato dall'istanza. L'ho dimensionata dopo il ripiego da ARM a x86 per mancanza di capacità. In esercizio da giugno 2026.",
+        "es": "Un Vaultwarden autoalojado en una VM Oracle Cloud Always Free: TLS automático con Caddy, DNS dinámico y copias cifradas en almacenamiento de objetos con rclone, autenticado por la instancia. La dimensioné tras pasar de ARM a x86 por falta de capacidad. En servicio desde junio de 2026."
       },
       "sec-hard": {
         "en": "I run a self-hosted Vaultwarden behind Caddy with automatic TLS, database backups encrypted with age, secrets split across three custodians, and a recovery from the encrypted bundle that I tested after a reboot.",
@@ -1243,9 +1243,9 @@
     },
     "personal/real-estate": {
       "cloud": {
-        "en": "A web application on Cloudflare (a Worker with authorized routes and a React interface) is under development on a separate branch and is not online yet. A minor proof: the project is mainly a local calculation engine.",
-        "it": "Un'applicazione web su Cloudflare (un Worker con rotte autorizzate e un'interfaccia React) è in sviluppo su un ramo separato e non è ancora in rete. Prova minore: il progetto è soprattutto un motore di calcolo locale.",
-        "es": "Una aplicación web en Cloudflare (un Worker con rutas autorizadas y una interfaz React) está en desarrollo en una rama aparte y aún no está en línea. Prueba menor: el proyecto es sobre todo un motor de cálculo local."
+        "it": "Un'applicazione web per Cloudflare, con un Worker, un database D1, tre ruoli e un'interfaccia React: le sei aree previste sono scritte e provate in locale, ma non è ancora in rete. Prova minore: il progetto è soprattutto un motore di calcolo locale.",
+        "en": "A web application for Cloudflare, with a Worker, a D1 database, three roles and a React interface: the six planned areas are written and tried locally, but it is not online yet. A minor proof: the project is mainly a local calculation engine.",
+        "es": "Una aplicación web para Cloudflare, con un Worker, una base de datos D1, tres roles y una interfaz React: las seis áreas previstas están escritas y probadas en local, pero aún no está en línea. Prueba menor: el proyecto es sobre todo un motor de cálculo local."
       },
       "data": {
         "en": "A Python engine that produces an Excel workbook with live formulas and a risk simulation of 1000 draws with a declared seed, written as fixed values so the result is reproducible. Each tax parameter cites its source and verification date. Sole author.",
@@ -1308,9 +1308,9 @@
     },
     "personal/telegram-bot": {
       "sw-auto": {
-        "en": "A Telegram bot in Python with inline buttons, templates and per-user settings, with SQLite locally and PostgreSQL in the cloud, Docker files and a GitHub Actions workflow. Scheduled messages are still in development. The project is stopped.",
-        "it": "Un bot Telegram in Python con bottoni inline, template e impostazioni per utente, con SQLite in locale e PostgreSQL in cloud, file Docker e un workflow GitHub Actions. La programmazione dei messaggi è ancora in sviluppo. Il progetto è fermo.",
-        "es": "Un bot de Telegram en Python con botones inline, plantillas y ajustes por usuario, con SQLite en local y PostgreSQL en la nube, archivos Docker y un workflow de GitHub Actions. La programación de mensajes sigue en desarrollo. El proyecto está parado."
+        "en": "A prototype Telegram bot in Python: commands, templates and per-user settings, SQLite and PostgreSQL schemas, Docker files and a GitHub Actions workflow. As written it does not start, and the page explains why. The project is stopped.",
+        "it": "Un prototipo di bot Telegram in Python: comandi, modelli e impostazioni per utente, schemi SQLite e PostgreSQL, file Docker e un workflow GitHub Actions. Così com'è scritto non parte, e la pagina spiega perché. Il progetto è fermo.",
+        "es": "Un prototipo de bot de Telegram en Python: comandos, plantillas y ajustes por usuario, esquemas SQLite y PostgreSQL, archivos Docker y un workflow de GitHub Actions. Tal como está escrito no arranca, y la página explica por qué. El proyecto está parado."
       }
     },
     "personal/telegram-drive-secure": {
@@ -1322,14 +1322,14 @@
     },
     "personal/template-claude-developing": {
       "sw-llm": {
-        "en": "I use Claude Code and Codex daily across about thirty repositories, and this template is where I recorded what works: instruction budgets, model routing by task, local models on machines without a GPU. It is about working with models, not building them.",
-        "it": "Uso Claude Code e Codex ogni giorno su una trentina di repository, e questo template è dove ho registrato ciò che funziona: budget delle istruzioni, instradamento dei modelli per compito, modelli locali su macchine senza GPU. Riguarda l'uso dei modelli, non la loro costruzione.",
-        "es": "Uso Claude Code y Codex cada día en unos treinta repositorios, y esta plantilla es donde he registrado lo que funciona: presupuestos de instrucciones, enrutamiento de modelos por tarea, modelos locales en máquinas sin GPU. Trata del uso de los modelos, no de su construcción."
+        "en": "I use Claude Code and Codex daily across about forty repositories, mine and at work, and this template is where I recorded what works: instruction budgets, model routing by task, local models on machines without a GPU. It is about working with models, not building them.",
+        "it": "Uso Claude Code e Codex ogni giorno su una quarantina di repository, miei e di lavoro, e questo template è dove ho registrato ciò che funziona: budget delle istruzioni, instradamento dei modelli per compito, modelli locali su macchine senza GPU. Riguarda l'uso dei modelli, non la loro costruzione.",
+        "es": "Uso Claude Code y Codex cada día en unos cuarenta repositorios, míos y de trabajo, y esta plantilla es donde he registrado lo que funciona: presupuestos de instrucciones, enrutamiento de modelos por tarea, modelos locales en máquinas sin GPU. Trata del uso de los modelos, no de su construcción."
       },
       "sw-agent": {
-        "en": "A portable system I wrote alone: memory and decisions versioned in the repository, always-on rules under a measured size budget, 21 system skills, hooks, a Claude Code to Codex parity matrix, manual commits. About thirty repositories use it. 365 commits since June 2026.",
-        "it": "Un sistema portabile scritto da solo: memoria e decisioni versionate nel repository, regole sempre attive con budget di dimensione misurato, 21 skill, hook, matrice di parità fra Claude Code e Codex, commit manuali. Lo usano una trentina di repository. 365 commit da giugno 2026.",
-        "es": "Un sistema portable escrito en solitario: memoria y decisiones versionadas en el repositorio, reglas siempre activas con presupuesto de tamaño medido, 21 skills, hooks, matriz de paridad entre Claude Code y Codex, commits manuales. Lo usan unos treinta repositorios. 365 commits desde junio de 2026."
+        "en": "A portable system: memory and decisions versioned in the repository, always-on rules under a measured size budget, 22 system skills, hooks, a Claude Code to Codex parity matrix, manual commits. About forty repositories use it. In development since June 2026.",
+        "it": "Un sistema portabile: memoria e decisioni versionate nel repository, regole sempre attive con budget di dimensione misurato, 22 skill, hook, matrice di parità fra Claude Code e Codex, commit manuali. Lo usano una quarantina di repository. In sviluppo da giugno 2026.",
+        "es": "Un sistema portable: memoria y decisiones versionadas en el repositorio, reglas siempre activas con presupuesto de tamaño medido, 22 skills, hooks, matriz de paridad entre Claude Code y Codex, commits manuales. Lo usan unos cuarenta repositorios. En desarrollo desde junio de 2026."
       },
       "sec-data": {
         "en": "The template I maintain carries a rule and a checking tool for anonymisation of publishable files, and a rule that keeps personal documents from being read without an express request. I use it on about thirty personal repositories.",
@@ -1395,9 +1395,9 @@
         "es": "Una línea base de 15 controles de seguridad en Windows (RDP, SMB, registro de PowerShell, LSA, ASR, Secure Boot, BitLocker y otros) con informe de solo lectura, aplicación de una categoría cada vez y vuelta atrás; las herramientas de terceros están fijadas a un commit y verificadas con SHA-256 antes de ejecutarlas."
       },
       "ops-mon": {
-        "it": "Lo stato della macchina si rigenera con script di sola lettura e due fotografie si confrontano per vedere che cosa è cambiato; il monitoraggio continuo usa windows_exporter, Prometheus e Grafana.",
-        "en": "The machine's state is regenerated by read-only scripts and two snapshots are compared to see what changed; continuous monitoring uses windows_exporter, Prometheus and Grafana.",
-        "es": "El estado de la máquina se regenera con scripts de solo lectura y dos fotografías se comparan para ver qué ha cambiado; la monitorización continua usa windows_exporter, Prometheus y Grafana."
+        "it": "Lo stato della macchina si rigenera con script di sola lettura e due fotografie si confrontano per vedere che cosa è cambiato; gli script per il monitoraggio continuo con windows_exporter, Prometheus e Grafana sono scritti e non ancora in servizio.",
+        "en": "The machine's state is regenerated by read-only scripts and two snapshots are compared to see what changed; the scripts for continuous monitoring with windows_exporter, Prometheus and Grafana are written and not yet in service.",
+        "es": "El estado de la máquina se regenera con scripts de solo lectura y dos fotografías se comparan para ver qué ha cambiado; los scripts para la monitorización continua con windows_exporter, Prometheus y Grafana están escritos y aún no en servicio."
       }
     }
   },

@@ -4,22 +4,50 @@
 
 **Period**: 08/2026 - ongoing
 
-**Role**: IT Manager, designer and sole developer
+**Role**: Head of IT, designer and sole developer
 
 **Technologies**: Python, openpyxl, python-docx, pypdf, pytest, TF-IDF in pure Python, bge-m3 embedding model and a local language model on GPU, JSON and JSONL, PowerShell and Bash
 
-## Context
+## The same questions, worded differently every time
 
-In supplier qualification, customers send security and privacy questionnaires and contractual documents to fill in: Excel questionnaires, Word checklists on data processing on behalf of the customer, appointments, breach notification forms. The questions repeat from one customer to another with different wording, and every answer must be consistent with those already given and with the real security posture of the company.
+Supplier qualification brings in Excel questionnaires, Word checklists on data processing, appointments, breach notification forms. The questions resemble each other from one document to the next but the wording changes, and two different answers to the same question are worse than a slow one. Every answer has to be consistent with those already given and with what the company actually does.
 
-## What was done
+## From the document received to the draft
 
-A Python pipeline that recognises on its own the structure of the document received, Excel or Word, looks up the answers in a knowledge base of question-answer pairs and produces a filled draft that keeps the formatting, styles and cells of the original file; validated answers then go back into the knowledge base. The question-matching engine is written in pure Python, and the runtime dependencies are limited to the three libraries for reading and writing office formats. In the Word branch the answer is tied to the position in the table and not to the visible question number, because after a numbering jump all the answers would slip by one place with no visible error.
+```mermaid
+flowchart TD
+    A["Document received, Excel or Word"] --> B["Structure recognition"]
+    B --> C["Search in the answer base"]
+    K["Question-answer pairs"] --> C
+    C --> D["Draft in the original file"]
+    P["Corpus of company documents"] --> Q["Confidentiality filter"]
+    Q --> R["Local reading and semantic index"]
+    R --> S["Evidence with verbatim quotation"]
+    D --> V["Human review"]
+    S --> V
+    V --> K
+```
 
-From November the project became a documentary system wider than the filler. I added a corpus of the company's technical and organisational documents, about 5,600 documents as of 19 November 2026, read locally with a model on GPU (reading still in progress on 20 November) and indexed with a semantic search: next to each answer the reviewer finds the evidence drawn from the corpus, with the quotation that must be found verbatim in the document it comes from, because a statement declared to a customer must trace back to what supports it. The corpus first goes through a confidentiality filter that redacts sensitive data. I added a generator that turns content into a laid-out document in the company style, exportable to Word and PDF.
+The pipeline recognizes the structure of the file on its own, looks up answers in a base of question-answer pairs and writes a draft inside the original document, whose formatting, styles and cells are kept. Answers validated by the reviewer go back into the base, which therefore grows only with approved text.
 
-Code and data are separated by construction: the repository holds only the machinery, while the knowledge base and the customers' documents live outside, in a root declared in the local configuration, and automatic checks verify that no customer content and no data from the company perimeter enters the versioned files. The tests run on invented documents.
+Matching between questions is a TF-IDF written in pure Python: it gives more weight to rare words, so "subprocessor" counts and "company" hardly at all. Unlike a language model, it always gives the same result for the same question, and when it proposes a wrong answer you can see which words led it there. There are three runtime dependencies, the libraries that read and write the office formats.
 
-## Outcome
+## The question number is not an address
 
-Filling in a questionnaire starts from a draft consistent with the answers already given and backed by evidence, instead of an empty sheet. The Excel branch is in use. A real Word checklist was processed with the structure recognised and 29 answers delivered; the full human review of that result is the check still to be done before the Word branch can be considered closed. The project has been mine since its conception.
+In Word checklists the questions are numbered, and the number looks like the natural key to attach the answer to. But if the numbering skips, from 11 to 13, every answer after that slides by one place. The document still looks tidy and plausible, no error appears, and each answer sits under the wrong question. That is why an answer is tied to its position in the table, and the visible number is ignored.
+
+## Evidence next to the answers
+
+In November the project turned into a broader document system. A statement made to a customer must trace back to what supports it, so I added a corpus of technical and organizational documents, about 5,600 as of 19 November 2026. A confidentiality filter first redacts sensitive data, then the corpus is read by a language model running locally on a GPU and indexed by meaning with bge-m3.
+
+Next to each answer the reviewer finds the evidence drawn from the corpus. Every piece carries a quotation, which must be found word for word in the document it comes from. A program can do that check with a string comparison, and it catches the typical flaw of a language model, the believable quotation nobody ever wrote. The two engines each keep to their own place: the lexical one proposes answers already approved, the semantic one finds documents, and the decision belongs to the reviewer.
+
+Finally, a generator turns content into a document laid out in the company style, exportable to Word and PDF.
+
+## Code on one side, data on the other
+
+The repository contains only the system. The knowledge base and the documents received live outside it, under a root declared in the local configuration, and automated checks verify that no third-party content and no company data enters the versioned files. It follows that the pytest suite runs on invented documents. Building them takes some work, but a difficult case, such as the numbering gap, can be written on purpose instead of waiting for it to happen.
+
+## Status
+
+The Excel branch is in use. The Word branch has been tried on a real checklist, and I will consider it closed when the human review of that result is complete. What the tool delivers is a draft, and the next step is review by a person.

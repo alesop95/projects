@@ -4,18 +4,32 @@
 
 **Periodo**: 02/2026 - en curso
 
-**Rol**: IT Manager, administrador de sistemas
+**Rol**: Head of IT, administrador de sistemas
 
 **Tecnologías**: Ubuntu 24.04 LTS, Docker, contenedores separados para producción y pruebas, base de datos relacional (MariaDB), Proxmox VE
 
-## Contexto
+## Un archivo que tiene que seguir siendo legible
 
-Un software de gestión histórico, hoy usado como archivo de consulta: se consulta internamente para los datos históricos. Estaba alojado dentro de la infraestructura virtualizada de la empresa.
+Un software de gestión histórico sirve hoy, internamente, como archivo de consulta. La aplicación vivía en la infraestructura virtualizada de la empresa y había que llevarla a un sistema operativo con soporte.
 
-## Qué se hizo
+## Dos instancias en la misma máquina
 
-El software se reconstruyó en un sistema con soporte, una nueva máquina virtual Ubuntu 24.04 LTS en la infraestructura Proxmox, con la aplicación y su base de datos en contenedores. En la misma máquina funcionan dos instancias independientes, una de producción y otra de pruebas, cada una con su propia base de datos, para que los cambios se prueben antes de tocar el archivo que consultan los usuarios. La migración la dirigió el IT Manager, con la contribución del equipo.
+```mermaid
+flowchart TD
+    V["VM Ubuntu 24.04 LTS en Proxmox"] --> E["Instancia de producción"]
+    V --> C["Instancia de pruebas"]
+    E --> A1["Contenedor de la aplicación"]
+    A1 --> D1["Contenedor MariaDB"]
+    C --> A2["Contenedor de la aplicación"]
+    A2 --> D2["Contenedor MariaDB"]
+```
 
-## Resultado
+El software se reconstruyó en una máquina virtual nueva, con la aplicación y su base de datos MariaDB en contenedores. El contenedor mantiene juntas la aplicación antigua y las versiones de las que depende, mientras que el sistema de debajo puede actualizarse sin arrastrar esas restricciones.
 
-Los datos históricos se pueden consultar desde una instancia que funciona sobre un sistema operativo con soporte, con un entorno de pruebas separado del de producción.
+Producción y pruebas tienen cada una su propia base de datos. Con una compartida, una prueba habría podido alterar el archivo que consultan los usuarios; así cada cambio se prueba antes con datos separados. Las dos instancias comparten, eso sí, la misma máquina, y un reinicio las detiene a ambas.
+
+Dirigí la migración como Head of IT, con la contribución del equipo.
+
+## Estado en diciembre de 2026
+
+Los datos históricos se consultan desde una instancia que funciona sobre un sistema operativo con soporte. El proyecto sigue en curso.

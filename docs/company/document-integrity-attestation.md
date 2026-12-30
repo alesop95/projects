@@ -4,20 +4,47 @@
 
 **Periodo**: 10/2026 - in corso
 
-**Ruolo**: IT Manager, progettista e sviluppatore
+**Ruolo**: Head of IT, progettista e sviluppatore
 
-**Tecnologie**: C# (.NET Framework 4.8, WinForms, nessuna dipendenza esterna), SHA-256, RFC 3161 timestamps, CMS/X.509, Authenticode, Outlook, PowerShell
+**Tecnologie**: C# (.NET Framework, WinForms, nessuna dipendenza esterna), SHA-256, RFC 3161 timestamps, CMS/X.509, Authenticode, Outlook, PowerShell
 
-## Contesto
+## La domanda di partenza
 
-Un requisito contrattuale di sicurezza chiedeva di poter dimostrare che i documenti ricevuti non fossero stati modificati fra la ricezione e la consegna della traduzione. Si tratta di una proposta: non è ancora adottata come misura aziendale.
+Un requisito contrattuale di sicurezza chiedeva di poter dimostrare che un documento ricevuto non fosse stato modificato fra la ricezione e la consegna della traduzione. Calcolare un'impronta è banale. Il difficile è convincere qualcuno, mesi dopo, che l'impronta era stata scritta quel giorno e che nessuno, compreso chi amministra i sistemi, l'ha riscritta da allora.
 
-## Cosa è stato fatto
+Ho fatto lo studio di implementazione, verificando prima i fatti sull'infrastruttura, e un prototipo. È una proposta: non è adottata come misura aziendale.
 
-Ho fatto lo studio di implementazione, verificando prima i fatti sull'infrastruttura, e ho realizzato un prototipo di applicazione desktop per i project manager, che non lanciano comandi: aprono una finestra e lavorano sulla mail, non sui singoli file. Ho scelto C# per distribuire un eseguibile firmato, compilato con il compilatore già presente in Windows, senza Visual Studio né pacchetti esterni. L'applicazione calcola le impronte SHA-256 degli originali e registra ogni evento in un registro in cui ciascuno lega l'impronta del precedente, con una marca temporale RFC 3161 di un'autorità esterna sull'impronta di ogni evento e un sigillo periodico, perché chi amministra non deve custodire la prova. Il registro sta su una condivisione dedicata con blocco in scrittura dopo dieci minuti dall'ultima scrittura; il collaudo sul NAS è ancora da fare. CMS e X.509 servono a verificare la firma dell'autorità di marcatura sulle marche; la firma propria è quella Authenticode dell'eseguibile.
+## Il registro
 
-La registrazione avviene per canale: Outlook classico, il nuovo Outlook tramite file .eml, portali e aree cliente. L'applicazione legge la provenienza del file scaricato e dichiara il proprio limite, cioè che l'integrità è attestata dal momento dello scaricamento. Ho definito anche la politica di firma del codice, creato l'autorità di certificazione aziendale e il certificato di firma, e predisposto la distribuzione centralizzata. L'eseguibile si rende riconoscibile con firma e impronta registrata. Il codice versionato non contiene segreti né indirizzi interni.
+L'applicazione calcola l'impronta SHA-256 degli originali e scrive un evento in un registro. Ogni evento contiene l'impronta di quello precedente, quindi cambiare una riga vecchia rompe tutte le successive. Da sola la catena non basta, perché chi possiede l'intero registro potrebbe ricalcolarla da capo. Per questo sull'impronta di ogni evento viene messa una marca temporale RFC 3161 di un'autorità esterna, che riceve soltanto l'impronta e mai il documento.
 
-## Risultato
+L'alternativa era firmare gli eventi con una chiave custodita in casa. L'ho lasciata perdere per il principio da cui parte tutto il disegno: chi amministra non deve custodire la prova, e una chiave interna sta per forza nelle mani di qualcuno che amministra.
 
-Il primo rilascio firmato è del 14 ottobre 2026 e il prototipo è stato provato con prove manuali di ricezione, consegna e manomissione. Dopo quel rilascio non c'è stato altro lavoro sul progetto, e resta una proposta non ancora adottata come misura aziendale.
+```mermaid
+flowchart TD
+    A["Mail o file da portale"] --> B["Impronte SHA-256 degli originali"]
+    B --> C["Evento legato al precedente"]
+    C --> D["Marca temporale esterna RFC 3161"]
+    D --> E["Registro con blocco in scrittura"]
+    E --> F["Sigillo periodico"]
+    E --> G["Verifica alla consegna"]
+    H["Originali al momento della consegna"] --> G
+```
+
+Il registro sta su una condivisione dedicata, che blocca la modifica dei file già scritti, e un sigillo periodico ne fissa lo stato. CMS e X.509 servono a verificare la firma dell'autorità sulle marche temporali. La firma propria del progetto è un'altra cosa, quella Authenticode dell'eseguibile.
+
+## Una finestra al posto di un comando
+
+Chi riceve i documenti è un project manager, che non apre un terminale. Il prototipo è quindi un'applicazione desktop con una finestra, e lavora sulla mail intera e non sui singoli allegati, perché è la mail l'unità con cui un project manager ragiona.
+
+La registrazione avviene per canale: Outlook classico, il nuovo Outlook attraverso un file .eml, i portali e le aree cliente. Per i file scaricati l'applicazione legge la provenienza che Windows annota accanto al file. Qui c'è un limite che il programma dichiara a chi lo usa: l'integrità è attestata dal momento dello scaricamento, e di quello che è successo prima non può dire niente.
+
+## Perché C# e il compilatore di Windows
+
+Ho scelto C# per distribuire un eseguibile unico e firmato. Lo compilo con il compilatore già presente in Windows, senza Visual Studio né pacchetti esterni: chi deve verificare il programma ha davanti il sorgente e nessuna libreria di terzi da ricontrollare, cosa che per uno strumento che produce prove conta più della comodità di scrittura.
+
+Intorno all'eseguibile ho definito la politica di firma del codice, creato l'autorità di certificazione aziendale e il certificato di firma, e predisposto la distribuzione centralizzata. Il programma si rende riconoscibile con la firma e con l'impronta registrata. Il codice versionato non contiene segreti né indirizzi interni.
+
+## Stato
+
+Il primo rilascio firmato è del 14 ottobre 2026. Il prototipo è stato provato a mano su tre situazioni: la ricezione, la consegna e la manomissione di un file. Dopo quel rilascio il lavoro si è fermato, e a dicembre 2026 il progetto resta una proposta.
