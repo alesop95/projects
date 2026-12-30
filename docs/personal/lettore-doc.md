@@ -2,7 +2,7 @@
 
 Pipeline che ricava da documentazione locale un archivio Obsidian privato e prove anonime di competenza.
 
-- **Repository**: [alesop95/lettore-doc](https://github.com/alesop95/lettore-doc)
+- **Repository**: privato, non consultabile
 - **Tecnologie**: Python, PowerShell, spaCy, python-docx, graphify, Obsidian
 - **Periodo**: 05/2026 - in corso
 

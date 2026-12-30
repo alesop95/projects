@@ -2,7 +2,7 @@
 
 Pipeline that turns local documentation into a private Obsidian vault and anonymised evidence of skills.
 
-- **Repository**: [alesop95/lettore-doc](https://github.com/alesop95/lettore-doc)
+- **Repository**: private, not browsable
 - **Technologies**: Python, PowerShell, spaCy, python-docx, graphify, Obsidian
 - **Period**: 05/2026 - ongoing
 

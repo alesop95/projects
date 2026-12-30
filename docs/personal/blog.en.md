@@ -40,7 +40,7 @@ URLs are translated: `/en/posts/` in English, `/it/articoli/` in Italian. The ne
 
 Spanish, added on 9 December 2026, covers the interface, the archive and sixteen topic pages linked from my Spanish CV. The articles stay in the other two languages; the Spanish pages say so and list the English ones. A topic page exists even with no articles, because it holds the description of an interest that gets one line on the CV: fourteen of the sixteen are still in that position.
 
-A less visible defect lasted longer. Every page declared itself as English, because the `html` element sat in a shared layout that had no idea of the language, and Pagefind applied English rules to Italian text. The fix uses two root layouts, one for the page that picks the language and one for everything else. With the shared one gone, the exported 404 page lost its own language in turn and needed a separate document. This is work from 29 December 2026, tested locally and not yet published.
+A less visible defect lasted longer. Every page declared itself as English, because the `html` element sat in a shared layout that had no idea of the language, and Pagefind applied English rules to Italian text. The fix uses two root layouts, one for the page that picks the language and one for everything else. With the shared one gone, the exported 404 page lost its own language in turn and needed a separate document. This is work from 29 December 2026, published the next day.
 
 ## How it is checked
 

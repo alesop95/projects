@@ -40,7 +40,7 @@ Las direcciones están traducidas: `/en/posts/` en inglés, `/it/articoli/` en i
 
 El español, añadido el 9 de diciembre de 2026, cubre la interfaz, el archivo y dieciséis páginas de temas enlazadas desde mi CV en español. Los artículos siguen en los otros dos idiomas; las páginas en español lo avisan y muestran los ingleses. Una página de tema existe aunque no tenga artículos, porque contiene la descripción del interés que en el CV ocupa una línea: por ahora catorce de las dieciséis están así.
 
-Otro defecto, menos visible, duró más. Todas las páginas se declaraban en inglés, porque el elemento `html` estaba en un layout común que no conocía el idioma, y Pagefind trataba el italiano con las reglas del inglés. La corrección usa dos layouts raíz, uno para la página que elige el idioma y otro para todo lo demás. Al quitar el común, la página 404 exportada perdió a su vez el idioma y necesitó un documento aparte. Es trabajo del 29 de diciembre de 2026, probado en local y todavía sin publicar.
+Otro defecto, menos visible, duró más. Todas las páginas se declaraban en inglés, porque el elemento `html` estaba en un layout común que no conocía el idioma, y Pagefind trataba el italiano con las reglas del inglés. La corrección usa dos layouts raíz, uno para la página que elige el idioma y otro para todo lo demás. Al quitar el común, la página 404 exportada perdió a su vez el idioma y necesitó un documento aparte. Es trabajo del 29 de diciembre de 2026, publicado al día siguiente.
 
 ## Cómo se comprueba
 

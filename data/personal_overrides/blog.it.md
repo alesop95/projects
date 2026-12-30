@@ -32,7 +32,7 @@ Gli indirizzi sono tradotti: `/en/posts/` in inglese, `/it/articoli/` in italian
 
 Lo spagnolo, aggiunto il 9 dicembre 2026, copre l'interfaccia, l'archivio e sedici pagine di tema collegate dal mio CV spagnolo. Gli articoli restano nelle altre due lingue, e le pagine spagnole lo dicono ed elencano quelli inglesi. Una pagina di tema esiste anche senza articoli, perché contiene la descrizione dell'interesse che nel CV occupa una riga: per ora quattordici su sedici sono in questa condizione.
 
-È rimasto a lungo un difetto meno visibile. Tutte le pagine si dichiaravano in inglese, perché l'elemento `html` stava in un layout comune che non conosceva la lingua, e Pagefind trattava l'italiano con le regole dell'inglese. La correzione usa due layout radice, uno per la pagina che sceglie la lingua e uno per tutto il resto. Tolto quello comune, la pagina 404 esportata perdeva a sua volta la lingua, e ha richiesto un documento a parte. È lavoro del 29 dicembre 2026, provato in locale e non ancora pubblicato.
+È rimasto a lungo un difetto meno visibile. Tutte le pagine si dichiaravano in inglese, perché l'elemento `html` stava in un layout comune che non conosceva la lingua, e Pagefind trattava l'italiano con le regole dell'inglese. La correzione usa due layout radice, uno per la pagina che sceglie la lingua e uno per tutto il resto. Tolto quello comune, la pagina 404 esportata perdeva a sua volta la lingua, e ha richiesto un documento a parte. È lavoro del 29 dicembre 2026, pubblicato il giorno dopo.
 
 ## Come si controlla
 
